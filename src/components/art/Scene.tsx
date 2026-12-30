@@ -66,10 +66,10 @@ function Crescent({ cx, cy, r, glow }: { cx: number; cy: number; r: number; glow
   return (
     <g>
       <mask id={`cm${id}`}>
-        <rect x={cx - r * 2} y={cy - r * 2} width={r * 4} height={r * 4} fill="#fff" />
+        <rect x={cx - r * 3} y={cy - r * 3} width={r * 6} height={r * 6} fill="#fff" />
         <circle cx={cx + r * 0.45} cy={cy - r * 0.3} r={r * 0.85} fill="#000" />
       </mask>
-      {glow && <circle cx={cx} cy={cy} r={r * 1.5} fill="#fff6c8" opacity="0.18" />}
+      {glow && <circle cx={cx} cy={cy} r={r * 1.25} fill="#fff6c8" opacity="0.16" mask={`url(#cm${id})`} />}
       <circle cx={cx} cy={cy} r={r} fill="#ffe27a" mask={`url(#cm${id})`} />
     </g>
   );
@@ -101,7 +101,7 @@ function Palm({ x, y, s = 1 }: { x: number; y: number; s?: number }) {
   );
 }
 
-const PROPS: Record<Prop, (night: boolean) => ReactNode> = {
+const PROPS: Record<Prop, (night: boolean, spec: SceneSpec) => ReactNode> = {
   sun: () => (
     <g>
       <circle cx="262" cy="44" r="34" fill="#fff3a6" opacity="0.4" />
@@ -213,8 +213,8 @@ const PROPS: Record<Prop, (night: boolean) => ReactNode> = {
     </g>
   ),
   palm: () => <Palm x={272} y={164} />,
-  tree: () => (
-    <g stroke={INK} strokeWidth="2.2">
+  tree: (_n, spec) => (
+    <g stroke={INK} strokeWidth="2.2" transform={spec.props.includes('houses') ? 'translate(150 0)' : undefined}>
       <path d="M44 162v-44" stroke="#a5703a" strokeWidth="8" strokeLinecap="round" />
       <circle cx="44" cy="100" r="26" fill="#5fd08f" />
       <circle cx="30" cy="112" r="14" fill="#5fd08f" />
@@ -415,11 +415,11 @@ export function Scene({ spec, className = '', rounded = true }: { spec: SceneSpe
       <g clipPath={`url(#clip${id})`}>
         <rect width="320" height="200" fill={`url(#sky${id})`} />
         {back.map((p) => (
-          <g key={p}>{PROPS[p](night)}</g>
+          <g key={p}>{PROPS[p](night, spec)}</g>
         ))}
         <GroundShape ground={spec.ground} night={night} />
         {front.map((p) => (
-          <g key={p}>{PROPS[p](night)}</g>
+          <g key={p}>{PROPS[p](night, spec)}</g>
         ))}
       </g>
     </svg>

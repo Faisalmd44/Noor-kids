@@ -209,6 +209,13 @@
     line-height: 2.1;
   }
 
+  /* Transliteration needs full Latin Extended (ā, ḥ, ṣ, ʿ); the system font has them all. */
+  .translit {
+    font-family: system-ui, 'Roboto', 'Segoe UI', sans-serif;
+    font-style: normal;
+    letter-spacing: 0.01em;
+  }
+
   .safe-top {
     padding-top: calc(var(--sat) + 10px);
   }

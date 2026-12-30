@@ -107,7 +107,7 @@ export function GuideDetail({ id }: { id: 'wudu' | 'salah' }) {
               <ArabicText size={step.say.ar.length > 80 ? 'text-2xl' : 'text-3xl'} className="mt-1">
                 {step.say.ar}
               </ArabicText>
-              <p className="mt-1 text-center font-semibold italic text-teal" dir="ltr">
+              <p className="mt-1 text-center font-semibold translit text-teal" dir="ltr">
                 {step.say.tr}
               </p>
             </div>

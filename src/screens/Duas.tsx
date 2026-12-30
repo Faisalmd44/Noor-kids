@@ -77,7 +77,7 @@ export function DuaDetail({ id, bedtime = false }: { id: string; bedtime?: boole
         <ArabicText size="text-[2.1rem]" className={night ? 'text-[#fff6df]' : ''}>
           {dua.ar}
         </ArabicText>
-        <p className={`mt-2 text-center text-lg font-semibold italic ${night ? 'text-[#c7d2ff]' : 'text-teal'}`} dir="ltr">
+        <p className={`mt-2 text-center text-lg font-semibold translit ${night ? 'text-[#c7d2ff]' : 'text-teal'}`} dir="ltr">
           {dua.tr}
         </p>
         <div className="mt-4 flex flex-wrap items-center justify-center gap-3">

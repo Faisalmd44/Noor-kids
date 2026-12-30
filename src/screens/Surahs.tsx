@@ -159,7 +159,7 @@ export function Recitation({ surah, dark = false }: { surah: Surah; dark?: boole
                 </ArabicText>
               </div>
               {showTr && (
-                <p className={`mt-2 text-lg font-semibold italic ${dark ? 'text-[#c7d2ff]' : 'text-teal'}`} dir="ltr">
+                <p className={`mt-2 text-lg font-semibold translit ${dark ? 'text-[#c7d2ff]' : 'text-teal'}`} dir="ltr">
                   {a.tr}
                 </p>
               )}

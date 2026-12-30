@@ -186,6 +186,7 @@ export function StoryReader({ id, bedtime = false }: { id: string; bedtime?: boo
 
       <div className="mt-4 grid grid-cols-2 gap-3">
         <Button
+          className="px-3 text-base"
           variant={night ? 'night' : 'primary'}
           onClick={() => {
             if (speaking) {
@@ -197,6 +198,7 @@ export function StoryReader({ id, bedtime = false }: { id: string; bedtime?: boo
           <Glyph name={speaking ? 'stop' : 'speaker'} size={22} /> {speaking ? tr('stop') : tr('readToMe')}
         </Button>
         <Button
+          className="px-3 text-base"
           variant={handsFree ? 'gold' : night ? 'night' : 'soft'}
           aria-pressed={handsFree}
           onClick={() => {

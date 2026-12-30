@@ -221,7 +221,7 @@ export const STORIES: readonly Story[] = [
     ages: ['little', 'young'],
     bedtime: true,
     source: 'Quran 6:75–79, 21:51–70',
-    cover: { sky: 'night', ground: 'desert', props: ['bigStar', 'moon', 'stars'] },
+    cover: { sky: 'night', ground: 'desert', props: ['bigStar', 'stars', 'palm'] },
     pages: [
       {
         scene: { sky: 'night', ground: 'desert', props: ['bigStar', 'stars'] },
@@ -406,7 +406,7 @@ export const STORIES: readonly Story[] = [
     ages: ['little', 'young'],
     bedtime: true,
     source: 'Bukhari 247, 5017, 6320; Abu Dawud 5045',
-    cover: { sky: 'night', ground: 'city', props: ['moon', 'stars', 'lantern'] },
+    cover: { sky: 'night', ground: 'city', props: ['moon', 'stars', 'lantern', 'houses'] },
     pages: [
       {
         scene: { sky: 'night', ground: 'city', props: ['moon', 'stars', 'houses'] },

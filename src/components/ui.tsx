@@ -175,7 +175,7 @@ export function Button({
     <button
       type="button"
       {...rest}
-      className={`inline-flex min-h-14 items-center justify-center gap-2 rounded-full px-6 text-lg font-extrabold disabled:opacity-40 ${
+      className={`inline-flex min-h-14 items-center justify-center gap-2 rounded-full px-5 text-lg font-extrabold leading-tight disabled:opacity-40 ${
         variant === 'ghost' ? '' : 'tactile'
       } ${styles[variant]} ${className}`}
     >

@@ -19,7 +19,7 @@ function letterFont(px: number) {
 
 /** Draws the glyph centred using its real ink bounds (Arabic glyph metrics vary a lot). */
 function drawGlyph(ctx: CanvasRenderingContext2D, glyph: string, size: number, mode: 'fill' | 'guide') {
-  const fontPx = size * 0.66;
+  const fontPx = size * 0.8;
   ctx.font = letterFont(fontPx);
   ctx.textAlign = 'center';
   ctx.textBaseline = 'alphabetic';
