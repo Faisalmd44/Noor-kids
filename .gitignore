@@ -1,0 +1,11 @@
+node_modules/
+dist/
+coverage/
+*.log
+.DS_Store
+# Native project is generated in CI by `npm run android:add`.
+/android/
+/ios/
+*.keystore
+*.jks
+.env
