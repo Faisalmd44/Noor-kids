@@ -2,7 +2,7 @@ import { createContext, useCallback, useContext, useEffect, useMemo, useRef, use
 import { Capacitor } from '@capacitor/core';
 import { App } from '@capacitor/app';
 import type { Route } from './routes';
-import { speaker } from '../lib/speech';
+import { audio } from '../lib/audioService';
 
 interface Nav {
   route: Route;
@@ -50,7 +50,7 @@ export function NavProvider({ children }: { children: ReactNode }) {
 
   const push = useCallback(
     (r: Route) => {
-      speaker.stop();
+      audio.stop();
       setStack((s) => [...s, r]);
       if (!native) history.pushState({ depth: stackRef.current.length + 1 }, '');
       scrollTop();
@@ -59,13 +59,13 @@ export function NavProvider({ children }: { children: ReactNode }) {
   );
 
   const replace = useCallback((r: Route) => {
-    speaker.stop();
+    audio.stop();
     setStack((s) => [...s.slice(0, -1), r]);
     scrollTop();
   }, []);
 
   const popInternal = useCallback(() => {
-    speaker.stop();
+    audio.stop();
     setStack((s) => (s.length > 1 ? s.slice(0, -1) : s));
     scrollTop();
   }, []);
@@ -78,7 +78,7 @@ export function NavProvider({ children }: { children: ReactNode }) {
   }, [native, popInternal]);
 
   const home = useCallback(() => {
-    speaker.stop();
+    audio.stop();
     const extra = stackRef.current.length - 1;
     setStack([{ name: 'home' }]);
     if (!native && extra > 0) history.go(-extra);

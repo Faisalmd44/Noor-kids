@@ -1,5 +1,5 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useState, type ReactNode } from 'react';
-import { speaker } from '../lib/speech';
+import { audio } from '../lib/audioService';
 
 interface Bedtime {
   /** Epoch ms when audio stops, or null when no timer runs. */
@@ -25,7 +25,7 @@ export function BedtimeProvider({ children }: { children: ReactNode }) {
       const t = Date.now();
       setNow(t);
       if (t >= endAt) {
-        speaker.stop();
+        audio.stop();
         setEndAt(null);
         setSleeping(true);
       }

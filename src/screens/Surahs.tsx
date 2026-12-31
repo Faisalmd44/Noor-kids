@@ -1,12 +1,12 @@
-import { useRef, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { useStore } from '../state/store';
 import { useNav } from '../state/nav';
 import { SURAHS, surahById, AYAT_UL_KURSI, type Surah } from '../content/surahs';
 import { recordCompletion } from '../lib/progress';
-import { AR, speaker } from '../lib/speech';
-import { speechLang } from '../i18n/types';
+import { SLOW, audio } from '../lib/audioService';
+import { ayahClip, speechClip, surahClips } from '../lib/clips';
 import { sfx } from '../lib/sfx';
-import { ArabicText, Button, Screen, useSpeaking, useStopOnLeave } from '../components/ui';
+import { ArabicText, AudioControls, Button, Screen, useAudio, useStopOnLeave } from '../components/ui';
 import { Glyph } from '../components/art/Glyph';
 
 export function Surahs() {
@@ -64,54 +64,37 @@ export function Recitation({ surah, dark = false }: { surah: Surah; dark?: boole
   const [loop, setLoop] = useState(false);
   const [showTr, setShowTr] = useState(true);
   const [showMeaning, setShowMeaning] = useState(true);
-  const [current, setCurrent] = useState<number | null>(null);
-  const speaking = useSpeaking();
-  const run = useRef(0);
-  const loopRef = useRef(loop);
-  loopRef.current = loop;
+  const st = useAudio();
   const refs = useRef<(HTMLDivElement | null)[]>([]);
+  const allId = `surah-${surah.id}`;
+  const ayahId = (i: number) => `${allId}-ayah-${i}`;
+  const speed = slow ? SLOW : 1;
+  const perAyah = useRef(true);
 
-  const clip = (i: number) => (surah.id === 'kursi' ? `kursi-${i + 1}` : `surah-${surah.id}-${i + 1}`);
-  const item = (i: number) => ({ text: surah.ayahs[i].ar, opts: { lang: AR, rate: slow ? 0.55 : 0.8, clipId: clip(i) } });
+  // Which ayah is sounding right now (for highlighting).
+  let current: number | null = null;
+  if (st.status !== 'idle' && st.id === allId && perAyah.current) current = st.index;
+  surah.ayahs.forEach((_, i) => {
+    if (st.status !== 'idle' && st.id === ayahId(i)) current = i;
+  });
 
-  const play = async (indices: number[]) => {
-    const my = ++run.current;
-    do {
-      const ok = await speaker.sayAll(
-        indices.map(item),
-        (k) => {
-          setCurrent(indices[k]);
-          refs.current[indices[k]]?.scrollIntoView({ behavior: 'smooth', block: 'center' });
-        },
-        slow ? 900 : 500,
-      );
-      if (!ok || my !== run.current) break;
-    } while (loopRef.current);
-    if (my === run.current) setCurrent(null);
+  useEffect(() => {
+    if (current !== null && st.id === allId) refs.current[current]?.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  }, [current, st.id, allId]);
+
+  const playAll = () => {
+    const { clips, perAyah: per } = surahClips(surah);
+    perAyah.current = per;
+    void audio.play(clips, { id: allId, speed, loop, gapMs: slow ? 900 : 500 });
   };
-
-  const stop = () => {
-    run.current++;
-    speaker.stop();
-    setCurrent(null);
-  };
-
-  const playingAll = speaking && current !== null;
+  const playAyah = (i: number) => void audio.play(ayahClip(surah, i), { id: ayahId(i), speed, loop });
 
   return (
     <div>
       <div className={`sticky top-[calc(var(--sat)+74px)] z-20 -mx-1 mb-4 rounded-[26px] p-3 ${dark ? 'glass-dark' : 'glass shadow-[0_8px_20px_-12px_rgba(43,58,103,0.4)]'}`}>
-        <div className="flex flex-wrap items-center gap-2">
-          <Button
-            variant={dark ? 'gold' : 'primary'}
-            className="min-h-12 px-5"
-            onClick={() => (playingAll ? stop() : void play(surah.ayahs.map((_, i) => i)))}
-          >
-            <Glyph name={playingAll ? 'stop' : 'play'} size={22} /> {playingAll ? tr('stop') : tr('playAll')}
-          </Button>
-          <ToggleChip on={slow} onClick={() => setSlow(!slow)} glyph="turtle" label={tr('slow')} dark={dark} />
+        <AudioControls id={allId} onPlay={playAll} playLabel={tr('playAll')} slow={slow} onSlowChange={setSlow} dark={dark}>
           <ToggleChip on={loop} onClick={() => setLoop(!loop)} glyph="repeat" label={tr('loop')} dark={dark} />
-        </div>
+        </AudioControls>
         <div className="mt-2 flex flex-wrap gap-2">
           <ToggleChip on={showTr} onClick={() => setShowTr(!showTr)} glyph="text" label={tr('showTranslit')} dark={dark} small />
           <ToggleChip on={showMeaning} onClick={() => setShowMeaning(!showMeaning)} glyph="eye" label={tr('showMeaning')} dark={dark} small />
@@ -147,12 +130,18 @@ export function Recitation({ surah, dark = false }: { surah: Surah; dark?: boole
                 <button
                   type="button"
                   aria-label={`${tr('play')} ${i + 1}`}
-                  onClick={() => (active && speaking ? stop() : void play([i]))}
+                  onClick={() => audio.toggle(ayahId(i), () => playAyah(i))}
                   className={`grid h-12 w-12 shrink-0 place-items-center rounded-full font-extrabold tactile ${
                     dark ? 'bg-white/10 text-[#ffe9a8]' : 'bg-mint text-ink'
                   }`}
                 >
-                  {active && speaking ? <Glyph name="stop" size={20} /> : <span>{i + 1}</span>}
+                  {st.id === ayahId(i) && st.status === 'playing' ? (
+                    <Glyph name="pause" size={20} />
+                  ) : st.id === ayahId(i) && st.status === 'paused' ? (
+                    <Glyph name="play" size={20} />
+                  ) : (
+                    <span>{i + 1}</span>
+                  )}
                 </button>
                 <ArabicText size={settings.age === 'little' ? 'text-[2rem]' : 'text-[1.8rem]'} className={`flex-1 !text-right ${dark ? 'text-[#fff6df]' : ''}`}>
                   {a.ar}
@@ -169,10 +158,7 @@ export function Recitation({ surah, dark = false }: { surah: Surah; dark?: boole
                   <button
                     type="button"
                     aria-label={tr('meaning')}
-                    onClick={() => {
-                      run.current++;
-                      void speaker.say(l(a.meaning), { lang: speechLang[lang] });
-                    }}
+                    onClick={() => void audio.play(speechClip(l(a.meaning), lang), { id: `${allId}-meaning-${i}` })}
                     className={`grid h-10 w-10 shrink-0 place-items-center rounded-full ${dark ? 'bg-white/10' : 'bg-cream'}`}
                   >
                     <Glyph name="speaker" size={18} />

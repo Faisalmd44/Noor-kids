@@ -15,10 +15,11 @@ import { DEFAULT_SETTINGS, normalizeSettings, type Settings } from '../lib/setti
 import { emptyProgress, normalizeProgress, type Award, type Progress } from '../lib/progress';
 import { dayKey } from '../lib/dates';
 import { freshScreenTime, tickScreenTime, type ScreenTimeState } from '../lib/screenTime';
-import { speaker } from '../lib/speech';
+import { audio } from '../lib/audioService';
+import { buddyClip, speechClip } from '../lib/clips';
 import { setSfxEnabled } from '../lib/sfx';
 import { S, type StringKey } from '../i18n/strings';
-import { isRtl, speechLang, type Lang, type T4 } from '../i18n/types';
+import { isRtl, type Lang, type T4 } from '../i18n/types';
 
 export interface Celebration {
   id: number;
@@ -45,8 +46,10 @@ interface Store {
   tr: (key: StringKey, vars?: Record<string, string | number>) => string;
   /** Pick the current language from a content string. */
   l: (text: T4) => string;
-  /** Speak a localized string in the UI language. */
-  speakText: (text: string, rate?: number) => Promise<boolean>;
+  /** Speak text in the UI language (voice only, no recording). */
+  speakText: (text: string) => Promise<boolean>;
+  /** Noor's phrase: bundled buddy recording if present, otherwise spoken text. */
+  sayBuddy: (key: StringKey, vars?: Record<string, string | number>) => Promise<boolean>;
 }
 
 const Ctx = createContext<Store | null>(null);
@@ -75,9 +78,9 @@ export function StoreProvider({ children }: { children: ReactNode }) {
 
   // Keep engines and document direction in sync with settings.
   useEffect(() => {
-    speaker.enabled = settings.voiceOn;
-    speaker.baseRate = settings.speechRate;
-    if (!settings.voiceOn) speaker.stop();
+    audio.enabled = settings.voiceOn;
+    audio.voiceRate = settings.speechRate;
+    if (!settings.voiceOn) audio.stop();
     setSfxEnabled(settings.soundFx);
     const root = document.documentElement;
     root.lang = settings.lang === 'hing' ? 'en-IN' : settings.lang;
@@ -131,7 +134,11 @@ export function StoreProvider({ children }: { children: ReactNode }) {
   const lang = settings.lang;
   const tr = useCallback((key: StringKey, vars?: Record<string, string | number>) => format(S[key][lang] ?? S[key].en, vars), [lang]);
   const l = useCallback((text: T4) => text[lang] || text.en, [lang]);
-  const speakText = useCallback((text: string, rate = 1) => speaker.say(text, { lang: speechLang[lang], rate }), [lang]);
+  const speakText = useCallback((text: string) => audio.play(speechClip(text, lang), { id: 'ui' }), [lang]);
+  const sayBuddy = useCallback(
+    (key: StringKey, vars?: Record<string, string | number>) => audio.play(buddyClip(key, lang, tr(key, vars)), { id: 'buddy' }),
+    [lang, tr],
+  );
 
   const value = useMemo<Store>(
     () => ({
@@ -149,8 +156,9 @@ export function StoreProvider({ children }: { children: ReactNode }) {
       tr,
       l,
       speakText,
+      sayBuddy,
     }),
-    [settings, updateSettings, progress, award, resetProgress, screenTime, celebration, celebrate, lang, tr, l, speakText],
+    [settings, updateSettings, progress, award, resetProgress, screenTime, celebration, celebrate, lang, tr, l, speakText, sayBuddy],
   );
 
   return <Ctx.Provider value={value}>{children}</Ctx.Provider>;

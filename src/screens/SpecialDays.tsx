@@ -2,8 +2,8 @@ import { useMemo } from 'react';
 import { useStore } from '../state/store';
 import { SPECIAL_DAYS } from '../content/specialDays';
 import { HIJRI_MONTHS, daysUntil, specialDayFor, toHijri } from '../lib/hijri';
-import { speechLang } from '../i18n/types';
-import { speaker } from '../lib/speech';
+import { audio } from '../lib/audioService';
+import { speechClip } from '../lib/clips';
 import { AudioButton, Screen, useStopOnLeave } from '../components/ui';
 import { Scene } from '../components/art/Scene';
 import { Icon } from '../components/art/Icon';
@@ -54,7 +54,7 @@ export function SpecialDays() {
                   <h2 className="text-2xl font-extrabold leading-tight">{l(d.title)}</h2>
                   <p className="font-bold text-teal">{l(d.when)}</p>
                 </div>
-                <AudioButton size={52} label={tr('play')} onPlay={() => void speaker.say(say, { lang: speechLang[lang] })} />
+                <AudioButton id={`special-${d.id}`} size={52} label={tr('play')} onPlay={() => void audio.play(speechClip(say, lang), { id: `special-${d.id}` })} />
               </div>
               <ul className="mt-2 grid gap-2 px-2 pb-2">
                 {d.points.map((p, i) => (

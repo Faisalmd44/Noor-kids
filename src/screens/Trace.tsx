@@ -174,7 +174,7 @@ export function Trace({ id }: { id: string }) {
     <Screen title={`${tr('traceIt')} · ${letter.name}`}>
       <div className="flex items-center justify-between gap-3">
         <p className="font-bold text-ink-soft">{tr('traceHint')}</p>
-        <AudioButton size={52} label={tr('hearIt')} onPlay={() => void sayLetter(letter)} />
+        <AudioButton id={`letter-${letter.id}`} size={52} label={tr('hearIt')} onPlay={() => void sayLetter(letter)} />
       </div>
 
       <div ref={wrapRef} className="mx-auto mt-3 w-full max-w-[440px]">

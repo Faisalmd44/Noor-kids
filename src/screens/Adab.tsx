@@ -2,8 +2,8 @@ import { useState } from 'react';
 import { useStore } from '../state/store';
 import { ADAB } from '../content/adab';
 import { recordCompletion } from '../lib/progress';
-import { AR, speaker } from '../lib/speech';
-import { speechLang } from '../i18n/types';
+import { AR, audio } from '../lib/audioService';
+import { speechClip } from '../lib/clips';
 import { sfx } from '../lib/sfx';
 import { Screen, useStopOnLeave } from '../components/ui';
 import { Icon } from '../components/art/Icon';
@@ -21,7 +21,7 @@ export function Adab() {
     const now = !flipped[id];
     setFlipped((f) => ({ ...f, [id]: now }));
     if (now) {
-      void speaker.say(l(card.text), { lang: speechLang[lang] });
+      void audio.play(speechClip(l(card.text), lang), { id: `adab-${id}` });
       if (!progress.adab.includes(id)) {
         const r = award((p) => recordCompletion(p, 'adab', id), { quiet: true });
         if (r.newBadges.length) celebrate({ stars: 0, badges: r.newBadges });
@@ -30,7 +30,7 @@ export function Adab() {
         window.setTimeout(() => setPlus(null), 1200);
       }
     } else {
-      speaker.stop();
+      audio.stop();
     }
   };
 
@@ -72,7 +72,7 @@ export function Adab() {
                       tabIndex={0}
                       onClick={(e) => {
                         e.stopPropagation();
-                        void speaker.say(c.say!.ar, { lang: AR, rate: 0.8 });
+                        void audio.play({ text: c.say!.ar, lang: AR }, { id: `adab-say-${c.id}` });
                       }}
                       className="mt-1 flex items-center gap-2 rounded-full bg-mint px-4 py-1.5"
                     >

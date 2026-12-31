@@ -10,7 +10,7 @@ let greetedThisSession = false;
 
 /** Noor, the friendly companion on the home screen. */
 export function Buddy({ name }: { name: string }) {
-  const { tr, settings, updateSettings, speakText } = useStore();
+  const { tr, settings, updateSettings, sayBuddy } = useStore();
   const [line, setLine] = useState<string>(() => (name ? tr('helloName', { name }) : tr('buddyGreet')));
   const [mood, setMood] = useState<Mood>('happy');
   const idx = useRef(0);
@@ -22,7 +22,7 @@ export function Buddy({ name }: { name: string }) {
   useEffect(() => {
     if (greetedThisSession || !settings.buddyOn) return;
     greetedThisSession = true;
-    const id = window.setTimeout(() => void speakText(name ? tr('helloName', { name }) : tr('buddyGreet')), 600);
+    const id = window.setTimeout(() => void (name ? sayBuddy('helloName', { name }) : sayBuddy('buddyGreet')), 600);
     return () => window.clearTimeout(id);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
@@ -30,11 +30,12 @@ export function Buddy({ name }: { name: string }) {
   const talk = () => {
     sfx.pop();
     idx.current = (idx.current + 1) % LINES.length;
-    const text = tr(LINES[idx.current]);
+    const key = LINES[idx.current];
+    const text = tr(key);
     setLine(text);
     setMood('cheer');
     window.setTimeout(() => setMood('happy'), 1800);
-    if (settings.buddyOn) void speakText(text);
+    if (settings.buddyOn) void sayBuddy(key);
   };
 
   return (

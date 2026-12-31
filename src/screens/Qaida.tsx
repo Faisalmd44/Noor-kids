@@ -3,13 +3,15 @@ import { useStore } from '../state/store';
 import { useNav } from '../state/nav';
 import { LETTERS, type Letter } from '../content/letters';
 import { recordLetterHeard } from '../lib/progress';
-import { AR, speaker } from '../lib/speech';
+import { AR, SLOW, audio } from '../lib/audioService';
+import { letterClip } from '../lib/clips';
 import { sfx } from '../lib/sfx';
-import { AudioButton, Button, Screen, Segmented, useStopOnLeave } from '../components/ui';
+import { AudioButton, Button, RoundButton, Screen, Segmented, useStopOnLeave } from '../components/ui';
 import { Glyph } from '../components/art/Glyph';
 
+/** Plays letters/<id>.mp3, or speaks the letter name if the recording is missing. */
 export function sayLetter(letter: Letter, slow = false) {
-  return speaker.say(letter.nameAr, { lang: AR, rate: slow ? 0.6 : 0.85, clipId: `letter-${letter.id}` });
+  return audio.play(letterClip(letter), { id: `letter-${letter.id}`, speed: slow ? SLOW : 1 });
 }
 
 export function Qaida() {
@@ -38,7 +40,7 @@ export function Qaida() {
           onChange={(v) => setSlow(v === 'slow')}
           options={[
             { value: 'normal', label: tr('play') },
-            { value: 'slow', label: tr('slow') },
+            { value: 'slow', label: `${tr('slow')} 0.8×` },
           ]}
         />
       </div>
@@ -91,12 +93,14 @@ export function Qaida() {
                 <span className="arabic text-xl">{selected.example.ar}</span> · {l(selected.example.meaning)}
               </p>
               <div className="mt-2 flex gap-2">
-                <AudioButton size={48} label={tr('hearIt')} onPlay={() => void sayLetter(selected, slow)} />
+                <AudioButton id={`letter-${selected.id}`} size={48} label={tr('hearIt')} onPlay={() => void sayLetter(selected, slow)} />
+                <RoundButton glyph="replay" size={48} label={tr('replay')} className="bg-cream" onClick={() => void sayLetter(selected, slow)} />
                 <AudioButton
+                  id={`example-${selected.id}`}
                   size={48}
                   label={selected.example.tr}
                   className="!bg-mint"
-                  onPlay={() => void speaker.say(selected.example.ar, { lang: AR, rate: slow ? 0.6 : 0.85 })}
+                  onPlay={() => void audio.play({ text: selected.example.ar, lang: AR }, { id: `example-${selected.id}`, speed: slow ? SLOW : 1 })}
                 />
                 <Button variant="primary" className="min-h-12 flex-1 px-4 text-base" onClick={() => nav.push({ name: 'trace', id: selected.id })}>
                   <Glyph name="pencil" size={20} /> {tr('traceIt')}
