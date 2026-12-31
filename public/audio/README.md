@@ -1,19 +1,21 @@
 # Audio for Noor Kids
 
-Every clip the app can play, with its exact file name. All of them are generated with neural voices
-by `scripts/generate_audio.py` (Microsoft Edge neural TTS via `edge-tts`) and bundled into the APK.
+Every clip the app can play, with its exact file name. `scripts/generate_audio.py` generates them
+(ElevenLabs for English/Hindi narration, edge-tts for Arabic and the rest) and they are bundled into the APK.
 Replace any file with a human recording of the **same name** at any time; the generator never
 overwrites a file it did not create.
 
-> Generated file. After changing app content run `npm run audio:generate` (needs Python + internet),
+> Generated file. Run the **Generate audio** workflow (Actions tab) or `npm run audio:generate` locally,
 > `npm run audio:list` to refresh this README, and `npm run audio:check` to see what is missing.
 
 | Content | Voice used by the generator |
 | --- | --- |
-| Arabic (letters, examples, duas, surahs, phrases) | `ar-SA-ZariyahNeural`, Arabic script with tashkeel |
-| English | `en-IN-NeerjaNeural` |
-| Hindi and Hinglish | `hi-IN-SwaraNeural` (Devanagari text) |
-| Urdu | `ur-PK-UzmaNeural` |
+| Arabic: letters, examples, duas, surahs, phrases | edge-tts `ar-SA-ZariyahNeural` (never ElevenLabs) |
+| English/Hindi `buddy/`, `stories/`, `duas/meaning/` | ElevenLabs `eleven_multilingual_v2` (`ELEVENLABS_VOICE_ID`), stability 0.45, similarity 0.75 |
+| Same clips without ElevenLabs credits | edge-tts `en-IN-NeerjaNeural`, `hi-IN-SwaraNeural` |
+| Urdu | edge-tts `ur-PK-UzmaNeural` (ElevenLabs optional: Urdu is not an official multilingual v2 language) |
+
+Which provider made each file is recorded in `.generated.json`.
 
 Neural TTS reads Arabic well but is not tajweed recitation. For Quran, a qualified Qari's recording is best.
 

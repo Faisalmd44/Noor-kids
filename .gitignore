@@ -9,3 +9,4 @@ coverage/
 *.keystore
 *.jks
 .env
+scripts/__pycache__/
