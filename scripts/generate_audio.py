@@ -464,7 +464,7 @@ async def main() -> int:
 
     eleven_chars = sum(len(t.text) for t in eleven_tasks)
     print(
-        f"{len(jobs)} clips selected: {stats['done']} done, {stats["human"]} human/Qari recordings kept, "
+        f"{len(jobs)} clips selected: {stats['done']} done, {stats['human']} human/Qari recordings kept, "
         f"{stats['kept_better']} better-quality clips kept, {stats['stale_kept']} changed but skipped (--only-missing), "
         f"{stats['not_selected']} not handled by this provider."
     )
