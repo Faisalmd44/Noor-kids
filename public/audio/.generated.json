@@ -1,10 +1,234 @@
 {
+ "adab/en/animals": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "2f39f43f3c2ed22670bc792aecf80daa1e38a554",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "1c88d0a23e81dcca4b0798258d5c19b8c7d2560f"
+ },
+ "adab/en/clean": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "fb53b6520fb64bfcb8ea757d75591fb51202659e",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "e40929d6d0b4a6549a77738f9663b049f236a0e8"
+ },
+ "adab/en/honesty": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "133f0027a49b510e8fb5bb891f373b82df9b367e",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "ed2e42d60ec5faac3f1ef9285cee8901e8f18068"
+ },
+ "adab/en/kindness": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "13796133b80901a803f938b317e37c33b0a8b01a",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "030ae1c2a4e10be05cd17445d1b144dcc4e5b33d"
+ },
+ "adab/en/parents": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "cce7a628400251d88cefa032c1e0234778025294",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "2da495550e8b7db59b9cfb0d91bd17ff089094af"
+ },
+ "adab/en/right-hand": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "5a8c54d91b2fb10970d5ebf6710d4fc4c18406d4",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "8b529c52980af1b25e850f5b9cf19a3b4793f8d4"
+ },
+ "adab/en/salam": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "362eb0e119154662a77ff55f238adfa6898095c6",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "207a47957e07995c5234c0f5c1b12121e6940eae"
+ },
+ "adab/en/sharing": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "8bbdd656b3975466021fa2c7f02a936c831ccb4b",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "c428abfeb456bfbb7b60f60aab658b603c1e2ddc"
+ },
+ "adab/en/smile": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "7f2b01a58c5ffcce4e19b7cc186cdebc969428de",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "c1dfbcbcd180b5adeee8f04aa754ce9597d5a71f"
+ },
+ "adab/en/thanks": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "87c92ac272d38874edae91d59fe2153bc8206367",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "d142ccca7c2e8f1f6be08919b1d65b865facd491"
+ },
+ "adab/hi/animals": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "e17e9ffcf7c1a13f9768e9f6262fe6eb08604ef4",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "695bcd8c4db21c6f900159403873ebcdb4afb811"
+ },
+ "adab/hi/clean": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "bf18878a83b52eaa3f3cc3718a28036a3178be84",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "9f1422a4c3bc9bb979ba48d22441ebc5ce5c3ca4"
+ },
+ "adab/hi/honesty": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "f0b5ed58a577e13e1aa9c56097ed09430031d28a",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "98f694f2d63302f454ad1301268bd6a58e5cdb57"
+ },
+ "adab/hi/kindness": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "fbc251c2a632009e9ac133d72dae6ba43fe5802c",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "2fbcaa63c795eb794c96a00389150cdcd53c93b3"
+ },
+ "adab/hi/parents": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "b96587b84c40aac9cd3c45a62e6fb22013f0df0a",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "4a6120e060fa56bb8fd6efbb954a6535c4b03d8b"
+ },
+ "adab/hi/right-hand": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "5e408d0f23a078c66621266a7d64b6699c374abe",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "09bbe247c0233a112a983b8de2d88051272549ad"
+ },
+ "adab/hi/salam": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "e02ee34a8f2bc17db6aaf9448aeab30ae94a11ec",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "baea321b632ab3bccceba9ff136286341de82b27"
+ },
+ "adab/hi/sharing": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "5ce59d5bc1242a46116ae78f7c1924f6eecb69a0",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "4abfce7fa4b3bd04eb6330d575ca305009a1eab8"
+ },
+ "adab/hi/smile": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "cf406227e86d516f7b84a1bbcc6f9f6feb18f0b2",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "43a58d5e812257991ea9919ea988ab3daabd3ab7"
+ },
+ "adab/hi/thanks": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "a6888110ba4e0e39f2fb2a1a6f7c4cf0f60f0f75",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "9975af09bbcaa861826480312308e6dffc216098"
+ },
+ "adab/ur/animals": {
+  "provider": "edge",
+  "voice": "ur-PK-UzmaNeural",
+  "text_hash": "1a556a8712a0f3369c1c53b7df7bc1beb1e1d2a0",
+  "render_hash": "c568091e8503ecf20586179aff7f263bc42db002",
+  "file_sha1": "a75feb1380d3c3a8d0981440a5717e4c3f831908"
+ },
+ "adab/ur/clean": {
+  "provider": "edge",
+  "voice": "ur-PK-UzmaNeural",
+  "text_hash": "75af5cdf0c89a06b1ef9245933b9b151c545e5e4",
+  "render_hash": "c568091e8503ecf20586179aff7f263bc42db002",
+  "file_sha1": "2933a1eed9c8350101d4b653273a1ba3ca3c0fc9"
+ },
+ "adab/ur/honesty": {
+  "provider": "edge",
+  "voice": "ur-PK-UzmaNeural",
+  "text_hash": "9031a68f2831ae903d2f28f6e881ba02b209f2b4",
+  "render_hash": "c568091e8503ecf20586179aff7f263bc42db002",
+  "file_sha1": "93bc977ccc2c435025b3feb682ff69e2e2b7d452"
+ },
+ "adab/ur/kindness": {
+  "provider": "edge",
+  "voice": "ur-PK-UzmaNeural",
+  "text_hash": "cb8d56504890b7e803ddd3b278183e8ca66e0037",
+  "render_hash": "c568091e8503ecf20586179aff7f263bc42db002",
+  "file_sha1": "b960780a5f4e79bca22a56984d9b4a0e72832224"
+ },
+ "adab/ur/parents": {
+  "provider": "edge",
+  "voice": "ur-PK-UzmaNeural",
+  "text_hash": "7d75167bb1f3835b41a060c7418f1faa85038b9c",
+  "render_hash": "c568091e8503ecf20586179aff7f263bc42db002",
+  "file_sha1": "53058147534bfa5fa544dc4068f309fb96c1d609"
+ },
+ "adab/ur/right-hand": {
+  "provider": "edge",
+  "voice": "ur-PK-UzmaNeural",
+  "text_hash": "1bfa3f19b005b20b2484da36554389ad67c72920",
+  "render_hash": "c568091e8503ecf20586179aff7f263bc42db002",
+  "file_sha1": "cf6ff0aef50371f607229c15ba599d30b9ff09ef"
+ },
+ "adab/ur/salam": {
+  "provider": "edge",
+  "voice": "ur-PK-UzmaNeural",
+  "text_hash": "faf924811bad876770c2c8f6ca439ffb4bce1fe2",
+  "render_hash": "c568091e8503ecf20586179aff7f263bc42db002",
+  "file_sha1": "f32f6dd21287eccaa14b4b91f53afc2a3ff2c01b"
+ },
+ "adab/ur/sharing": {
+  "provider": "edge",
+  "voice": "ur-PK-UzmaNeural",
+  "text_hash": "798cee025f6c4ae3967488104aa6cf725185d0ae",
+  "render_hash": "c568091e8503ecf20586179aff7f263bc42db002",
+  "file_sha1": "b0fa619709148aa2a050ca36f0cfb2f8e351e7c7"
+ },
+ "adab/ur/smile": {
+  "provider": "edge",
+  "voice": "ur-PK-UzmaNeural",
+  "text_hash": "7613b7a2a7592506ce0968e4d92b2b0594a1fb7e",
+  "render_hash": "c568091e8503ecf20586179aff7f263bc42db002",
+  "file_sha1": "b6e968e82436d52bd72d0570b21e0321369927a9"
+ },
+ "adab/ur/thanks": {
+  "provider": "edge",
+  "voice": "ur-PK-UzmaNeural",
+  "text_hash": "1671b3aefdc6e92ef5ae60b6d491f1719f3026f8",
+  "render_hash": "c568091e8503ecf20586179aff7f263bc42db002",
+  "file_sha1": "35621f7e70967ad4ab04e48a0b8762c8e6eb3e7a"
+ },
  "buddy/en/alhamdulillah": {
   "provider": "elevenlabs",
   "voice": "XrExE9yKIg1WjnnlVkGX",
   "text_hash": "00a1b9448e7417cb59ae2250b2680cfd9b78a094",
   "render_hash": "3188d4c59ca3dfcf2266b3db1100bf06769c37e3",
   "file_sha1": "1d5c54a603201e7befeb37c895301ae5fdfa8ef5"
+ },
+ "buddy/en/bedtime": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "a66acd76d350320c44221204fa26ebe55870f238",
+  "render_hash": "3188d4c59ca3dfcf2266b3db1100bf06769c37e3",
+  "file_sha1": "657a65acc6f00456c8baa82ee8ec359561d0aec8"
+ },
+ "buddy/en/good-night": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "ccae951316a22e81a4506d4d801f93c653377bf2",
+  "render_hash": "3188d4c59ca3dfcf2266b3db1100bf06769c37e3",
+  "file_sha1": "a07d8e0feff7d77634fda8aabd4703aed0738a02"
  },
  "buddy/en/lets-learn": {
   "provider": "elevenlabs",
@@ -48,6 +272,20 @@
   "render_hash": "3188d4c59ca3dfcf2266b3db1100bf06769c37e3",
   "file_sha1": "15be6d7289d52d23affa2214f5c37f9be22e3a65"
  },
+ "buddy/hi/bedtime": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "cc3dd8d63ae14bc8f375de48ec8d446c36d7e9a9",
+  "render_hash": "3188d4c59ca3dfcf2266b3db1100bf06769c37e3",
+  "file_sha1": "add44a9aa22237e9802531edcd7f396ffcc3c477"
+ },
+ "buddy/hi/good-night": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "f82dc18c68ae40c6c8a517cec00cd8b6aed744a6",
+  "render_hash": "3188d4c59ca3dfcf2266b3db1100bf06769c37e3",
+  "file_sha1": "c8d411a6fb90ba52c8d7d2f193ee821b0e4e70b0"
+ },
  "buddy/hi/lets-learn": {
   "provider": "elevenlabs",
   "voice": "XrExE9yKIg1WjnnlVkGX",
@@ -89,6 +327,20 @@
   "provider": "edge",
   "text_hash": "44229a1215574d42fcab659eac55a98f3e7d79e8",
   "render_hash": "f6f69d1f300b54915be704b0f67a1b3dc3a1acdf"
+ },
+ "buddy/ur/bedtime": {
+  "provider": "edge",
+  "voice": "ur-PK-UzmaNeural",
+  "text_hash": "62b72e069377acd8ef17193aa741a00fa05ae989",
+  "render_hash": "f6f69d1f300b54915be704b0f67a1b3dc3a1acdf",
+  "file_sha1": "81236dd73106e60895b0a2ab13feea9b7df376d7"
+ },
+ "buddy/ur/good-night": {
+  "provider": "edge",
+  "voice": "ur-PK-UzmaNeural",
+  "text_hash": "8d8f0e1eab873cad252135700a62be8e62db6a03",
+  "render_hash": "f6f69d1f300b54915be704b0f67a1b3dc3a1acdf",
+  "file_sha1": "1cc3c139a2bae79ed660fc88fd9f55b46372a539"
  },
  "buddy/ur/lets-learn": {
   "file_sha1": "610b9175996872ecf095758306d77ed48b3ac79d",
@@ -460,6 +712,426 @@
   "text_hash": "9d28faf6af461e328fd9f1dfe4f53f43a8f6ad70",
   "render_hash": "8b951343e0a2d386f2706db59f13e008f2d4a2b2",
   "file_sha1": "144025d67047dabc9f922214d030cda9591cd338"
+ },
+ "guides/en/salah-01": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "313da05470577c0c86922d33f4d3cb60062e9567",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "cceafc6ab629b6c881755cc856cea3e3beaebc17"
+ },
+ "guides/en/salah-02": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "4d9b82989da0a1ff7e767805bab38f4a16edae31",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "9b735c83683fd79e006d8f37389ec23d875aaf2f"
+ },
+ "guides/en/salah-03": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "a17aefe76b809dd8586904110ef107bb197c73a0",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "e139a4f8e571d512aa66393fe732028987759bcc"
+ },
+ "guides/en/salah-04": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "8ee34a2f1e3c110b62ae70e25706d60f5d4432fa",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "b97a2357d516bd42fec092a5f92ebf55c7f3e934"
+ },
+ "guides/en/salah-05": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "e143c8cbd5866ec92efe0ae5ad640ab1731a7825",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "b65a06aaaf76d784d894af95c6da6fe9663f90cb"
+ },
+ "guides/en/salah-06": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "70bbec6d30409c75fa7eb23fbd0700585ebbbc83",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "7607a034f30d8a4f628c6b1f5ca24d40ab588842"
+ },
+ "guides/en/salah-07": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "3e7bf318ed588491c1a43fa206d7f1c4404fdbf7",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "5c16730df844cd57828ed5e3b0d9b47a6314744e"
+ },
+ "guides/en/salah-08": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "6031923a42daf18b2c97a2248d839d0a96c3aa71",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "ebf2a8c74695af9743bf34c832acdb30d414763c"
+ },
+ "guides/en/salah-09": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "26e6a4ce959cc200852096de407a143b6d11853e",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "1a92db63ecab865986630c0304648ca2e7c964dc"
+ },
+ "guides/en/salah-10": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "c70109ea133712d197faa806037e166f9cc967f7",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "84528b604b0c2544ab3f07440aa542990f9b6fcf"
+ },
+ "guides/en/wudu-01": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "2b81d2276a2f7a6ddaa60885c908fdb018caafcb",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "9af393e41accecc4e4b64c14c0cd5d121fe5ae4d"
+ },
+ "guides/en/wudu-02": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "139cde389b140bcf29027556472c6613d8493e21",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "8bf06f30009009f256c1387d36309ac050b6d8e6"
+ },
+ "guides/en/wudu-03": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "9b4b8dc0e5f61048bdb4fc0166ee9a2db2b8538b",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "d9da2d3d4ad5dd303243b238c538bd05be053b57"
+ },
+ "guides/en/wudu-04": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "dec90dc00d291b06ce68088dd3f2125b6718a0cf",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "00499318c48719f5f4c8251625533932c6242ead"
+ },
+ "guides/en/wudu-05": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "3a844544a7d53e4ff7374f2a28773794b2664222",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "f6db1c346881606798049e5c57e4f88dd0f9cf9b"
+ },
+ "guides/en/wudu-06": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "7535797402083b7a7c7929b93bf07e6882a2ee51",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "a59fdcac1c33f1f150f5f557ee7d5b8a9efda3c7"
+ },
+ "guides/en/wudu-07": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "f55fecc7b956837395e3968f6f77a1f0abd692d5",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "bbe51cd016fa3f71dcdc39ace807caa2a6554da2"
+ },
+ "guides/en/wudu-08": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "899abb12354711cd1e133fbe8f9f9f5974c6ca7b",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "f25da5b9573778a7033b19daaacb27b7196f08de"
+ },
+ "guides/en/wudu-09": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "5c748c7813656b2e389c3f37708c49a48a9d5a04",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "fa13e31ab9c44e13dc4efea29f79ea5767a6ff47"
+ },
+ "guides/en/wudu-10": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "541d2fe7a4a41c81f03c10271f57fe93e6b30109",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "8fd75969aad959a132c03fdb7725e2223aca3b3e"
+ },
+ "guides/hi/salah-01": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "a0a3682941eba2614fad1f5b338f11ebb3eb84dd",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "22ec1cf965458a09dc43060c6ad2a77d822f7fa4"
+ },
+ "guides/hi/salah-02": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "26437282de8926775c9a4442dff7059c03d77808",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "0f11c508ff3ef4f454c5a28f3bc743fd4dd58c37"
+ },
+ "guides/hi/salah-03": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "e57f8b646b2195d7417c5ff470cbdccc50278acd",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "e9fce2015f3cc3f7472bd768a2673d278b1753af"
+ },
+ "guides/hi/salah-04": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "7b79b26fcfd79c3a20c68407901c5f7d287a79b8",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "66373f396ce504a67e6c1e5b9896860524d41f0d"
+ },
+ "guides/hi/salah-05": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "54d41bd3c524375d887daa615ac54da17e990c64",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "b8fca03447c0391b120887762c74472f26d29f2c"
+ },
+ "guides/hi/salah-06": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "cf4809d9ae5e98f422b9e87fa40cfa0479fc0d65",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "b1d1275066372cf966e237ebb40a76b4253f241e"
+ },
+ "guides/hi/salah-07": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "5c8f69562cc88b8dadee23cbcef705064b75a209",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "e84daaff0d638fdbafdcd57c6ac432590775d78e"
+ },
+ "guides/hi/salah-08": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "83f7494b73b375a43d4d2a8e8f3e3dbcd909d4c7",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "44b1f3e77e67287a508124e2b323b5f942b37f5c"
+ },
+ "guides/hi/salah-09": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "d455f18ff7b9cfa0b443161dacc2015072334d75",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "99864a53e2466fedda1ce553f5a1cad6049061ec"
+ },
+ "guides/hi/salah-10": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "39a33667569c6ed9dd5d65eadf4b2d55ff3a7fcf",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "cf22b25924890db9055afc18e6ff2a74428ab815"
+ },
+ "guides/hi/wudu-01": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "d3cf6cd20f6c2d230249cf395d1a0fbec9433759",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "fecd59a8f89f7f4c9ee9a6c6139075e8f3f6dcc4"
+ },
+ "guides/hi/wudu-02": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "214dac8ba02634ca782b44c18e42d2d9c719a0f9",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "8f644af4a53a98eed47bbb98c5b804e94fc249e9"
+ },
+ "guides/hi/wudu-03": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "8047a444fff6eb2da6a79c36550dd0489c6872ed",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "edee1f03559d80dd451b816fa1e06d2b94ea9f96"
+ },
+ "guides/hi/wudu-04": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "ab70d55f44a14c6ae1a3600fb8c3578c78e7ff95",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "a8cb16f32535184877d390d595196287e2053ae9"
+ },
+ "guides/hi/wudu-05": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "9678c2a40c646c8124818d3589b5d74a575562fe",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "6c537ca64ce6a866ff60bc0b00a87a4744e0af6c"
+ },
+ "guides/hi/wudu-06": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "a3953dd45084ee59ee47908757688580db21b9b2",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "cfcb8b7dea7d27a51f02e92661abbd26eb03bca9"
+ },
+ "guides/hi/wudu-07": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "825125d81b2b3e4b2602654c09da893ee7b61775",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "154655d7f5b0fe9cb3389c7f5f8ba0cc9e7aef7a"
+ },
+ "guides/hi/wudu-08": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "574cd7251a3a274c890ee4f0a86483a68af72674",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "b6fe27ca77210bb86f1111518bfc44e366056935"
+ },
+ "guides/hi/wudu-09": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "5d301c1ef5cbfb4baea41876e34d3031d464afab",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "f565a7e17441b7bbbd56260559f5154a37123bf6"
+ },
+ "guides/hi/wudu-10": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "41f9dd52f03760a65c67197af878e151b309455a",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "05bbdb75315c4a16f43c799e4845a52d04471839"
+ },
+ "guides/ur/salah-01": {
+  "provider": "edge",
+  "voice": "ur-PK-UzmaNeural",
+  "text_hash": "851934024e867211abb4291c3a31c3f8a88f653b",
+  "render_hash": "c568091e8503ecf20586179aff7f263bc42db002",
+  "file_sha1": "255f103f938e1264cced973c30eea2f90c23b865"
+ },
+ "guides/ur/salah-02": {
+  "provider": "edge",
+  "voice": "ur-PK-UzmaNeural",
+  "text_hash": "8a01a1e37da48c766f7de90d504d9cc79c2f036c",
+  "render_hash": "c568091e8503ecf20586179aff7f263bc42db002",
+  "file_sha1": "5d034ef10c5073619c2ebcfbb8178deccd6f024d"
+ },
+ "guides/ur/salah-03": {
+  "provider": "edge",
+  "voice": "ur-PK-UzmaNeural",
+  "text_hash": "f5138610962c8d90035c9fac63bf46382c4d2b15",
+  "render_hash": "c568091e8503ecf20586179aff7f263bc42db002",
+  "file_sha1": "0fcb31d0a28c0a78dc67fd1a0b8137039f9a2f10"
+ },
+ "guides/ur/salah-04": {
+  "provider": "edge",
+  "voice": "ur-PK-UzmaNeural",
+  "text_hash": "6f5e70513a63bf620bda47b93591a3b3b1565572",
+  "render_hash": "c568091e8503ecf20586179aff7f263bc42db002",
+  "file_sha1": "746a86b54df2adabfc3d8bd6ec86222e2ece0daf"
+ },
+ "guides/ur/salah-05": {
+  "provider": "edge",
+  "voice": "ur-PK-UzmaNeural",
+  "text_hash": "cba964f65a5b7e42465c1ab7e9d8a065399e1807",
+  "render_hash": "c568091e8503ecf20586179aff7f263bc42db002",
+  "file_sha1": "9cc3b65281945d20d22d80f30502252356bd2ddd"
+ },
+ "guides/ur/salah-06": {
+  "provider": "edge",
+  "voice": "ur-PK-UzmaNeural",
+  "text_hash": "bec6cd1576dc5212c9d5ff8b2d7f9993a6003e2f",
+  "render_hash": "c568091e8503ecf20586179aff7f263bc42db002",
+  "file_sha1": "632a553ad01cf5e974e19848301ec4a46688d1cb"
+ },
+ "guides/ur/salah-07": {
+  "provider": "edge",
+  "voice": "ur-PK-UzmaNeural",
+  "text_hash": "84526333d4052529540574bb2273b2b0bfc59c7f",
+  "render_hash": "c568091e8503ecf20586179aff7f263bc42db002",
+  "file_sha1": "9aa571c92f2a61485fbf553eb4648af1f9c8b254"
+ },
+ "guides/ur/salah-08": {
+  "provider": "edge",
+  "voice": "ur-PK-UzmaNeural",
+  "text_hash": "3e21fde12100a01f6dd77d74ff8f14db1286bffc",
+  "render_hash": "c568091e8503ecf20586179aff7f263bc42db002",
+  "file_sha1": "188eb782ba849cf747b3b4a357041135ac9499c4"
+ },
+ "guides/ur/salah-09": {
+  "provider": "edge",
+  "voice": "ur-PK-UzmaNeural",
+  "text_hash": "37c3b999f418c35e31b63bff14184305dc426574",
+  "render_hash": "c568091e8503ecf20586179aff7f263bc42db002",
+  "file_sha1": "101abbcc6b935285aaa8cccb6d721473870175d5"
+ },
+ "guides/ur/salah-10": {
+  "provider": "edge",
+  "voice": "ur-PK-UzmaNeural",
+  "text_hash": "ea3562f84af8c0ce545fb4f2ac2358fed30f1b07",
+  "render_hash": "c568091e8503ecf20586179aff7f263bc42db002",
+  "file_sha1": "5b2c48d7c34e28206cabfda40447a756c47b76d8"
+ },
+ "guides/ur/wudu-01": {
+  "provider": "edge",
+  "voice": "ur-PK-UzmaNeural",
+  "text_hash": "bcc4047374b99ddae975bdc80c0bd14e244f26bc",
+  "render_hash": "c568091e8503ecf20586179aff7f263bc42db002",
+  "file_sha1": "01d9dd0237a2163ffd1e3577b821444cb23ca644"
+ },
+ "guides/ur/wudu-02": {
+  "provider": "edge",
+  "voice": "ur-PK-UzmaNeural",
+  "text_hash": "933811328f95dd31770344092239264eb947cab5",
+  "render_hash": "c568091e8503ecf20586179aff7f263bc42db002",
+  "file_sha1": "81d511f81bea98f00104b25a9437523d58bd8476"
+ },
+ "guides/ur/wudu-03": {
+  "provider": "edge",
+  "voice": "ur-PK-UzmaNeural",
+  "text_hash": "8b8459b1a45cd74d1b012e65af6ad78ce5097f5e",
+  "render_hash": "c568091e8503ecf20586179aff7f263bc42db002",
+  "file_sha1": "5037c82d02d1abfc80a3d0e0b7975f67e84dc78d"
+ },
+ "guides/ur/wudu-04": {
+  "provider": "edge",
+  "voice": "ur-PK-UzmaNeural",
+  "text_hash": "4100a7a48666546fee9a4d3c70450806654572e6",
+  "render_hash": "c568091e8503ecf20586179aff7f263bc42db002",
+  "file_sha1": "8aeaa0df3a07d7228e41562949686c97d102b2e5"
+ },
+ "guides/ur/wudu-05": {
+  "provider": "edge",
+  "voice": "ur-PK-UzmaNeural",
+  "text_hash": "d6e5385739dfb6b1810675a566d9f8152fa7bcee",
+  "render_hash": "c568091e8503ecf20586179aff7f263bc42db002",
+  "file_sha1": "2dc2cb8a851d0e82d616421bd3097b5945a3777e"
+ },
+ "guides/ur/wudu-06": {
+  "provider": "edge",
+  "voice": "ur-PK-UzmaNeural",
+  "text_hash": "098c6a429dd37d9e7e70cb916ba736fc3a6088cf",
+  "render_hash": "c568091e8503ecf20586179aff7f263bc42db002",
+  "file_sha1": "7505412d1137bd6ed187c3d297597810c4981e1b"
+ },
+ "guides/ur/wudu-07": {
+  "provider": "edge",
+  "voice": "ur-PK-UzmaNeural",
+  "text_hash": "2409b5dab5caf7fd364d5c55f2ef513a17864a5d",
+  "render_hash": "c568091e8503ecf20586179aff7f263bc42db002",
+  "file_sha1": "64d22a3ae05dc82af7c0fbcac8ac045cfcee5d75"
+ },
+ "guides/ur/wudu-08": {
+  "provider": "edge",
+  "voice": "ur-PK-UzmaNeural",
+  "text_hash": "18552b2b73ea415a763fa6ea94585705509ccca7",
+  "render_hash": "c568091e8503ecf20586179aff7f263bc42db002",
+  "file_sha1": "72c7acc94220ed80893e215567bba0f9215e2058"
+ },
+ "guides/ur/wudu-09": {
+  "provider": "edge",
+  "voice": "ur-PK-UzmaNeural",
+  "text_hash": "4a291b52ba1ceb25fcabba36b85c1dd296686985",
+  "render_hash": "c568091e8503ecf20586179aff7f263bc42db002",
+  "file_sha1": "157e161efd41505ed0f042010b35fc5eac12d259"
+ },
+ "guides/ur/wudu-10": {
+  "provider": "edge",
+  "voice": "ur-PK-UzmaNeural",
+  "text_hash": "70d8e0559338458367a93debbd659b902a2dc270",
+  "render_hash": "c568091e8503ecf20586179aff7f263bc42db002",
+  "file_sha1": "025e62ce38dbd757d99999ed3eb257b8448c2d5a"
  },
  "letters/ain": {
   "provider": "edge",
@@ -936,6 +1608,846 @@
   "text_hash": "30e1b61abbdd15333db8b050444b23215766cf8c",
   "render_hash": "8b951343e0a2d386f2706db59f13e008f2d4a2b2",
   "file_sha1": "77c2ed32abf7d252e94162e70c84c5d4b0cc0c7a"
+ },
+ "quiz/en/dua-after-eating": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "661cad5fbdfc6ea9c57727b859afabe267e749a6",
+  "render_hash": "cd86391dab3dd102718f7263ea6ed8b0751a41a0",
+  "file_sha1": "b8dad416d5d1d838668c9be8f65cb2f0b8c3e6ab"
+ },
+ "quiz/en/dua-after-sneezing": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "de978ac73f3ccb8f2dbb3883a573e0ee12f744a3",
+  "render_hash": "cd86391dab3dd102718f7263ea6ed8b0751a41a0",
+  "file_sha1": "c39bfa7277be349aabb703c5ab087dfae1f68413"
+ },
+ "quiz/en/dua-before-eating": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "6c50985b2dd6e5aa625446cad80dc25afbcb5256",
+  "render_hash": "cd86391dab3dd102718f7263ea6ed8b0751a41a0",
+  "file_sha1": "933f3946eda02f243925407a551bec5af5f8e57f"
+ },
+ "quiz/en/dua-entering-masjid": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "7f0dce198ea4c5f23e67f27eee3bc407b58bfa4f",
+  "render_hash": "cd86391dab3dd102718f7263ea6ed8b0751a41a0",
+  "file_sha1": "925f148266dd07a9a60396f48343efeff35496b1"
+ },
+ "quiz/en/dua-entering-washroom": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "6b41d100cc7b1d23341cbd2242e9eacca3673bdb",
+  "render_hash": "cd86391dab3dd102718f7263ea6ed8b0751a41a0",
+  "file_sha1": "c77d6a44074067733656423e98723ec0771c3d87"
+ },
+ "quiz/en/dua-for-parents": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "93273b394bb9c2325b78c77d4a515b0daf434f82",
+  "render_hash": "cd86391dab3dd102718f7263ea6ed8b0751a41a0",
+  "file_sha1": "3f557f3c8ba41b5928d423089e3f8d713c0246a6"
+ },
+ "quiz/en/dua-leaving-home": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "b9f30b9cc52a8c3ec4585bcca803c69c19c7c145",
+  "render_hash": "cd86391dab3dd102718f7263ea6ed8b0751a41a0",
+  "file_sha1": "fd4e1e5591282fdf6fad8ea3694e55dca5d7606a"
+ },
+ "quiz/en/dua-leaving-washroom": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "5a6889c2ada1ab76186520e375bcaa97c2d646f4",
+  "render_hash": "cd86391dab3dd102718f7263ea6ed8b0751a41a0",
+  "file_sha1": "0ea1d57057660d9bfc9b5d11284a5b1082e2242b"
+ },
+ "quiz/en/dua-more-knowledge": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "7f929a2dc78df25c74ded6bb4c89b5811563051c",
+  "render_hash": "cd86391dab3dd102718f7263ea6ed8b0751a41a0",
+  "file_sha1": "c096e4e32f98e3894a703b5b28540930546c0046"
+ },
+ "quiz/en/dua-sleeping": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "8b662274deb2afac40ed57694b6da0b6efb68cd6",
+  "render_hash": "cd86391dab3dd102718f7263ea6ed8b0751a41a0",
+  "file_sha1": "0c6b5ceb1d1bdf947b495c45916322503bd53f93"
+ },
+ "quiz/en/dua-travelling": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "ec890cb0164c8fe795db46b25aaa5ef961ec9890",
+  "render_hash": "cd86391dab3dd102718f7263ea6ed8b0751a41a0",
+  "file_sha1": "469a2ba024fb65faf877e25f68bf817ba821adca"
+ },
+ "quiz/en/dua-waking-up": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "5c1b88ed89d652b1db0db2b7387bb1ceedd2d267",
+  "render_hash": "cd86391dab3dd102718f7263ea6ed8b0751a41a0",
+  "file_sha1": "4bb66ab49813ffa1e6760cbefd3b824942f928d0"
+ },
+ "quiz/en/trivia-amin": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "4013cbb0c7e0a1b89df2b6a4085e99be8d285d1b",
+  "render_hash": "cd86391dab3dd102718f7263ea6ed8b0751a41a0",
+  "file_sha1": "68e0482cb7708c94b3a0b5a050bbdb41e44fce44"
+ },
+ "quiz/en/trivia-ark": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "cfa8a42957d3a1a38cb6b068a3cd85bf731fb4a6",
+  "render_hash": "cd86391dab3dd102718f7263ea6ed8b0751a41a0",
+  "file_sha1": "0eaf245ca9865c34c91ba69d5c2745b7a4681192"
+ },
+ "quiz/en/trivia-before-eat": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "3f5865f5145a36859468d9fa14f447f208a8251a",
+  "render_hash": "cd86391dab3dd102718f7263ea6ed8b0751a41a0",
+  "file_sha1": "6945a713a2001234c8a8a38e110af192e721bf29"
+ },
+ "quiz/en/trivia-before-salah": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "2e29e45767ca3ca981ef6719427a3a1ba58e8be5",
+  "render_hash": "cd86391dab3dd102718f7263ea6ed8b0751a41a0",
+  "file_sha1": "7b712156c2c498aeebe248cb2828a899ebaec2b3"
+ },
+ "quiz/en/trivia-book": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "d9ba6e66a4b5c640d2fa46e23ae42c65b595c6e2",
+  "render_hash": "cd86391dab3dd102718f7263ea6ed8b0751a41a0",
+  "file_sha1": "d2461d1da91b8e1e075f7a0569bdee5d973d58d0"
+ },
+ "quiz/en/trivia-born": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "5be495dc10d70f87b5993b037e6b41e81a2f761a",
+  "render_hash": "cd86391dab3dd102718f7263ea6ed8b0751a41a0",
+  "file_sha1": "0284eef7bbb5a3e7657124bbe771eadf41cebcde"
+ },
+ "quiz/en/trivia-camel": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "fd55f264acd03fb64129e79a5d1c6ac8e8a657e7",
+  "render_hash": "cd86391dab3dd102718f7263ea6ed8b0751a41a0",
+  "file_sha1": "985cccb82e1b8decb5fbfcfee29903244900553f"
+ },
+ "quiz/en/trivia-creator": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "ed02340bd2560dbfd13f66db2cd3e8a161b5cd25",
+  "render_hash": "cd86391dab3dd102718f7263ea6ed8b0751a41a0",
+  "file_sha1": "8d3f6d7128a78aef8e6d65bce4284c9e2f73f4e9"
+ },
+ "quiz/en/trivia-eid-after": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "091b8dff184cfc1fbae92582b9cf2785ad30765a",
+  "render_hash": "cd86391dab3dd102718f7263ea6ed8b0751a41a0",
+  "file_sha1": "fe763b2197dd0bb2d3accbfdab95967ca0ae71a9"
+ },
+ "quiz/en/trivia-fajr": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "5bad9b3b2fd0366319900c327a46a86716be8ae9",
+  "render_hash": "cd86391dab3dd102718f7263ea6ed8b0751a41a0",
+  "file_sha1": "d89ec07c25ee6da0183d2cb7af49026ea681281e"
+ },
+ "quiz/en/trivia-fasting": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "7f25842a58852d6f0c6d6c7988bcf3dc22ff1d62",
+  "render_hash": "cd86391dab3dd102718f7263ea6ed8b0751a41a0",
+  "file_sha1": "097813daa87a47381e4730c6a62470c1cfed038d"
+ },
+ "quiz/en/trivia-fire": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "0e1f3c431aabe0f07d796f9bf679ee03039958b5",
+  "render_hash": "cd86391dab3dd102718f7263ea6ed8b0751a41a0",
+  "file_sha1": "1d2853e5ba0b506b0e3e6edcf6a5ffa12e6a0617"
+ },
+ "quiz/en/trivia-first-month": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "d118323b3acf7e7269ad3626dfc791c82ebabd2e",
+  "render_hash": "cd86391dab3dd102718f7263ea6ed8b0751a41a0",
+  "file_sha1": "80fff2d8b6828651aabf1a5ad109b39334eee11f"
+ },
+ "quiz/en/trivia-first-surah": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "d6f3d261a3114340a10c8a2df0707a66cb480dd3",
+  "render_hash": "cd86391dab3dd102718f7263ea6ed8b0751a41a0",
+  "file_sha1": "004dd19590dde8d8c8f619b81de49f782b2f2dde"
+ },
+ "quiz/en/trivia-greet": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "59b961cb5ec08f5ab1f3e027ef6dea4ca3825bdd",
+  "render_hash": "cd86391dab3dd102718f7263ea6ed8b0751a41a0",
+  "file_sha1": "4db24028c24aa94f03fb564c2d1bad33f7b84f83"
+ },
+ "quiz/en/trivia-kursi": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "4addb81b737da677e0f8e82834d87700ab0453b5",
+  "render_hash": "cd86391dab3dd102718f7263ea6ed8b0751a41a0",
+  "file_sha1": "25a12516681f3d2b17d8fd687e51deaf73fe6469"
+ },
+ "quiz/en/trivia-last-surah": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "83291d7bfb67adb6f3bab710ba2cca08b5064a06",
+  "render_hash": "cd86391dab3dd102718f7263ea6ed8b0751a41a0",
+  "file_sha1": "7fea9055f74695343bfada47921f34902862dc01"
+ },
+ "quiz/en/trivia-letters": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "6902c967dd81502d5a75938c9b7df164fceac0df",
+  "render_hash": "cd86391dab3dd102718f7263ea6ed8b0751a41a0",
+  "file_sha1": "78f9db34581ff0deee6c308d87c908428ef55f2f"
+ },
+ "quiz/en/trivia-prayers": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "5b5b8611dd2977f16ed75d9b7c4018b8fc484e72",
+  "render_hash": "cd86391dab3dd102718f7263ea6ed8b0751a41a0",
+  "file_sha1": "5a848caf33209e2c200bfa7210f11134998bf4ae"
+ },
+ "quiz/en/trivia-ruku": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "436714e84593c9c9dc5f2173f9259ca919a16d75",
+  "render_hash": "cd86391dab3dd102718f7263ea6ed8b0751a41a0",
+  "file_sha1": "60758dcb61aa73ac00eb0abf4c6f7385db7fe6db"
+ },
+ "quiz/en/trivia-sajdah": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "a477cbcdaca012ed228fb7927038041efd063b43",
+  "render_hash": "cd86391dab3dd102718f7263ea6ed8b0751a41a0",
+  "file_sha1": "c0dea9896753303f5bdc63ed6c8c97a8ec19806e"
+ },
+ "quiz/en/trivia-shepherd": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "1bec36d8d26252669b18500731ae0d4de730af43",
+  "render_hash": "cd86391dab3dd102718f7263ea6ed8b0751a41a0",
+  "file_sha1": "59fc5bca4f2787e738dba37009631fac750a0132"
+ },
+ "quiz/en/trivia-sneeze": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "a73dd78dc11b060b7db9a29eba3c92ed07f506e6",
+  "render_hash": "cd86391dab3dd102718f7263ea6ed8b0751a41a0",
+  "file_sha1": "95b6286ccc927c6de0366c976d869103fa6f8525"
+ },
+ "quiz/en/trivia-whale": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "82f9b49a2001886fb9605e9b7e5411d148e37c1d",
+  "render_hash": "cd86391dab3dd102718f7263ea6ed8b0751a41a0",
+  "file_sha1": "324c02a8c1047713927d12de9e7ee9981b6e7c53"
+ },
+ "quiz/hi/dua-after-eating": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "44300044952f1c09eccb136b30088800d1c18767",
+  "render_hash": "cd86391dab3dd102718f7263ea6ed8b0751a41a0",
+  "file_sha1": "b2863915c7149d3df0761891a3356cd7adae5d44"
+ },
+ "quiz/hi/dua-after-sneezing": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "32d44c691ba4065710e654fe182760203c7e72cf",
+  "render_hash": "cd86391dab3dd102718f7263ea6ed8b0751a41a0",
+  "file_sha1": "329ce40f7fd96e6de60571fca8baad3fcb956043"
+ },
+ "quiz/hi/dua-before-eating": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "18a74069f169d2f0e97d3894e27fd67ced141665",
+  "render_hash": "cd86391dab3dd102718f7263ea6ed8b0751a41a0",
+  "file_sha1": "882fb31422a124e65a9b785001516a09084ffff6"
+ },
+ "quiz/hi/dua-entering-masjid": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "1c567ffabc4038061e3b6ad81e0de8954801b8af",
+  "render_hash": "cd86391dab3dd102718f7263ea6ed8b0751a41a0",
+  "file_sha1": "de11ac505aee9137e4bc2e79bd0960699fa21059"
+ },
+ "quiz/hi/dua-entering-washroom": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "a66d671b183309d5c4371b20c1ac84834ec3ca71",
+  "render_hash": "cd86391dab3dd102718f7263ea6ed8b0751a41a0",
+  "file_sha1": "7304c00a7d562a91734dc4069df54d9ddb74aa06"
+ },
+ "quiz/hi/dua-for-parents": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "c81128cdc0ba48d45e87e1bc3f3a820541de85da",
+  "render_hash": "cd86391dab3dd102718f7263ea6ed8b0751a41a0",
+  "file_sha1": "ede6cc86a9cabc9c326031a5118fc53044df214c"
+ },
+ "quiz/hi/dua-leaving-home": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "11dbd16df0a4ab63128b0f4404a4da5bac126d47",
+  "render_hash": "cd86391dab3dd102718f7263ea6ed8b0751a41a0",
+  "file_sha1": "4886aae21e6d1fc75dd7907ddf33174368a3f1ea"
+ },
+ "quiz/hi/dua-leaving-washroom": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "4019a838c2039c130405a46c698aa5a571dff7f0",
+  "render_hash": "cd86391dab3dd102718f7263ea6ed8b0751a41a0",
+  "file_sha1": "158cf164dc6d6c41741e0f49eeebb9eded08d808"
+ },
+ "quiz/hi/dua-more-knowledge": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "441270f49ec6488ddb7c6a6801012b7edc0ecd16",
+  "render_hash": "cd86391dab3dd102718f7263ea6ed8b0751a41a0",
+  "file_sha1": "86f5caad05fe8fda58d669352781a6c51d5b1a6f"
+ },
+ "quiz/hi/dua-sleeping": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "ef6dd4a973aeaec5136220df340fe8780b599bac",
+  "render_hash": "cd86391dab3dd102718f7263ea6ed8b0751a41a0",
+  "file_sha1": "509df5fbdfa2df8da8b6b283a80178375f10a1c3"
+ },
+ "quiz/hi/dua-travelling": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "7dc388566d7b97cc60e8aa005a8800ebbc6b7122",
+  "render_hash": "cd86391dab3dd102718f7263ea6ed8b0751a41a0",
+  "file_sha1": "1077061b0039020209032ec088ecfd6d0bb234ee"
+ },
+ "quiz/hi/dua-waking-up": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "82cd7c52d40e66f5b5f4d97207f2727ff765b11f",
+  "render_hash": "cd86391dab3dd102718f7263ea6ed8b0751a41a0",
+  "file_sha1": "1c89f2a0942d9877adeaef4d1e440a1f9ba6bd4d"
+ },
+ "quiz/hi/trivia-amin": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "25ac9f60ec1286be551581efcc74ab3a0b41f697",
+  "render_hash": "cd86391dab3dd102718f7263ea6ed8b0751a41a0",
+  "file_sha1": "fc526e0dd09544ae13b09dd3b8d506772a97dcc5"
+ },
+ "quiz/hi/trivia-ark": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "ac2b7d7218d97c45b2a9af960054365ae7700768",
+  "render_hash": "cd86391dab3dd102718f7263ea6ed8b0751a41a0",
+  "file_sha1": "72f7eba51b71f3c969e96468a8959ece22b3ef38"
+ },
+ "quiz/hi/trivia-before-eat": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "0fc9bcae6134f559e497160e0ecb20340637e50d",
+  "render_hash": "cd86391dab3dd102718f7263ea6ed8b0751a41a0",
+  "file_sha1": "34726bac2455ab6b549c9f0de2e4a51cf837409b"
+ },
+ "quiz/hi/trivia-before-salah": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "bdecee65e199129ce67b7d2b10b96eeca60cdc81",
+  "render_hash": "cd86391dab3dd102718f7263ea6ed8b0751a41a0",
+  "file_sha1": "048d4daf3ef292e56764e34ec1dfb67fc541c637"
+ },
+ "quiz/hi/trivia-book": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "04f122788507c233374d52ac3782ee4f6b555424",
+  "render_hash": "cd86391dab3dd102718f7263ea6ed8b0751a41a0",
+  "file_sha1": "ab886a0b506f7d004666b35b5e34965e439c346c"
+ },
+ "quiz/hi/trivia-born": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "91b353de109cd3e4639c874df769149cead8779d",
+  "render_hash": "cd86391dab3dd102718f7263ea6ed8b0751a41a0",
+  "file_sha1": "af8588b15165b32a1fa5b509000ef89409fd5aef"
+ },
+ "quiz/hi/trivia-camel": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "8b0196804d4ba8e3e8099b1ee7022a0af404059f",
+  "render_hash": "cd86391dab3dd102718f7263ea6ed8b0751a41a0",
+  "file_sha1": "0e0435808008ed67a326cb4e93577354431e657a"
+ },
+ "quiz/hi/trivia-creator": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "211d90d872dba081cbf1836ff8562224f68715b1",
+  "render_hash": "cd86391dab3dd102718f7263ea6ed8b0751a41a0",
+  "file_sha1": "0f2a52cfd8289d751efeea0a9390a1962c39e306"
+ },
+ "quiz/hi/trivia-eid-after": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "e4470d7a4b2473fd40c43ab88a829a45dfc7b478",
+  "render_hash": "cd86391dab3dd102718f7263ea6ed8b0751a41a0",
+  "file_sha1": "723dac0467225b19377896695d2c1fbcaf16caff"
+ },
+ "quiz/hi/trivia-fajr": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "6307fe89d613bbbe25175f0eaf8b28c4d3af9c02",
+  "render_hash": "cd86391dab3dd102718f7263ea6ed8b0751a41a0",
+  "file_sha1": "bf14e8012d5aaa34a351b72db352ca9008e8616c"
+ },
+ "quiz/hi/trivia-fasting": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "da94c7fe0b72aece1c5a9e5aa696e8624bd7228d",
+  "render_hash": "cd86391dab3dd102718f7263ea6ed8b0751a41a0",
+  "file_sha1": "89d93e8cecf53e55b1a647863f9ab8b3b49d6a89"
+ },
+ "quiz/hi/trivia-fire": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "e6255ba49e9ba60b28686e70653832d57bb0ed82",
+  "render_hash": "cd86391dab3dd102718f7263ea6ed8b0751a41a0",
+  "file_sha1": "06f359bc0a9b419b2d1c7cbcf89a4d4b6dabe0eb"
+ },
+ "quiz/hi/trivia-first-month": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "632abd021b5fdef0b6378e0b5567680a1329526d",
+  "render_hash": "cd86391dab3dd102718f7263ea6ed8b0751a41a0",
+  "file_sha1": "7217e8cd0bd5d03a949ce43a78afb242206ff3ec"
+ },
+ "quiz/hi/trivia-first-surah": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "7e5e4661fac08fec622d88b2ba885181937be3bc",
+  "render_hash": "cd86391dab3dd102718f7263ea6ed8b0751a41a0",
+  "file_sha1": "7a6990f0f952061fed6fb11f0ecd300c5c006e7e"
+ },
+ "quiz/hi/trivia-greet": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "448c2d2a11db5dfb982fe1858f52b83431640e88",
+  "render_hash": "cd86391dab3dd102718f7263ea6ed8b0751a41a0",
+  "file_sha1": "cdbbe6c950d9d10b91b700ab0d8920c6518e48db"
+ },
+ "quiz/hi/trivia-kursi": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "9a7e651147fe0acdaf64622dac5fb233e6bf45fb",
+  "render_hash": "cd86391dab3dd102718f7263ea6ed8b0751a41a0",
+  "file_sha1": "b47debd290b1f7038a1576f185b60d79f682fa1a"
+ },
+ "quiz/hi/trivia-last-surah": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "459ac8c69ae8698e28d56faee054afbc4ac524a6",
+  "render_hash": "cd86391dab3dd102718f7263ea6ed8b0751a41a0",
+  "file_sha1": "a61ddc127f3aa30ca1493e291f76f4fbebc0b63d"
+ },
+ "quiz/hi/trivia-letters": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "0023db29e88185914eb554d878c87ad9878eaa6c",
+  "render_hash": "cd86391dab3dd102718f7263ea6ed8b0751a41a0",
+  "file_sha1": "4f32727674e28420f54f479a9fc8e7e6420780e9"
+ },
+ "quiz/hi/trivia-prayers": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "35f5e0ee02169c932c631cc52a59494e20df4e93",
+  "render_hash": "cd86391dab3dd102718f7263ea6ed8b0751a41a0",
+  "file_sha1": "d27a1c4e7e0b154085e77890e5dfb94fd904df4f"
+ },
+ "quiz/hi/trivia-ruku": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "0240a173f03f47b17222e931ef1d8551a13411a7",
+  "render_hash": "cd86391dab3dd102718f7263ea6ed8b0751a41a0",
+  "file_sha1": "48db1eb388c79a1995d9906a2269aa782597f994"
+ },
+ "quiz/hi/trivia-sajdah": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "5e0a26cd1f833b2da53569410c02e9dd53bc1cfc",
+  "render_hash": "cd86391dab3dd102718f7263ea6ed8b0751a41a0",
+  "file_sha1": "45065ea07b470352079ac57f9916cb9455ca52f5"
+ },
+ "quiz/hi/trivia-shepherd": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "2fa30090c15196f1fcf0600570510442883b7bc9",
+  "render_hash": "cd86391dab3dd102718f7263ea6ed8b0751a41a0",
+  "file_sha1": "e3f77a977be2163db3fa4dad1b73da9afa512f8b"
+ },
+ "quiz/hi/trivia-sneeze": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "9f4fd5ae1d8dc440191f16d831dc62861ccbcc5e",
+  "render_hash": "cd86391dab3dd102718f7263ea6ed8b0751a41a0",
+  "file_sha1": "dd91dd6f3a015da9283e8ee43493b34c8cc1fafe"
+ },
+ "quiz/hi/trivia-whale": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "6e56861d3db49149b87b71286ff3343530246f16",
+  "render_hash": "cd86391dab3dd102718f7263ea6ed8b0751a41a0",
+  "file_sha1": "62150fecd3e7352ef5ffeecea888df2b87d6758c"
+ },
+ "quiz/ur/dua-after-eating": {
+  "provider": "edge",
+  "voice": "ur-PK-UzmaNeural",
+  "text_hash": "4ba13573e5fd8ff48c10de8c8d836396e879e83c",
+  "render_hash": "7adc5db390a40470cad5a5125e301c274b1e89ed",
+  "file_sha1": "7902b0b73f23e062e5a88d9f5749511a65f0861a"
+ },
+ "quiz/ur/dua-after-sneezing": {
+  "provider": "edge",
+  "voice": "ur-PK-UzmaNeural",
+  "text_hash": "9e5c0ef4bc79584d206664cb503c08704cdc218a",
+  "render_hash": "7adc5db390a40470cad5a5125e301c274b1e89ed",
+  "file_sha1": "e1307a9702e83d5dfc30a73978507a55c20eed31"
+ },
+ "quiz/ur/dua-before-eating": {
+  "provider": "edge",
+  "voice": "ur-PK-UzmaNeural",
+  "text_hash": "b239f5435427d1339c660cc64a0632f29ad0f0c0",
+  "render_hash": "7adc5db390a40470cad5a5125e301c274b1e89ed",
+  "file_sha1": "6f0f822faa8b8961e6a01e6f75115943c2791fb2"
+ },
+ "quiz/ur/dua-entering-masjid": {
+  "provider": "edge",
+  "voice": "ur-PK-UzmaNeural",
+  "text_hash": "02c470abcf257afdc2eb3e527504f4dfc41b6678",
+  "render_hash": "7adc5db390a40470cad5a5125e301c274b1e89ed",
+  "file_sha1": "74c6980392dc85f8dfba5ec9da916d25eefc5c47"
+ },
+ "quiz/ur/dua-entering-washroom": {
+  "provider": "edge",
+  "voice": "ur-PK-UzmaNeural",
+  "text_hash": "fdd2306183648a8c74a225c076545db6e877c741",
+  "render_hash": "7adc5db390a40470cad5a5125e301c274b1e89ed",
+  "file_sha1": "8bb910d1a3a7a8bb0132da5d17c9433b227ebeef"
+ },
+ "quiz/ur/dua-for-parents": {
+  "provider": "edge",
+  "voice": "ur-PK-UzmaNeural",
+  "text_hash": "7bf3e37f7558a6d344119a00b88b83064f9d0e1b",
+  "render_hash": "7adc5db390a40470cad5a5125e301c274b1e89ed",
+  "file_sha1": "ca94d94e7d9a0594529f334f4cb6fdb6543f4057"
+ },
+ "quiz/ur/dua-leaving-home": {
+  "provider": "edge",
+  "voice": "ur-PK-UzmaNeural",
+  "text_hash": "10c53730376d967d43229c5d2ddd3f6ed1e20d2f",
+  "render_hash": "7adc5db390a40470cad5a5125e301c274b1e89ed",
+  "file_sha1": "4c9341afd62ce50090ffbe9015455f3945e7104f"
+ },
+ "quiz/ur/dua-leaving-washroom": {
+  "provider": "edge",
+  "voice": "ur-PK-UzmaNeural",
+  "text_hash": "10f41a6feead3e7df3a21b7ffd7520fd08f43890",
+  "render_hash": "7adc5db390a40470cad5a5125e301c274b1e89ed",
+  "file_sha1": "71af036a8a11a3fb7ab5ca2740335b5e432e02fd"
+ },
+ "quiz/ur/dua-more-knowledge": {
+  "provider": "edge",
+  "voice": "ur-PK-UzmaNeural",
+  "text_hash": "83580ca14a504a52c1077c42ec9109fb1dfcc8fd",
+  "render_hash": "7adc5db390a40470cad5a5125e301c274b1e89ed",
+  "file_sha1": "51103dcdd5c78ed60efa1bc4a7e08cfeeab774ba"
+ },
+ "quiz/ur/dua-sleeping": {
+  "provider": "edge",
+  "voice": "ur-PK-UzmaNeural",
+  "text_hash": "b4fd13008d50fc561172b9be785ced00ebfae02a",
+  "render_hash": "7adc5db390a40470cad5a5125e301c274b1e89ed",
+  "file_sha1": "593c32dc7a3dcf2e439d1e0691952402a1e0a96d"
+ },
+ "quiz/ur/dua-travelling": {
+  "provider": "edge",
+  "voice": "ur-PK-UzmaNeural",
+  "text_hash": "212dc8fc7defcbd68609839791364c2bc1bae126",
+  "render_hash": "7adc5db390a40470cad5a5125e301c274b1e89ed",
+  "file_sha1": "4f742bbea2d2f50352713d600c6384e6d90cba05"
+ },
+ "quiz/ur/dua-waking-up": {
+  "provider": "edge",
+  "voice": "ur-PK-UzmaNeural",
+  "text_hash": "178c4fdd1f86dec15e1f89e52e52accf6730e43e",
+  "render_hash": "7adc5db390a40470cad5a5125e301c274b1e89ed",
+  "file_sha1": "ff4e34739d02c05b2e8efa5b4265d4160d6e8806"
+ },
+ "quiz/ur/trivia-amin": {
+  "provider": "edge",
+  "voice": "ur-PK-UzmaNeural",
+  "text_hash": "b094357ba2333d310ae72129654c5e46f04511c2",
+  "render_hash": "7adc5db390a40470cad5a5125e301c274b1e89ed",
+  "file_sha1": "8b48c312995ce767e7def521ec50c482aed6937d"
+ },
+ "quiz/ur/trivia-ark": {
+  "provider": "edge",
+  "voice": "ur-PK-UzmaNeural",
+  "text_hash": "72ba960204c3ca95d6bdb6982e6086307d38d1c8",
+  "render_hash": "7adc5db390a40470cad5a5125e301c274b1e89ed",
+  "file_sha1": "49386185900c658b3d7b7dacd66733b3af628b0c"
+ },
+ "quiz/ur/trivia-before-eat": {
+  "provider": "edge",
+  "voice": "ur-PK-UzmaNeural",
+  "text_hash": "4db209e9c67687ad020982f91c630305a45015e8",
+  "render_hash": "7adc5db390a40470cad5a5125e301c274b1e89ed",
+  "file_sha1": "21b6dd0151ef116a6729e32321e9f2ac8803e4cc"
+ },
+ "quiz/ur/trivia-before-salah": {
+  "provider": "edge",
+  "voice": "ur-PK-UzmaNeural",
+  "text_hash": "b0739d6c73fa4790118ecc3948d96ffa3b26417a",
+  "render_hash": "7adc5db390a40470cad5a5125e301c274b1e89ed",
+  "file_sha1": "2e2758687891eda8a8eac490dbff61273c458183"
+ },
+ "quiz/ur/trivia-book": {
+  "provider": "edge",
+  "voice": "ur-PK-UzmaNeural",
+  "text_hash": "c2a08123a15873a0e7d83475fe3c5d4bf992cae4",
+  "render_hash": "7adc5db390a40470cad5a5125e301c274b1e89ed",
+  "file_sha1": "bec36bfb0b1525d6d9b1496c55fb0dc0f0676d53"
+ },
+ "quiz/ur/trivia-born": {
+  "provider": "edge",
+  "voice": "ur-PK-UzmaNeural",
+  "text_hash": "1ade798168c6673ccdbd5a4f90692f5e697f328f",
+  "render_hash": "7adc5db390a40470cad5a5125e301c274b1e89ed",
+  "file_sha1": "2b4585155aa30a516e795db0ab98dc83b09f8492"
+ },
+ "quiz/ur/trivia-camel": {
+  "provider": "edge",
+  "voice": "ur-PK-UzmaNeural",
+  "text_hash": "dd0b838ca36e8d403c4d016dce1279b4742b3cfa",
+  "render_hash": "7adc5db390a40470cad5a5125e301c274b1e89ed",
+  "file_sha1": "73cf3d6485494cc4a5f63fe2bd9d737e4b7b9744"
+ },
+ "quiz/ur/trivia-creator": {
+  "provider": "edge",
+  "voice": "ur-PK-UzmaNeural",
+  "text_hash": "3de82523929dd2fb1bf3879629da47656d11c0f7",
+  "render_hash": "7adc5db390a40470cad5a5125e301c274b1e89ed",
+  "file_sha1": "a9e90a1463a41ad8c3d8bd2789dbca1cf0f3eb1e"
+ },
+ "quiz/ur/trivia-eid-after": {
+  "provider": "edge",
+  "voice": "ur-PK-UzmaNeural",
+  "text_hash": "e2d48fd62927f4bde001a688c8b5d62c707ed503",
+  "render_hash": "7adc5db390a40470cad5a5125e301c274b1e89ed",
+  "file_sha1": "0c14905aa05fa9715565a4dfa616a2975ad69689"
+ },
+ "quiz/ur/trivia-fajr": {
+  "provider": "edge",
+  "voice": "ur-PK-UzmaNeural",
+  "text_hash": "3b04deb3f8060f084f9e6be3e00de7285661b583",
+  "render_hash": "7adc5db390a40470cad5a5125e301c274b1e89ed",
+  "file_sha1": "ed780db67200977ccfa94857d53e2a424c6c3930"
+ },
+ "quiz/ur/trivia-fasting": {
+  "provider": "edge",
+  "voice": "ur-PK-UzmaNeural",
+  "text_hash": "ef1dfa729c141e4e787991d50c752c88c3909f10",
+  "render_hash": "7adc5db390a40470cad5a5125e301c274b1e89ed",
+  "file_sha1": "8cb7933778e4d1d40e031a5e8bb74ed663dfb1eb"
+ },
+ "quiz/ur/trivia-fire": {
+  "provider": "edge",
+  "voice": "ur-PK-UzmaNeural",
+  "text_hash": "840ada0feb452f124b15e3f0a3fab5ae9cf19fc8",
+  "render_hash": "7adc5db390a40470cad5a5125e301c274b1e89ed",
+  "file_sha1": "68aeea87faec008324fdc7cf915b7bd423e8f8ce"
+ },
+ "quiz/ur/trivia-first-month": {
+  "provider": "edge",
+  "voice": "ur-PK-UzmaNeural",
+  "text_hash": "a4e89d295540b48f621e104a55c86a30f192cf9c",
+  "render_hash": "7adc5db390a40470cad5a5125e301c274b1e89ed",
+  "file_sha1": "533f6709daea8353aa45e2f210f0e3994479a374"
+ },
+ "quiz/ur/trivia-first-surah": {
+  "provider": "edge",
+  "voice": "ur-PK-UzmaNeural",
+  "text_hash": "8207641870cf81edd11311309f642832bed61450",
+  "render_hash": "7adc5db390a40470cad5a5125e301c274b1e89ed",
+  "file_sha1": "d3d9f0cdac816e2bb46da0d622cfa6af1bc1117c"
+ },
+ "quiz/ur/trivia-greet": {
+  "provider": "edge",
+  "voice": "ur-PK-UzmaNeural",
+  "text_hash": "e136d7639ea23ea8dc7f48205cc84073997de196",
+  "render_hash": "7adc5db390a40470cad5a5125e301c274b1e89ed",
+  "file_sha1": "dbc0ec85b5110a4e2c487855d32fb6ff0388a23c"
+ },
+ "quiz/ur/trivia-kursi": {
+  "provider": "edge",
+  "voice": "ur-PK-UzmaNeural",
+  "text_hash": "94976ed4782f4aacb4bb5729be49af5023df63a9",
+  "render_hash": "7adc5db390a40470cad5a5125e301c274b1e89ed",
+  "file_sha1": "160d6a391b0df0247a1fd880bc27db7890d8dadb"
+ },
+ "quiz/ur/trivia-last-surah": {
+  "provider": "edge",
+  "voice": "ur-PK-UzmaNeural",
+  "text_hash": "adebea22a3ff07d9f1a796d8576cda948b0ea059",
+  "render_hash": "7adc5db390a40470cad5a5125e301c274b1e89ed",
+  "file_sha1": "046412fdb2cb86f852229a170500ab2f6d62d7cb"
+ },
+ "quiz/ur/trivia-letters": {
+  "provider": "edge",
+  "voice": "ur-PK-UzmaNeural",
+  "text_hash": "9b3918dc3c69561bc9a55e3af658a516995c4f1c",
+  "render_hash": "7adc5db390a40470cad5a5125e301c274b1e89ed",
+  "file_sha1": "78293fa6654af9b9136a984309d3fc30a3070db0"
+ },
+ "quiz/ur/trivia-prayers": {
+  "provider": "edge",
+  "voice": "ur-PK-UzmaNeural",
+  "text_hash": "2d01efee02885c21866442f8de7c531a374fdef2",
+  "render_hash": "7adc5db390a40470cad5a5125e301c274b1e89ed",
+  "file_sha1": "948557fad3fcdfd0d1aeda3ecd32ff99bb9ffcaf"
+ },
+ "quiz/ur/trivia-ruku": {
+  "provider": "edge",
+  "voice": "ur-PK-UzmaNeural",
+  "text_hash": "e5e55bf3f772c9f70178fd24ac406dc017784816",
+  "render_hash": "7adc5db390a40470cad5a5125e301c274b1e89ed",
+  "file_sha1": "f1f2d1e5bc5c06a4c0f2c89170547ee7ad8f3fd0"
+ },
+ "quiz/ur/trivia-sajdah": {
+  "provider": "edge",
+  "voice": "ur-PK-UzmaNeural",
+  "text_hash": "b22014e1adbe22ae28106d106c5a871787684864",
+  "render_hash": "7adc5db390a40470cad5a5125e301c274b1e89ed",
+  "file_sha1": "6f3a9fc72c9c5d790a76800e3cf69da533e5e4d9"
+ },
+ "quiz/ur/trivia-shepherd": {
+  "provider": "edge",
+  "voice": "ur-PK-UzmaNeural",
+  "text_hash": "72a93d45562c7004aba9b7194cbcdfd5fe0f550e",
+  "render_hash": "7adc5db390a40470cad5a5125e301c274b1e89ed",
+  "file_sha1": "b34a8b745db1ca992f25c701e21bd7ff961962b9"
+ },
+ "quiz/ur/trivia-sneeze": {
+  "provider": "edge",
+  "voice": "ur-PK-UzmaNeural",
+  "text_hash": "e3373ab73a5763fbe2797218167595cf99deab43",
+  "render_hash": "7adc5db390a40470cad5a5125e301c274b1e89ed",
+  "file_sha1": "dc863feea5ef3b22accf369374edb9ee13d6a7ab"
+ },
+ "quiz/ur/trivia-whale": {
+  "provider": "edge",
+  "voice": "ur-PK-UzmaNeural",
+  "text_hash": "96a84e322e4bb6bc876b2c3e3c91e50e284085a0",
+  "render_hash": "7adc5db390a40470cad5a5125e301c274b1e89ed",
+  "file_sha1": "dab2a52093f2df92fee8ce5e0f24e6eb80365950"
+ },
+ "special/en/eid-adha": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "f0bf267169341b2e0e6f706f6c334a003a82aac6",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "1f4c0abb2fd21f4ab0725545ba1e70c2e246ad2d"
+ },
+ "special/en/eid-fitr": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "c03dc37b5823baee4679665722c2df4e8f44296d",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "a6a745796419b87c790245d4659896cd1b207632"
+ },
+ "special/en/muharram": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "36a4d9b1caacdf8ed09d9838d8210d8f37af09bd",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "d2bebf50ead7845b7ce44df911ad77f353ed9cc3"
+ },
+ "special/en/ramadan": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "3e7e0947244efbd1496791114591bff95191af9d",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "d8e82da3521bd5c43129292d683f2dbdb988912f"
+ },
+ "special/hi/eid-adha": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "d31f224a615bc10cfbe013a0811ab841ea7c576c",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "537e46b1a8f6f199425fefac23e478e26268352c"
+ },
+ "special/hi/eid-fitr": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "b61817134af7df5091e49d876a11e59096e5977a",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "a6a75141f976ece434643d1a0d919c86ad2cf96a"
+ },
+ "special/hi/muharram": {
+  "provider": "edge",
+  "voice": "hi-IN-SwaraNeural",
+  "text_hash": "e27a6cef2ff57fdbcc0b17c1fb02ede7e9079a84",
+  "render_hash": "76affad9591644aeed1f399f025f8cdeea7722cc",
+  "file_sha1": "63cf4a4320b696707a2cd793671380ea8f0c1181"
+ },
+ "special/hi/ramadan": {
+  "provider": "edge",
+  "voice": "hi-IN-SwaraNeural",
+  "text_hash": "183be0af6894f9678ad2d750e15af1e8f027ed39",
+  "render_hash": "76affad9591644aeed1f399f025f8cdeea7722cc",
+  "file_sha1": "dbb2ba69599b874d83557d02ab6642e7e0c8747c"
+ },
+ "special/ur/eid-adha": {
+  "provider": "edge",
+  "voice": "ur-PK-UzmaNeural",
+  "text_hash": "efd7ca0197bd255b664cab31c825ed056848bb45",
+  "render_hash": "c568091e8503ecf20586179aff7f263bc42db002",
+  "file_sha1": "7adddc64f8688802583a1d9063a0f18129383ab0"
+ },
+ "special/ur/eid-fitr": {
+  "provider": "edge",
+  "voice": "ur-PK-UzmaNeural",
+  "text_hash": "b61bc095a7b0ae2046c919895fa453ac76b77c67",
+  "render_hash": "c568091e8503ecf20586179aff7f263bc42db002",
+  "file_sha1": "e6ab56abf54efd3f32db5664ad5773a7e8177e3a"
+ },
+ "special/ur/muharram": {
+  "provider": "edge",
+  "voice": "ur-PK-UzmaNeural",
+  "text_hash": "c9b6f2ba165af2cff6de3efee0447ebd5d493df6",
+  "render_hash": "c568091e8503ecf20586179aff7f263bc42db002",
+  "file_sha1": "560ae013cfaa1c75d5639d5c60510442f145fd2b"
+ },
+ "special/ur/ramadan": {
+  "provider": "edge",
+  "voice": "ur-PK-UzmaNeural",
+  "text_hash": "d7ec181ae98608b93644d696b3dfedaa8a8feff0",
+  "render_hash": "c568091e8503ecf20586179aff7f263bc42db002",
+  "file_sha1": "defccd4138de61966e93ffada546a4f8e74e3a54"
  },
  "stories/amin/en/01": {
   "provider": "elevenlabs",
@@ -2076,6 +3588,972 @@
   "provider": "edge",
   "text_hash": "83ce4cca918d133ea9cd76c889eb26460c91e8eb",
   "render_hash": "39bb93b467ac8af7b7ffdea0fda10dc5ed1e2d44"
+ },
+ "surahs/meaning/en/asr/01": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "b943372bc9fec03af5d03d95199325be56583a0b",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "cfc4d37471e8603f5b0366cf4282551af095e352"
+ },
+ "surahs/meaning/en/asr/02": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "31f7705e6da05d5c08f3bd9d3943fbc507bf6eb0",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "b3ccbd1d06c35108e346e96625036576c8c72278"
+ },
+ "surahs/meaning/en/asr/03": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "540c07241ff1b36815bc267d80db4018aafbef45",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "6c2f4de578801cf49c13080b18bb860568e58d8f"
+ },
+ "surahs/meaning/en/falaq/01": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "14f03b2b5dc511b0abd7eb417f4aeb0c5c63520d",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "ac0f6ea3c4b75be0558cc541e2995a42f155f312"
+ },
+ "surahs/meaning/en/falaq/02": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "230027700c68c65896013ef4132b6ea6c6c2a8af",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "c3f103eb1f83d98dc41b7241d2fc377d60936a4e"
+ },
+ "surahs/meaning/en/falaq/03": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "d3d18ff1691c508fa4da5d59e52301745c58d5e6",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "44de39b9428cf5df8f725f1b6ad84cbc2d85853b"
+ },
+ "surahs/meaning/en/falaq/04": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "5f743d7ac7bbf59da6470772bff1c108b71e3559",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "33971583219a9e1fc34e81938787a49165680faa"
+ },
+ "surahs/meaning/en/falaq/05": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "cc57af5fef3479b1781bd3dc3106a95adb009f23",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "8c8663e4ccd2d56b7a0202fa33e6229cc7bb04b7"
+ },
+ "surahs/meaning/en/fatiha/01": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "1154c7fd5753c3b9405b0f9f85e80c66c5993714",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "66186fdc16cc4bcc9ae09570740ad2a050d0e79b"
+ },
+ "surahs/meaning/en/fatiha/02": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "d595d5109230337c02564d12b6654e12328eaf63",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "c5c3afc8c434bd49083bce518140045177a82973"
+ },
+ "surahs/meaning/en/fatiha/03": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "f0b285e517343d538d54238fb76b05acd6b8553a",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "7acbae618d588dab41e8e7da6cedb1c9d2b2355c"
+ },
+ "surahs/meaning/en/fatiha/04": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "c30ac587a03047ae220d7f01ea4e1f8a40b29bd4",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "fd76ed6710f931a51e4da478ad9f9f23c8df580d"
+ },
+ "surahs/meaning/en/fatiha/05": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "e3f7a40a42a43798b8a4dd75614a96ee67b6746a",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "618d254a5446f94675c865e671a0be89708a83f4"
+ },
+ "surahs/meaning/en/fatiha/06": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "46768eb3964eba105b8aca65a5b296f98a804faa",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "1e0988b022954b40fb32fb605d12fd85fcea3ae4"
+ },
+ "surahs/meaning/en/fatiha/07": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "96b0361a175f110dc09c23f495b11bcb409e5832",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "37fc1512c6b63c03c115c294cff16011902a5e9f"
+ },
+ "surahs/meaning/en/ikhlas/01": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "660ad1d817bd91f05505eb5675148272bca549c1",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "3417b589382ece97c129683d59361383b9db8271"
+ },
+ "surahs/meaning/en/ikhlas/02": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "8d1a03052760d566606c6f88b670bc22a83a2875",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "ddccd45da759a5fe71506659d81c638aab1c510f"
+ },
+ "surahs/meaning/en/ikhlas/03": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "9ab44067a6e8a6bce4fe09f971ecd1f0d3d844eb",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "8ddf016a4b51e1111477e9eedc45513844ba5e53"
+ },
+ "surahs/meaning/en/ikhlas/04": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "d450493f87217f9ba1a105907524317afd1a792f",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "abedae632975fb0016d44c76d0f7a5443fe34e02"
+ },
+ "surahs/meaning/en/kafirun/01": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "36760ef3525dcf94a6bba4866e1a3355916c73d3",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "bf4e3d023792321b60819af0a16180f8d4a51312"
+ },
+ "surahs/meaning/en/kafirun/02": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "58e5ca8ff92aaa6996c082ecbf91dfaf3a5a3dc3",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "8dd5ad4e8a479923427291e368f61f44ae9c4c5b"
+ },
+ "surahs/meaning/en/kafirun/03": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "c274ead66f99ca9fc83f3b2bf0654028c0e8f1c0",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "5a6934aab025b8a1232f6aad6d2f33069117c6a3"
+ },
+ "surahs/meaning/en/kafirun/04": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "c72d3ab88c6b2fe701b40dc1bb991e3940ea1225",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "a46f3ae490182af0f5fa1e2a845a60a182f5978f"
+ },
+ "surahs/meaning/en/kafirun/05": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "c274ead66f99ca9fc83f3b2bf0654028c0e8f1c0",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "e91e017467a356c2f1ed68af1f34f4c31773d320"
+ },
+ "surahs/meaning/en/kafirun/06": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "5d69af06093964fcc491a4466cc90e738026cb66",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "89b1868cc4cf74f1fc42ea3f8dfe66bc5fdc7f7d"
+ },
+ "surahs/meaning/en/kawthar/01": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "fa6eda9dcd4664c768700c71dc50a35237b19712",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "cd225498a1092c40db150df54a2decf5a1bd2cbc"
+ },
+ "surahs/meaning/en/kawthar/02": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "58d6f46f110888f02d39b050eaf5bc293f2c65c8",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "679b39fa6edf8560401dfdda37c6adc258b32ed9"
+ },
+ "surahs/meaning/en/kawthar/03": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "aa6d05c1555ded86205f302fc26cb6ba6ae77246",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "7bd6e84ae516d197755a782c21ec46c67dfe62c1"
+ },
+ "surahs/meaning/en/kursi/01": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "ac2333c0e490ffdabe6f70d00f4b356c9919f86f",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "b06aebf32fe7e86965770cc18a0d667fa9fcc491"
+ },
+ "surahs/meaning/en/kursi/02": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "7b31b7b4852a66e36fc449794e2a6a9b11b42dff",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "b26dc4a77a7f768b09177ab8f744c48ed67e74d7"
+ },
+ "surahs/meaning/en/kursi/03": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "4a9e73fd328db8182c7c562995be20f6ef5f8a0c",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "e5c98de83e3e38025e604e535057614585437ef4"
+ },
+ "surahs/meaning/en/kursi/04": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "3927ea1e636ece421d0234aeaad132613ed73677",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "28dcd3ee994b515d6463b5b6cccf68efe0e85e2c"
+ },
+ "surahs/meaning/en/kursi/05": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "77b42ab7de9d7c8e984f8c370e0c3a4fc65937c3",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "84472292a2b4d6d644ebf17b25eb8c7e6f0d0fef"
+ },
+ "surahs/meaning/en/kursi/06": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "33eb6eec3c7d297f6660e2c35b576c6bc215a5f6",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "b2eced3e47fe211ed923ba9b2d0dfeae57f3ca83"
+ },
+ "surahs/meaning/en/kursi/07": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "bcb7aab68d5b9a60c6e2671df280d3dc6eb1ad7c",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "fab84160ef21a1a7f736871f6a48e31f437dbd74"
+ },
+ "surahs/meaning/en/kursi/08": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "64d1eed2019f1d3903899c472b78f7893f89509c",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "93accd7a6c8207b4dd68527a6a54709e86f05336"
+ },
+ "surahs/meaning/en/kursi/09": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "20d8d68ffb7675767997da904e89ec379e2f60bb",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "410a31ab7a5df804fa2457e4215ee0f569d327cf"
+ },
+ "surahs/meaning/en/nas/01": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "6054e0f04d884d6270269c1a8c3fc967ac461081",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "6298139dd4a99b917095d4b22cccbf23e249e25f"
+ },
+ "surahs/meaning/en/nas/02": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "4ea858a11a477d7fe7dbeff437d99fc1cbe12add",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "f6e390d1ff509ca890bc8fc699c3bfb6c68f72f9"
+ },
+ "surahs/meaning/en/nas/03": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "97b107bc91dc4cb368ee85b5cad1a18541d782b9",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "59d5b9fd3e34c5d0aef36b5a2029dd6aea8e4f86"
+ },
+ "surahs/meaning/en/nas/04": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "adb449383f785c7bf99d9a86cba168f4970e34b7",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "e99b348d0cae156614894e0f58577df09ea80884"
+ },
+ "surahs/meaning/en/nas/05": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "f95283e5df5afdff6b2bb52a9d707ec9d5e7d484",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "482402d83fc7f3130ac904f5239f9254206362bd"
+ },
+ "surahs/meaning/en/nas/06": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "57bd204570ab584653ee6dab654072b7f05fb501",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "470fcbf9f5166bc45ed2d43a55c444a181379301"
+ },
+ "surahs/meaning/en/nasr/01": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "c682ff83b5332ddd2ed5e2c2c9be9f5d8919c512",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "a0ba09b05961b9f6a9ec944bd6127984ac4fba9b"
+ },
+ "surahs/meaning/en/nasr/02": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "14826dd4c04b4e1757df954805f3ca91b378f1ca",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "d2462a739962b3ff1ef7c969fade766fcdc1033f"
+ },
+ "surahs/meaning/en/nasr/03": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "92505462b669d2ff0f1abe640cb393b445f3d091",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "dcc4ec4731c22ba119ffd15228a3382952276aa0"
+ },
+ "surahs/meaning/hi/asr/01": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "0cf5a0e2d3295c871f48b196feec8040a2b51c04",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "e565e1b5558e33d99c80e4c67a0c6f7c1f88aa6f"
+ },
+ "surahs/meaning/hi/asr/02": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "453ee74b28208c661a6cd9092a3fb8cb9141cf27",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "e93e40d84e3cc9a6110dca7a2204d85d9f125f61"
+ },
+ "surahs/meaning/hi/asr/03": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "dc168b93cd6c3bf47d3bb9e44ceb7abfd23e6a65",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "845da2abf673743f5f6adcd4c1423e0b1465c49b"
+ },
+ "surahs/meaning/hi/falaq/01": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "b10670cf5e221539580091bd6161b80a2515eb44",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "94004f1ce31feb57e7c15311c79c9fce5708f0ad"
+ },
+ "surahs/meaning/hi/falaq/02": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "e42255a4b6dd3582d06d9dbaa8927f0d5b7ba587",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "207d1237b0134303ce5fd58c0e199fd675a2ee78"
+ },
+ "surahs/meaning/hi/falaq/03": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "9b41b1b16b9030f2ba71a5d9e9ded0bed2179048",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "d706b3b531cc683c62b91c525d5ac88c1adcee45"
+ },
+ "surahs/meaning/hi/falaq/04": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "2c9ac044d4938d64bb6bc581407e75fe2fbd959b",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "432ef941acffe2ea72df9cbd524099e1c1c28ac2"
+ },
+ "surahs/meaning/hi/falaq/05": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "ba9be5b03a7a8388307c57015e9766090389301b",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "30f5467757e8f6679ffafb25696b2c6434cac911"
+ },
+ "surahs/meaning/hi/fatiha/01": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "e03bd3b66e1025f8bc1ae7b398f127f87329eb92",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "e78b33cf4c7932e039f50cd8aef7f7b0d4ad99f2"
+ },
+ "surahs/meaning/hi/fatiha/02": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "5dbaa321f31f3645413f9c60032d1e5b21fbae09",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "d9aada82f9bb28ce083220046b781eca47c9a89e"
+ },
+ "surahs/meaning/hi/fatiha/03": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "7b13d208f4673edf73ad216a903b32b55349fa67",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "6530f37c8915699842d117fcc7b4b5850b2bbcd6"
+ },
+ "surahs/meaning/hi/fatiha/04": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "9b4e5b0c82b0b4dfdeb7c778a52a85d39af043de",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "ec49c4b073931c865177c5251f6bd9c7c891c0bf"
+ },
+ "surahs/meaning/hi/fatiha/05": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "8c2fcef3d017baa548e62cfcebb70de85ea7fc79",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "62d02ba201b77ae4f455948eaf674bfb0fc5628f"
+ },
+ "surahs/meaning/hi/fatiha/06": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "4046daa9c4d4fa8b2d5c0a1cbdfcb9928d99cd5d",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "4a39c468c96c3e8a4c60eff12f30ca6023c3a27d"
+ },
+ "surahs/meaning/hi/fatiha/07": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "27333ff015d94a45d8065bf381ae5d03f25a4c58",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "9682f89dd859780e1f8144f771ef0f95be263e18"
+ },
+ "surahs/meaning/hi/ikhlas/01": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "87ac62b1e79e63839d13df26451dacc787a60910",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "8f031f79f78b2854a3ebdcf9fdf707b84610a06d"
+ },
+ "surahs/meaning/hi/ikhlas/02": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "edbdd59f222825b7c38e19b3b8e2a2ed2d47c469",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "0e7b7dbf70614b8701ad65fe392c983989d89881"
+ },
+ "surahs/meaning/hi/ikhlas/03": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "c2e65d2ce073d0a410c0f46d032624a3f6310163",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "9ed177d46cd88f70d144087c542bfdf898e70b18"
+ },
+ "surahs/meaning/hi/ikhlas/04": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "7f4615a76249fcc346b01f7e378e1b487d067740",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "4a9140077e424f93003b85848fb650f6c4391ea5"
+ },
+ "surahs/meaning/hi/kafirun/01": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "de4780be5ff4e2409fd11439f79502cce06936be",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "d8ec5fde959c76147a69f2e7caf49826bc9befb0"
+ },
+ "surahs/meaning/hi/kafirun/02": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "d488170e696ec5e0f2a8c85163c4969b2efb4268",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "464fb3bd8010c776591f1b1ec80dfb91c4282877"
+ },
+ "surahs/meaning/hi/kafirun/03": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "7270b19933dab29e32dab47a8ecd11b6fbb2ae85",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "544c5b97885f6771ee38665add69dc9c47915c67"
+ },
+ "surahs/meaning/hi/kafirun/04": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "811ababb9ea2fbe66366712a823cf2941fb6b12e",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "21b6180ec1adc5018713c5b1d9f524ac5defc0f1"
+ },
+ "surahs/meaning/hi/kafirun/05": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "7270b19933dab29e32dab47a8ecd11b6fbb2ae85",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "f6c3c79584371cf13f34698f0f8b8f23a8ec8cde"
+ },
+ "surahs/meaning/hi/kafirun/06": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "44f31e6a1ded518b14927fdd3815c4fe0538525b",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "5bafcc1932a7f90241caa0ac8e5c3b312ecc8a12"
+ },
+ "surahs/meaning/hi/kawthar/01": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "3f0f0ac6c0cd12c418996e95371305a667280cc3",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "75daef7c6552a000ef02685e3c542192988b842b"
+ },
+ "surahs/meaning/hi/kawthar/02": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "e35ae2bcc5aa5093397e02f660c785612fa3167d",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "f3eca834000a65ca5e9fc9c7484846ea7500797c"
+ },
+ "surahs/meaning/hi/kawthar/03": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "ca3c881e2adc0ee956dfb1648479be5df8300cf7",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "097b5d94042c7cdb6246957c342b279f6cb3534e"
+ },
+ "surahs/meaning/hi/kursi/01": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "a1bcd14ec7861194f7a418f649dae467f6db73b6",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "cd2ed5d7019ac226ba516b5093a1a086dc0ae7b0"
+ },
+ "surahs/meaning/hi/kursi/02": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "53983ba0c68c281a78966c2fa3194109e139197a",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "02b8f35275617d62410dc803ee555eff24041112"
+ },
+ "surahs/meaning/hi/kursi/03": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "6961a026b0dbcad271db2192fb956d3fc0ab58e8",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "e5af181f12419ad42b260d1aefa287185cdce091"
+ },
+ "surahs/meaning/hi/kursi/04": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "6679265d3cb159be0f44f4f2fa356e28897d83b8",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "4383a9374d7d7bfd42aec0bea0d5a3a9e7fbf96a"
+ },
+ "surahs/meaning/hi/kursi/05": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "b19803de74fcf76f5d8d4b4a088670717f4f0d14",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "1a0f3793fa4367c359d4676e4daba13a82082d16"
+ },
+ "surahs/meaning/hi/kursi/06": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "81d0aeda8c3f3e4487fe7c51a27dd1eb97cc3731",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "948a4d1e24c3235390fa6c0ec24f72a7e6c4eed1"
+ },
+ "surahs/meaning/hi/kursi/07": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "7c02f9b3552504e613b20522108d204a4031138d",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "7a5b9be9cec13d87a6f5348a7c843730f1d84451"
+ },
+ "surahs/meaning/hi/kursi/08": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "d341947f4372218cf9af57cd00202295582ce4c5",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "f3407d4300246856a8db7e939a4dd3c165e246b2"
+ },
+ "surahs/meaning/hi/kursi/09": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "8f7f10a498d7e7b3f233fd70d8a7ea1f84220688",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "db858f73fdbdf8cb1bb27955cca8f757d98f974b"
+ },
+ "surahs/meaning/hi/nas/01": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "aa1debf144e37800fd09cc269054077a44fa5189",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "0001099b86d7fce7c2c34cf7ee57e1bdd4a32772"
+ },
+ "surahs/meaning/hi/nas/02": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "a2049b2b2b9a605ed4ff199b5452246cee2226ed",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "4cf1e742ffefb895a1a7b7df68c2cbb8a954c868"
+ },
+ "surahs/meaning/hi/nas/03": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "192e5fc2f1603781eb600c385cb2d3a1f1b7e724",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "49572b81aa5f98d16b3014e56fe219e5885b2cf4"
+ },
+ "surahs/meaning/hi/nas/04": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "bfb79fc2112ba07e91abc8b079d41d4a7881483f",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "5835d89d261a1312d39a62cee763a85107a3b7f4"
+ },
+ "surahs/meaning/hi/nas/05": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "8fe6dbfcaf0a74ec9129f9eb060ff8e0af73a87b",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "d024522911d7e83c814820ec21433dc8ebf4c726"
+ },
+ "surahs/meaning/hi/nas/06": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "d510feb1e14f688ddd287b690328814d9123be98",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "c5e518d230f74de9685a8aaca08226b1efaefc48"
+ },
+ "surahs/meaning/hi/nasr/01": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "d6c20134e15e693f7b11909c0d9ac2fc0f90612c",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "4cb2d753b4fad92f6c5edc946052000796cfbc3d"
+ },
+ "surahs/meaning/hi/nasr/02": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "5edf84f9bb60bda92ccd1de275bb822547fd4961",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "b6b013f2d30edfc533df216bfcd53b6599b7c3dd"
+ },
+ "surahs/meaning/hi/nasr/03": {
+  "provider": "elevenlabs",
+  "voice": "XrExE9yKIg1WjnnlVkGX",
+  "text_hash": "e1ab52cbdd937d5c4d40125aeb1bdba98ecce9bf",
+  "render_hash": "2b1dc31a670cf1185ce654386044f9c2e9cdced5",
+  "file_sha1": "a0602494e10e32a1368430cda5eaf2203e917e74"
+ },
+ "surahs/meaning/ur/asr/01": {
+  "provider": "edge",
+  "voice": "ur-PK-UzmaNeural",
+  "text_hash": "d650d04171b79c1ff051cf76bba79627ed87208c",
+  "render_hash": "c568091e8503ecf20586179aff7f263bc42db002",
+  "file_sha1": "62ddae17fa277ae4938770bb334a997bbbb6179b"
+ },
+ "surahs/meaning/ur/asr/02": {
+  "provider": "edge",
+  "voice": "ur-PK-UzmaNeural",
+  "text_hash": "9b4c65a850aaf99e68030490aa5062667be6701b",
+  "render_hash": "c568091e8503ecf20586179aff7f263bc42db002",
+  "file_sha1": "0024eb35db334984a58754b51e6bf73ef2b18c25"
+ },
+ "surahs/meaning/ur/asr/03": {
+  "provider": "edge",
+  "voice": "ur-PK-UzmaNeural",
+  "text_hash": "3ecbe20ff90c3b4e2237809784a1658c63728699",
+  "render_hash": "c568091e8503ecf20586179aff7f263bc42db002",
+  "file_sha1": "29eebd12884a13ad36638f4d5d9553ea8da89b57"
+ },
+ "surahs/meaning/ur/falaq/01": {
+  "provider": "edge",
+  "voice": "ur-PK-UzmaNeural",
+  "text_hash": "15c82b7ac7647c7a9ac89954cdcb99abebc1dcec",
+  "render_hash": "c568091e8503ecf20586179aff7f263bc42db002",
+  "file_sha1": "cbc21013a05578c4aaabc76085200c8cf2d101ba"
+ },
+ "surahs/meaning/ur/falaq/02": {
+  "provider": "edge",
+  "voice": "ur-PK-UzmaNeural",
+  "text_hash": "b3b868cdc35768cf68c841b4c2d67620686de9ea",
+  "render_hash": "c568091e8503ecf20586179aff7f263bc42db002",
+  "file_sha1": "60e7b0ddd08ed66c4b361b458c3a14b1fe5a09c7"
+ },
+ "surahs/meaning/ur/falaq/03": {
+  "provider": "edge",
+  "voice": "ur-PK-UzmaNeural",
+  "text_hash": "ad4e42ce1f23b52adf9cc897f5ec9150f73419bc",
+  "render_hash": "c568091e8503ecf20586179aff7f263bc42db002",
+  "file_sha1": "e00476a312532b764e4af3971df1bf11254e0401"
+ },
+ "surahs/meaning/ur/falaq/04": {
+  "provider": "edge",
+  "voice": "ur-PK-UzmaNeural",
+  "text_hash": "7a16e8346b28d1327950736567cc8bc471ea9434",
+  "render_hash": "c568091e8503ecf20586179aff7f263bc42db002",
+  "file_sha1": "c4e6583d2f33a834f0701c1412019960dee39fe8"
+ },
+ "surahs/meaning/ur/falaq/05": {
+  "provider": "edge",
+  "voice": "ur-PK-UzmaNeural",
+  "text_hash": "a240a4bc0b6c213475f4dd93790d1888bbfa7ab7",
+  "render_hash": "c568091e8503ecf20586179aff7f263bc42db002",
+  "file_sha1": "afbc6b8766ff86ec25230b51053f081d8ee2594e"
+ },
+ "surahs/meaning/ur/fatiha/01": {
+  "provider": "edge",
+  "voice": "ur-PK-UzmaNeural",
+  "text_hash": "4a014d5432f5cee40d1ccab02dd40695d1ae46f6",
+  "render_hash": "c568091e8503ecf20586179aff7f263bc42db002",
+  "file_sha1": "1edf28dbdd0e7c5a1fd478894bcfa04f1a771a80"
+ },
+ "surahs/meaning/ur/fatiha/02": {
+  "provider": "edge",
+  "voice": "ur-PK-UzmaNeural",
+  "text_hash": "4e0ded487dc2b406ad1c8b7b33d4a4515a85a64e",
+  "render_hash": "c568091e8503ecf20586179aff7f263bc42db002",
+  "file_sha1": "f41a872a3e63f8a875f3a958d161c677d146a2b0"
+ },
+ "surahs/meaning/ur/fatiha/03": {
+  "provider": "edge",
+  "voice": "ur-PK-UzmaNeural",
+  "text_hash": "bf311e702f389db4d82ca392421d875ef3b14e95",
+  "render_hash": "c568091e8503ecf20586179aff7f263bc42db002",
+  "file_sha1": "0e47daffded193149a7e7b90c2913c4f22e662dd"
+ },
+ "surahs/meaning/ur/fatiha/04": {
+  "provider": "edge",
+  "voice": "ur-PK-UzmaNeural",
+  "text_hash": "71af27e6679e5205e26519ad6fc8e1daaddc633b",
+  "render_hash": "c568091e8503ecf20586179aff7f263bc42db002",
+  "file_sha1": "c01416fefb00cccd32f63c591e84d0303d0d38ba"
+ },
+ "surahs/meaning/ur/fatiha/05": {
+  "provider": "edge",
+  "voice": "ur-PK-UzmaNeural",
+  "text_hash": "58d3931576ad644ee01feef744b2b21c4cbaf90c",
+  "render_hash": "c568091e8503ecf20586179aff7f263bc42db002",
+  "file_sha1": "382fa1a7c7f8daec3081591749199475c4c0eda3"
+ },
+ "surahs/meaning/ur/fatiha/06": {
+  "provider": "edge",
+  "voice": "ur-PK-UzmaNeural",
+  "text_hash": "7f4477c57f37297c2f463e95097e6834be329192",
+  "render_hash": "c568091e8503ecf20586179aff7f263bc42db002",
+  "file_sha1": "619bbdd5647de90885544114e231af0df9a3ffc5"
+ },
+ "surahs/meaning/ur/fatiha/07": {
+  "provider": "edge",
+  "voice": "ur-PK-UzmaNeural",
+  "text_hash": "8dd99414018bf722a4c4125e175b4d40358f5049",
+  "render_hash": "c568091e8503ecf20586179aff7f263bc42db002",
+  "file_sha1": "a2c59aa05f2a70f67e4a63ac72530834c9bc8f12"
+ },
+ "surahs/meaning/ur/ikhlas/01": {
+  "provider": "edge",
+  "voice": "ur-PK-UzmaNeural",
+  "text_hash": "44777ec20424a4c9d53349b1a9f5e889b22f09d0",
+  "render_hash": "c568091e8503ecf20586179aff7f263bc42db002",
+  "file_sha1": "67d9ef320d65e68c05141a2db56f8bef21991a68"
+ },
+ "surahs/meaning/ur/ikhlas/02": {
+  "provider": "edge",
+  "voice": "ur-PK-UzmaNeural",
+  "text_hash": "8654ef0b26157df90e9e417ca31029eae29d5c72",
+  "render_hash": "c568091e8503ecf20586179aff7f263bc42db002",
+  "file_sha1": "3062220fb1a489b2713d7781695c6daf9f167124"
+ },
+ "surahs/meaning/ur/ikhlas/03": {
+  "provider": "edge",
+  "voice": "ur-PK-UzmaNeural",
+  "text_hash": "b624569fac9775b4c7833959fe3d00056c67f0d8",
+  "render_hash": "c568091e8503ecf20586179aff7f263bc42db002",
+  "file_sha1": "d745f6a03e3254cd169a893538d388e0b7c3c681"
+ },
+ "surahs/meaning/ur/ikhlas/04": {
+  "provider": "edge",
+  "voice": "ur-PK-UzmaNeural",
+  "text_hash": "e2e07912d079903294d1110c88ed356dbaa1cca4",
+  "render_hash": "c568091e8503ecf20586179aff7f263bc42db002",
+  "file_sha1": "f4169d7091538a3e8ea9d3740838991ec2c5af41"
+ },
+ "surahs/meaning/ur/kafirun/01": {
+  "provider": "edge",
+  "voice": "ur-PK-UzmaNeural",
+  "text_hash": "fa286d495aa28b3eca5b83307c06a3e0a4f9269c",
+  "render_hash": "c568091e8503ecf20586179aff7f263bc42db002",
+  "file_sha1": "01df3d27dce03c6f68f2d757d890e12d3f76fd52"
+ },
+ "surahs/meaning/ur/kafirun/02": {
+  "provider": "edge",
+  "voice": "ur-PK-UzmaNeural",
+  "text_hash": "32c7aaf70fb8510a859f55e5263daf9d47eabb4d",
+  "render_hash": "c568091e8503ecf20586179aff7f263bc42db002",
+  "file_sha1": "5d980c4375e61036c81695349fb76d7c944dc840"
+ },
+ "surahs/meaning/ur/kafirun/03": {
+  "provider": "edge",
+  "voice": "ur-PK-UzmaNeural",
+  "text_hash": "1aa642dd3ed4eae4a5e3ae0772b3a77e95cba67c",
+  "render_hash": "c568091e8503ecf20586179aff7f263bc42db002",
+  "file_sha1": "ef55bc52468f17cc2acd0fbe1d8d510202aa7b3d"
+ },
+ "surahs/meaning/ur/kafirun/04": {
+  "provider": "edge",
+  "voice": "ur-PK-UzmaNeural",
+  "text_hash": "9c700d651936c0c9b83a30891c46366ee0153755",
+  "render_hash": "c568091e8503ecf20586179aff7f263bc42db002",
+  "file_sha1": "1fc8d5bdc51686ef2fbb4b8ff7712f70b5480d5b"
+ },
+ "surahs/meaning/ur/kafirun/05": {
+  "provider": "edge",
+  "voice": "ur-PK-UzmaNeural",
+  "text_hash": "8614e6fdf474c4498304e04fc392cabe6b7f116f",
+  "render_hash": "c568091e8503ecf20586179aff7f263bc42db002",
+  "file_sha1": "9d3cf05be29dbe3698daa9922ac2fe428810d269"
+ },
+ "surahs/meaning/ur/kafirun/06": {
+  "provider": "edge",
+  "voice": "ur-PK-UzmaNeural",
+  "text_hash": "30e196298fa24eada227cbabd5269c8444243f00",
+  "render_hash": "c568091e8503ecf20586179aff7f263bc42db002",
+  "file_sha1": "f5ec52296bc70ecfd41160f6325c76d076f86e30"
+ },
+ "surahs/meaning/ur/kawthar/01": {
+  "provider": "edge",
+  "voice": "ur-PK-UzmaNeural",
+  "text_hash": "dd53190c052473c5ed0d4a93302556808187702f",
+  "render_hash": "c568091e8503ecf20586179aff7f263bc42db002",
+  "file_sha1": "1d4598147b294f08d7c8b42d95ac45c6107a5b79"
+ },
+ "surahs/meaning/ur/kawthar/02": {
+  "provider": "edge",
+  "voice": "ur-PK-UzmaNeural",
+  "text_hash": "6ecdacf36c4c63554f28e439cc4078476468a861",
+  "render_hash": "c568091e8503ecf20586179aff7f263bc42db002",
+  "file_sha1": "2893e1d5eb7eea38e419a21b824a8b007ed3231b"
+ },
+ "surahs/meaning/ur/kawthar/03": {
+  "provider": "edge",
+  "voice": "ur-PK-UzmaNeural",
+  "text_hash": "d3044d2608b3e379aafcf882f69d7733d0be7c45",
+  "render_hash": "c568091e8503ecf20586179aff7f263bc42db002",
+  "file_sha1": "935df44e5760da230a0feb787caf927d982aeb8e"
+ },
+ "surahs/meaning/ur/kursi/01": {
+  "provider": "edge",
+  "voice": "ur-PK-UzmaNeural",
+  "text_hash": "f0529246f3243eb2d30cfde5ab513159cba741fc",
+  "render_hash": "c568091e8503ecf20586179aff7f263bc42db002",
+  "file_sha1": "94c6a0e097aebc8bac0d9a1721c5019b024aaaf4"
+ },
+ "surahs/meaning/ur/kursi/02": {
+  "provider": "edge",
+  "voice": "ur-PK-UzmaNeural",
+  "text_hash": "f019568f72bb9d08516beae4958a37085e382d26",
+  "render_hash": "c568091e8503ecf20586179aff7f263bc42db002",
+  "file_sha1": "1892b1741514d3ddb7ebba336c0ab5f36008d034"
+ },
+ "surahs/meaning/ur/kursi/03": {
+  "provider": "edge",
+  "voice": "ur-PK-UzmaNeural",
+  "text_hash": "91ab4db1a596c677c70e1b1365d6db3b84a27f6d",
+  "render_hash": "c568091e8503ecf20586179aff7f263bc42db002",
+  "file_sha1": "ea66c31257440d2e2fbda99dde8b2ab9d53ecf83"
+ },
+ "surahs/meaning/ur/kursi/04": {
+  "provider": "edge",
+  "voice": "ur-PK-UzmaNeural",
+  "text_hash": "11f5323d1963cc0d5bf21898868bb9b88a8fa2f6",
+  "render_hash": "c568091e8503ecf20586179aff7f263bc42db002",
+  "file_sha1": "341007c52afbf8ae79c79d29a1225757e3c927b5"
+ },
+ "surahs/meaning/ur/kursi/05": {
+  "provider": "edge",
+  "voice": "ur-PK-UzmaNeural",
+  "text_hash": "64f49a2a0c48021f8903b3d519451628546e597e",
+  "render_hash": "c568091e8503ecf20586179aff7f263bc42db002",
+  "file_sha1": "4746a312ec0b51596819fa6b03cb7d0ba2c7e493"
+ },
+ "surahs/meaning/ur/kursi/06": {
+  "provider": "edge",
+  "voice": "ur-PK-UzmaNeural",
+  "text_hash": "456330c83c5886d337bfd3a16cb76580add94c60",
+  "render_hash": "c568091e8503ecf20586179aff7f263bc42db002",
+  "file_sha1": "a45cc856a5dc9a65b38588550333f273a431fe06"
+ },
+ "surahs/meaning/ur/kursi/07": {
+  "provider": "edge",
+  "voice": "ur-PK-UzmaNeural",
+  "text_hash": "934952369ee54802a5e08a7ee0efa42992eb3d02",
+  "render_hash": "c568091e8503ecf20586179aff7f263bc42db002",
+  "file_sha1": "263353b8297507124e5ada3ce54fa53cc8125470"
+ },
+ "surahs/meaning/ur/kursi/08": {
+  "provider": "edge",
+  "voice": "ur-PK-UzmaNeural",
+  "text_hash": "5b2cc71ef8640bab6712738b6aea5b78d389ef78",
+  "render_hash": "c568091e8503ecf20586179aff7f263bc42db002",
+  "file_sha1": "39e7a2aa4a951929aae1d96a51308513b75c11f4"
+ },
+ "surahs/meaning/ur/kursi/09": {
+  "provider": "edge",
+  "voice": "ur-PK-UzmaNeural",
+  "text_hash": "200e08a2fb2bbbf68615d5ab28d06b859cd32047",
+  "render_hash": "c568091e8503ecf20586179aff7f263bc42db002",
+  "file_sha1": "c896328f935788f5bce86a762eaed37d6aab3d48"
+ },
+ "surahs/meaning/ur/nas/01": {
+  "provider": "edge",
+  "voice": "ur-PK-UzmaNeural",
+  "text_hash": "8b3a0772db3a81b092c7112286fad85f8bddd687",
+  "render_hash": "c568091e8503ecf20586179aff7f263bc42db002",
+  "file_sha1": "a60b9a89d48eddc2cc39a1707d99116877fe1b6a"
+ },
+ "surahs/meaning/ur/nas/02": {
+  "provider": "edge",
+  "voice": "ur-PK-UzmaNeural",
+  "text_hash": "4206a97bf708cbf2bce174ad4b95dc98e45ac910",
+  "render_hash": "c568091e8503ecf20586179aff7f263bc42db002",
+  "file_sha1": "0194877abe4c2592adc48687ecde948c7d061c96"
+ },
+ "surahs/meaning/ur/nas/03": {
+  "provider": "edge",
+  "voice": "ur-PK-UzmaNeural",
+  "text_hash": "d13994b283e983a791e4bf4ccd416ebb2a1745e1",
+  "render_hash": "c568091e8503ecf20586179aff7f263bc42db002",
+  "file_sha1": "8750a34511bd37627f63de0299318a84b6f308dc"
+ },
+ "surahs/meaning/ur/nas/04": {
+  "provider": "edge",
+  "voice": "ur-PK-UzmaNeural",
+  "text_hash": "219b476e43311c8161364f48a00722e14a26176b",
+  "render_hash": "c568091e8503ecf20586179aff7f263bc42db002",
+  "file_sha1": "abb2072c8b7547d84ecb537f83c790b094aadcc9"
+ },
+ "surahs/meaning/ur/nas/05": {
+  "provider": "edge",
+  "voice": "ur-PK-UzmaNeural",
+  "text_hash": "d82ba286abc72e5747c7eed103b76cfd99cb95a7",
+  "render_hash": "c568091e8503ecf20586179aff7f263bc42db002",
+  "file_sha1": "168b54421604ced58f21a984a5329b80200c0b7f"
+ },
+ "surahs/meaning/ur/nas/06": {
+  "provider": "edge",
+  "voice": "ur-PK-UzmaNeural",
+  "text_hash": "298cd2e724b067f40d4c511b8c013cfd1685c6c0",
+  "render_hash": "c568091e8503ecf20586179aff7f263bc42db002",
+  "file_sha1": "f2e507c040da51701a53e738125bff74714020a6"
+ },
+ "surahs/meaning/ur/nasr/01": {
+  "provider": "edge",
+  "voice": "ur-PK-UzmaNeural",
+  "text_hash": "169388b8c962146a9bea89aebb588e7cfed94900",
+  "render_hash": "c568091e8503ecf20586179aff7f263bc42db002",
+  "file_sha1": "ab0fc051d349bae50fc60904b2c96e6a367a4ccd"
+ },
+ "surahs/meaning/ur/nasr/02": {
+  "provider": "edge",
+  "voice": "ur-PK-UzmaNeural",
+  "text_hash": "854bd48599a05518261b8ef68eb83215e69c4f7e",
+  "render_hash": "c568091e8503ecf20586179aff7f263bc42db002",
+  "file_sha1": "23839d6f190aeb5b44083d3ee8f68a40ac16acf0"
+ },
+ "surahs/meaning/ur/nasr/03": {
+  "provider": "edge",
+  "voice": "ur-PK-UzmaNeural",
+  "text_hash": "990053ce69ea09533eadc4c64db4761a79be96fb",
+  "render_hash": "c568091e8503ecf20586179aff7f263bc42db002",
+  "file_sha1": "1a6c4b132155cc4247d6ef45eeaf0dc11d9a2c77"
  },
  "surahs/nas/01": {
   "provider": "qari",
