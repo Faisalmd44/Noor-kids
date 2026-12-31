@@ -3,8 +3,8 @@ import { useStore } from '../state/store';
 import { useNav } from '../state/nav';
 import { GUIDES } from '../content/guides';
 import { recordCompletion } from '../lib/progress';
-import { AR, audio } from '../lib/audioService';
-import { speechClip } from '../lib/clips';
+import { audio } from '../lib/audioService';
+import { guidePhraseId, phraseClip, speechClip } from '../lib/clips';
 import { sfx } from '../lib/sfx';
 import { ArabicText, AudioButton, Button, RoundButton, Screen, useStopOnLeave } from '../components/ui';
 import { Pose } from '../components/art/Pose';
@@ -102,7 +102,7 @@ export function GuideDetail({ id }: { id: 'wudu' | 'salah' }) {
             <div className="mt-4 rounded-[24px] bg-cream p-4">
               <div className="flex items-center justify-between gap-2">
                 <p className="text-sm font-extrabold uppercase tracking-wide text-teal">{tr('sayThis')}</p>
-                <AudioButton id="guide-say" size={46} label={tr('sayThis')} className="!bg-mint" onPlay={() => void audio.play({ text: step.say!.ar, lang: AR }, { id: 'guide-say' })} />
+                <AudioButton id="guide-say" size={46} label={tr('sayThis')} className="!bg-mint" onPlay={() => void audio.play(phraseClip(guidePhraseId(id, i), step.say!.ar), { id: 'guide-say' })} />
               </div>
               <ArabicText size={step.say.ar.length > 80 ? 'text-2xl' : 'text-3xl'} className="mt-1">
                 {step.say.ar}

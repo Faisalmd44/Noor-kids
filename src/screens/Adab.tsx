@@ -2,8 +2,8 @@ import { useState } from 'react';
 import { useStore } from '../state/store';
 import { ADAB } from '../content/adab';
 import { recordCompletion } from '../lib/progress';
-import { AR, audio } from '../lib/audioService';
-import { speechClip } from '../lib/clips';
+import { audio } from '../lib/audioService';
+import { phraseClip, speechClip } from '../lib/clips';
 import { sfx } from '../lib/sfx';
 import { Screen, useStopOnLeave } from '../components/ui';
 import { Icon } from '../components/art/Icon';
@@ -72,7 +72,7 @@ export function Adab() {
                       tabIndex={0}
                       onClick={(e) => {
                         e.stopPropagation();
-                        void audio.play({ text: c.say!.ar, lang: AR }, { id: `adab-say-${c.id}` });
+                        void audio.play(phraseClip(`adab-${c.id}`, c.say!.ar), { id: `adab-say-${c.id}` });
                       }}
                       className="mt-1 flex items-center gap-2 rounded-full bg-mint px-4 py-1.5"
                     >

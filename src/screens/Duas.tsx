@@ -4,7 +4,7 @@ import { useNav } from '../state/nav';
 import { DUAS, duaById } from '../content/duas';
 import { recordCompletion } from '../lib/progress';
 import { SLOW, audio } from '../lib/audioService';
-import { duaClip, speechClip } from '../lib/clips';
+import { duaClip, duaMeaningClip } from '../lib/clips';
 import { sfx } from '../lib/sfx';
 import { ArabicText, AudioButton, AudioControls, Button, Card, Screen, useStopOnLeave } from '../components/ui';
 import { Icon } from '../components/art/Icon';
@@ -91,7 +91,7 @@ export function DuaDetail({ id, bedtime = false }: { id: string; bedtime?: boole
             <p className={`text-sm font-extrabold uppercase tracking-wide ${night ? 'text-[#c7d2ff]' : 'text-teal'}`}>{tr('meaning')}</p>
             <p className="mt-1 text-xl font-semibold leading-relaxed">{l(dua.meaning)}</p>
           </div>
-          <AudioButton id={`${playId}-meaning`} dark={night} size={52} label={tr('meaning')} onPlay={() => void audio.play(speechClip(l(dua.meaning), lang), { id: `${playId}-meaning` })} />
+          <AudioButton id={`${playId}-meaning`} dark={night} size={52} label={tr('meaning')} onPlay={() => void audio.play(duaMeaningClip(dua, lang, l(dua.meaning)), { id: `${playId}-meaning` })} />
         </div>
         <p className={`mt-3 text-sm font-semibold ${night ? 'text-white/50' : 'text-ink-soft'}`} dir="ltr">
           {dua.source}

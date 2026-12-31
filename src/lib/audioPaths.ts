@@ -11,31 +11,47 @@ export const AUDIO_EXTS = ['mp3', 'm4a', 'ogg', 'wav'] as const;
 
 export const pad2 = (n: number) => String(n).padStart(2, '0');
 
+/**
+ * Folders tried for a UI language, in order. Hinglish has no recordings of its own: its sentences
+ * are the Hindi ones written in Roman letters, so the Hindi narration is used.
+ */
+export const audioLangFolders = (lang: string): string[] => (lang === 'hing' ? ['hing', 'hi'] : [lang]);
+const perLang = (lang: string, path: (l: string) => string) => audioLangFolders(lang).map(path);
+
 export const audioKey = {
-  /** `letters/alif` */
+  /** Letter name: `letters/alif` */
   letter: (letterId: string) => `letters/${letterId}`,
-  /** `duas/sleeping` */
+  /** Example word for a letter (e.g. أَسَد for Alif): `letters/examples/alif` */
+  letterExample: (letterId: string) => `letters/examples/${letterId}`,
+  /** Arabic dua: `duas/sleeping` */
   dua: (file: string) => `duas/${file}`,
+  /** Meaning of a dua in a UI language: [`duas/meaning/ur/sleeping`] */
+  duaMeaning: (file: string, lang: string) => perLang(lang, (l) => `duas/meaning/${l}/${file}`),
   /** One ayah: `surahs/fatiha/01`. */
   ayah: (surahId: string, n: number) => `surahs/${surahId}/${pad2(n)}`,
   /** Whole surah in one file: `surahs/fatiha`. Used for "Play all" when per-ayah files are missing. */
   surah: (surahId: string) => `surahs/${surahId}`,
-  /** One story page narrated in a UI language: `stories/nuh/en/01`. */
-  storyPage: (storyId: string, lang: string, n: number) => `stories/${storyId}/${lang}/${pad2(n)}`,
-  /** The closing lesson of a story: `stories/nuh/en/moral`. */
-  storyMoral: (storyId: string, lang: string) => `stories/${storyId}/${lang}/moral`,
-  /** Buddy phrase. Tries the language folder first, then the shared file: [`buddy/ur/shabash`, `buddy/shabash`]. */
-  buddy: (clip: string, lang: string) => [`buddy/${lang}/${clip}`, `buddy/${clip}`],
+  /** One story page: [`stories/nuh/en/01`] (Hinglish: [`stories/nuh/hing/01`, `stories/nuh/hi/01`]). */
+  storyPage: (storyId: string, lang: string, n: number) => perLang(lang, (l) => `stories/${storyId}/${l}/${pad2(n)}`),
+  /** The closing lesson of a story: [`stories/nuh/en/moral`] */
+  storyMoral: (storyId: string, lang: string) => perLang(lang, (l) => `stories/${storyId}/${l}/moral`),
+  /** Buddy phrase, language folder first, then an optional shared file: [`buddy/ur/shabash`, `buddy/shabash`]. */
+  buddy: (clip: string, lang: string) => [...perLang(lang, (l) => `buddy/${l}/${clip}`), `buddy/${clip}`],
+  /** Short Arabic phrase from the Wudu/Salah guides or manners cards: `phrases/salah-02` */
+  phrase: (id: string) => `phrases/${id}`,
 };
 
-/** Buddy phrases that can be pre-recorded, by file name. */
+/** Phrase ids for guide steps: `wudu-10`, `salah-02` (step number, 2 digits). */
+export const guidePhraseId = (guideId: string, stepIndex: number) => `${guideId}-${pad2(stepIndex + 1)}`;
+
+/** Buddy phrases that are pre-recorded: file name → UI string key. */
 export const BUDDY_CLIPS = {
-  salam: 'Assalamu Alaikum! I am Noor.',
-  shabash: 'MashaAllah, Shabash!',
-  subhanallah: 'SubhanAllah, well done!',
-  alhamdulillah: 'Alhamdulillah, you did it!',
-  'try-again': 'Good try! You can do it!',
-  'lets-learn': 'What shall we learn today?',
+  salam: 'buddyGreet',
+  shabash: 'buddyCheer1',
+  subhanallah: 'buddyCheer2',
+  alhamdulillah: 'buddyCheer3',
+  'try-again': 'buddyTry',
+  'lets-learn': 'whatToday',
 } as const;
 export type BuddyClip = keyof typeof BUDDY_CLIPS;
 

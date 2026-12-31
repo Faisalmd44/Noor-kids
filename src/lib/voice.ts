@@ -42,7 +42,7 @@ async function chooseNative(lang: string) {
     const voices: VoiceInfo[] = nativeVoices ?? (await TextToSpeech.getSupportedVoices()).voices;
     nativeVoices = voices;
     const best = pickBestVoice(voices, lang);
-    if (best) choice = { lang: best.lang, voice: voices.indexOf(best) };
+    if (best) choice = { lang, voice: voices.indexOf(best) };
   } catch {
     nativeVoices = [];
   }
@@ -100,7 +100,7 @@ export async function speakVoice(text: string, lang: string, rate: number): Prom
       if (my !== token) return resolve('cancelled');
       if (i >= chunks.length) return resolve('done');
       const u = new SpeechSynthesisUtterance(chunks[i++]);
-      u.lang = voice?.lang ?? lang;
+      u.lang = lang; // Always the requested tag: ar-SA, hi-IN, ur-PK, en-US/en-IN.
       if (voice) u.voice = voice;
       u.rate = r;
       u.pitch = VOICE_PITCH;
