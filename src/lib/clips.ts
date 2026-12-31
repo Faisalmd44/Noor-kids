@@ -41,7 +41,27 @@ export const storyClip = (storyId: string, lang: Lang, page: number | 'moral', t
   lang: speechLang[lang],
 });
 
-/** UI-language text with no recording. */
+export const ayahMeaningClip = (s: Surah, i: number, lang: Lang, text: string): Clip => ({
+  key: audioKey.ayahMeaning(s.id, i + 1, lang),
+  text,
+  lang: speechLang[lang],
+});
+
+export const guideStepClip = (guideId: string, i: number, lang: Lang, text: string): Clip => ({
+  key: audioKey.guideStep(guideId, i, lang),
+  text,
+  lang: speechLang[lang],
+});
+
+export const adabClip = (cardId: string, lang: Lang, text: string): Clip => ({ key: audioKey.adab(cardId, lang), text, lang: speechLang[lang] });
+
+export const quizTriviaClip = (id: string, lang: Lang, text: string): Clip => ({ key: audioKey.quizTrivia(id, lang), text, lang: speechLang[lang] });
+
+export const quizDuaClip = (d: Dua, lang: Lang, text: string): Clip => ({ key: audioKey.quizDua(d.audio, lang), text, lang: speechLang[lang] });
+
+export const specialClip = (id: string, lang: Lang, text: string): Clip => ({ key: audioKey.special(id, lang), text, lang: speechLang[lang] });
+
+/** UI-language text with no recording (last resort; every screen now has a recorded clip). */
 export const speechClip = (text: string, lang: Lang): Clip => ({ text, lang: speechLang[lang] });
 
 const BUDDY_FOR = Object.fromEntries(Object.entries(BUDDY_CLIPS).map(([file, key]) => [key, file])) as Partial<Record<StringKey, BuddyClip>>;

@@ -39,6 +39,18 @@ export const audioKey = {
   buddy: (clip: string, lang: string) => [...perLang(lang, (l) => `buddy/${l}/${clip}`), `buddy/${clip}`],
   /** Short Arabic phrase from the Wudu/Salah guides or manners cards: `phrases/salah-02` */
   phrase: (id: string) => `phrases/${id}`,
+  /** Meaning of one ayah: [`surahs/meaning/en/fatiha/01`] */
+  ayahMeaning: (surahId: string, n: number, lang: string) => perLang(lang, (l) => `surahs/meaning/${l}/${surahId}/${pad2(n)}`),
+  /** Wudu / Salah step instruction (title + text): [`guides/en/wudu-01`] */
+  guideStep: (guideId: string, stepIndex: number, lang: string) => perLang(lang, (l) => `guides/${l}/${guideId}-${pad2(stepIndex + 1)}`),
+  /** Manners card explanation: [`adab/en/salam`] */
+  adab: (cardId: string, lang: string) => perLang(lang, (l) => `adab/${l}/${cardId}`),
+  /** Trivia question: [`quiz/en/trivia-creator`] */
+  quizTrivia: (questionId: string, lang: string) => perLang(lang, (l) => `quiz/${l}/trivia-${questionId}`),
+  /** Dua-quiz question ("Before you sleep: which dua?"): [`quiz/en/dua-sleeping`] */
+  quizDua: (duaFile: string, lang: string) => perLang(lang, (l) => `quiz/${l}/dua-${duaFile}`),
+  /** Special-day card read aloud: [`special/en/ramadan`] */
+  special: (dayId: string, lang: string) => perLang(lang, (l) => `special/${l}/${dayId}`),
 };
 
 /** Phrase ids for guide steps: `wudu-10`, `salah-02` (step number, 2 digits). */
@@ -52,6 +64,8 @@ export const BUDDY_CLIPS = {
   alhamdulillah: 'buddyCheer3',
   'try-again': 'buddyTry',
   'lets-learn': 'whatToday',
+  bedtime: 'bedtimeHello',
+  'good-night': 'goodNight',
 } as const;
 export type BuddyClip = keyof typeof BUDDY_CLIPS;
 

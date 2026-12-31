@@ -1,8 +1,9 @@
 name: Generate audio
 
 # Manual only: Actions → "Generate audio" → Run workflow.
-# ElevenLabs (eleven_multilingual_v2) voices Noor, dua meanings and stories in English/Hindi;
-# edge-tts handles Arabic and anything else. The clips are committed to the selected branch.
+# ElevenLabs (eleven_multilingual_v2) voices all English/Hindi narration (Noor, stories, meanings,
+# Wudu/Salah steps, manners, quiz, special days); edge-tts handles Arabic, Urdu and anything over budget.
+# Real Qari recitations in surahs/ are never touched. The clips are committed to the selected branch.
 #
 # Repository secrets (Settings → Secrets and variables → Actions):
 #   ELEVENLABS_API_KEY   required for ElevenLabs
@@ -11,18 +12,26 @@ on:
   workflow_dispatch:
     inputs:
       provider:
-        description: 'elevenlabs = only ElevenLabs narration; auto = ElevenLabs + edge-tts for the rest; edge = free edge-tts only'
+        description: 'auto = ElevenLabs for English/Hindi narration + edge-tts for Arabic, Urdu and anything over budget; elevenlabs = ElevenLabs clips only; edge = free edge-tts only'
         type: choice
-        options: [elevenlabs, auto, edge]
-        default: elevenlabs
+        options: [auto, elevenlabs, edge]
+        default: auto
       category:
-        description: 'Folders to process (comma-separated): buddy,stories,duas,letters,surahs,phrases'
+        description: 'Folders or path prefixes, comma-separated (empty = everything): buddy, stories, duas, surahs/meaning, guides, adab, quiz, special, letters, phrases'
         type: string
-        default: buddy,stories,duas
+        default: ''
       only_missing:
-        description: Skip clips already made by this provider (saves ElevenLabs credits)
+        description: Only make clips that have no file from this provider yet (keeps every existing ElevenLabs clip and saves credits)
         type: boolean
         default: true
+      arabic_voice:
+        description: 'Arabic edge-tts voice for letters/duas/phrases (empty = ar-SA-HamedNeural). To apply a new voice: provider edge, category letters,duas,phrases, only_missing off'
+        type: string
+        default: ''
+      compare_arabic:
+        description: Only make side-by-side Arabic voice samples (downloadable artifact), nothing is committed
+        type: boolean
+        default: false
       max_chars:
         description: 'ElevenLabs character budget for this run (empty = what is left on your plan)'
         type: string
@@ -56,10 +65,20 @@ jobs:
           python-version: '3.12'
       - name: Install edge-tts
         run: pip install edge-tts==7.4.3
+      - name: Compare Arabic voices
+        if: ${{ inputs.compare_arabic }}
+        run: python scripts/generate_audio.py --compare-arabic
+      - uses: actions/upload-artifact@v7
+        if: ${{ inputs.compare_arabic }}
+        with:
+          name: arabic-voice-samples
+          path: audio-samples
       - name: Generate audio
+        if: ${{ !inputs.compare_arabic }}
         env:
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
           ELEVENLABS_VOICE_ID: ${{ secrets.ELEVENLABS_VOICE_ID }}
+          ARABIC_VOICE: ${{ inputs.arabic_voice }}
           PROVIDER: ${{ inputs.provider }}
           CATEGORY: ${{ inputs.category }}
           MAX_CHARS: ${{ inputs.max_chars }}
@@ -72,16 +91,16 @@ jobs:
           ${{ inputs.dry_run && 'args+=(--dry-run)' || 'true' }}
           python scripts/generate_audio.py "${args[@]}"
       - name: Refresh README and check every clip exists
-        if: ${{ !inputs.dry_run }}
+        if: ${{ !inputs.dry_run && !inputs.compare_arabic }}
         run: |
           node scripts/audio-jobs.mjs
           node scripts/audio-jobs.mjs --check
       - name: Commit audio
-        if: ${{ !inputs.dry_run }}
+        if: ${{ !inputs.dry_run && !inputs.compare_arabic }}
         run: |
           git config user.name "noor-kids-audio[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add public/audio
           if git diff --cached --quiet; then echo "Audio already up to date."; exit 0; fi
-          git commit -m "chore(audio): generate audio (${{ inputs.provider }}: ${{ inputs.category }})"
+          git commit -m "chore(audio): generate audio (${{ inputs.provider }}: ${{ inputs.category || 'all' }})"
           git push origin "HEAD:${GITHUB_REF_NAME}"

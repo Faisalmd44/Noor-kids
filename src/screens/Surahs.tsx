@@ -4,7 +4,7 @@ import { useNav } from '../state/nav';
 import { SURAHS, surahById, AYAT_UL_KURSI, type Surah } from '../content/surahs';
 import { recordCompletion } from '../lib/progress';
 import { SLOW, audio } from '../lib/audioService';
-import { ayahClip, speechClip, surahClips } from '../lib/clips';
+import { ayahClip, ayahMeaningClip, surahClips } from '../lib/clips';
 import { sfx } from '../lib/sfx';
 import { ArabicText, AudioControls, Button, Screen, useAudio, useStopOnLeave } from '../components/ui';
 import { Glyph } from '../components/art/Glyph';
@@ -158,7 +158,7 @@ export function Recitation({ surah, dark = false }: { surah: Surah; dark?: boole
                   <button
                     type="button"
                     aria-label={tr('meaning')}
-                    onClick={() => void audio.play(speechClip(l(a.meaning), lang), { id: `${allId}-meaning-${i}` })}
+                    onClick={() => void audio.play(ayahMeaningClip(surah, i, lang, l(a.meaning)), { id: `${allId}-meaning-${i}` })}
                     className={`grid h-10 w-10 shrink-0 place-items-center rounded-full ${dark ? 'bg-white/10' : 'bg-cream'}`}
                   >
                     <Glyph name="speaker" size={18} />

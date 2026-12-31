@@ -24,6 +24,8 @@ const { STORIES } = await src('content/stories.ts');
 const { ADAB } = await src('content/adab.ts');
 const { WUDU, SALAH } = await src('content/guides.ts');
 const { S } = await src('i18n/strings.ts');
+const { TRIVIA } = await src('content/trivia.ts');
+const { SPECIAL_DAYS } = await src('content/specialDays.ts');
 
 /** Languages that get their own narration. Hinglish plays the Hindi files. */
 const NARRATION = { en: 'English', hi: 'Hindi', ur: 'Urdu' };
@@ -57,6 +59,23 @@ export function buildJobs() {
   for (const g of [WUDU, SALAH])
     g.steps.forEach((st, i) => st.say && add('phrases', audioKey.phrase(guidePhraseId(g.id, i)), 'phrase', 'ar', st.say.ar, `${g.title.en}, step ${i + 1}: ${st.say.tr}`));
 
+  // Spoken explanations. Texts mirror exactly what each screen reads aloud.
+  const L = Object.keys(NARRATION);
+  for (const s of [...SURAHS, AYAT_UL_KURSI])
+    for (const lang of L)
+      s.ayahs.forEach((a, i) => add('meanings', audioKey.ayahMeaning(s.id, i + 1, lang), 'ayah-meaning', lang, a.meaning[lang], `${s.name} ${i + 1}: meaning (${NARRATION[lang]})`));
+  for (const g of [WUDU, SALAH])
+    for (const lang of L)
+      g.steps.forEach((st, i) => add('guides', audioKey.guideStep(g.id, i, lang), 'step', lang, `${st.title[lang]}. ${st.text[lang]}`, `${g.title.en}, step ${i + 1}: ${st.title.en} (${NARRATION[lang]})`));
+  for (const c of ADAB) for (const lang of L) add('adab', audioKey.adab(c.id, lang), 'adab', lang, c.text[lang], `${c.title.en} (${NARRATION[lang]})`);
+  for (const q of TRIVIA) for (const lang of L) add('quiz', audioKey.quizTrivia(q.id, lang), 'quiz', lang, q.prompt[lang], `Trivia: ${q.prompt.en} (${NARRATION[lang]})`);
+  for (const d of DUAS)
+    for (const lang of L)
+      add('quiz', audioKey.quizDua(d.audio, lang), 'quiz', lang, S.whichDua[lang].replace('{when}', d.when[lang]), `Dua quiz: ${d.when.en} (${NARRATION[lang]})`);
+  for (const d of SPECIAL_DAYS)
+    for (const lang of L)
+      add('special', audioKey.special(d.id, lang), 'special', lang, `${d.title[lang]}. ${d.points.map((p) => p[lang]).join(' ')}`, `${d.title.en} (${NARRATION[lang]})`);
+
   return jobs;
 }
 
@@ -74,6 +93,11 @@ const SECTIONS = {
   duas: ['Duas', 'The Arabic dua in `duas/`, and its meaning per language in `duas/meaning/<lang>/`.'],
   surahs: ['Surahs', 'Real Qari recitations from EveryAyah, fetched by `scripts/fetch_qari.py` (default: Husary Muallim) and marked `qari` in `.generated.json` so the TTS generators never touch them. One file per ayah; Ayat-ul-Kursi\u2019s recitation is `surahs/kursi.mp3` (one ayah, played for "Play all" and Bedtime), while `surahs/kursi/NN` are the generated phrase clips. A hand-placed `surahs/<surah>.mp3` always wins for "Play all".'],
   stories: ['Stories', 'Narration of each page per language; `moral.mp3` is the closing lesson page. Hinglish uses the Hindi narration.'],
+  meanings: ['Ayah meanings', 'The simple meaning of each ayah (and each Ayat-ul-Kursi phrase), per language, in `surahs/meaning/<lang>/<surah>/NN`. Played by the speaker button under each ayah.'],
+  guides: ['Wudu & Salah instructions', 'Each step\u2019s title and instruction, read when the step opens.'],
+  adab: ['Good manners cards', 'The explanation on the back of each card, read when it flips.'],
+  quiz: ['Quiz questions', 'Trivia questions (`trivia-<id>`) and dua-quiz questions (`dua-<dua>`).'],
+  special: ['Special days', 'The whole card (title and points) for Ramadan, both Eids and Muharram.'],
   phrases: ['Phrases', 'Arabic phrases from the manners cards (`adab-…`) and the Wudu/Salah guide steps (`wudu-NN`, `salah-NN`).'],
 };
 
@@ -129,7 +153,7 @@ ${Object.entries(SECTIONS)
 
 ## Spoken by the device voice
 
-Wudu/Salah step instructions, manners card texts, ayah meanings, quiz questions and special-day cards.
+Nothing on any screen. The device voice is only a last resort if a file above is missing.
 `;
     for (const d of Object.keys(SECTIONS)) mkdirSync(join(audioDir, d), { recursive: true });
     writeFileSync(join(audioDir, 'README.md'), md);
