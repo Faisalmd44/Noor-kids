@@ -16,7 +16,7 @@ import { emptyProgress, normalizeProgress, type Award, type Progress } from '../
 import { dayKey } from '../lib/dates';
 import { freshScreenTime, tickScreenTime, type ScreenTimeState } from '../lib/screenTime';
 import { audio } from '../lib/audioService';
-import { buddyClip, speechClip } from '../lib/clips';
+import { buddyClip } from '../lib/clips';
 import { setSfxEnabled } from '../lib/sfx';
 import { S, type StringKey } from '../i18n/strings';
 import { isRtl, type Lang, type T4 } from '../i18n/types';
@@ -46,8 +46,6 @@ interface Store {
   tr: (key: StringKey, vars?: Record<string, string | number>) => string;
   /** Pick the current language from a content string. */
   l: (text: T4) => string;
-  /** Speak text in the UI language (voice only, no recording). */
-  speakText: (text: string) => Promise<boolean>;
   /** Noor's phrase: bundled buddy recording if present, otherwise spoken text. */
   sayBuddy: (key: StringKey, vars?: Record<string, string | number>) => Promise<boolean>;
 }
@@ -134,7 +132,6 @@ export function StoreProvider({ children }: { children: ReactNode }) {
   const lang = settings.lang;
   const tr = useCallback((key: StringKey, vars?: Record<string, string | number>) => format(S[key][lang] ?? S[key].en, vars), [lang]);
   const l = useCallback((text: T4) => text[lang] || text.en, [lang]);
-  const speakText = useCallback((text: string) => audio.play(speechClip(text, lang), { id: 'ui' }), [lang]);
   const sayBuddy = useCallback(
     (key: StringKey, vars?: Record<string, string | number>) => audio.play(buddyClip(key, lang, tr(key, vars)), { id: 'buddy' }),
     [lang, tr],
@@ -155,10 +152,9 @@ export function StoreProvider({ children }: { children: ReactNode }) {
       lang,
       tr,
       l,
-      speakText,
       sayBuddy,
     }),
-    [settings, updateSettings, progress, award, resetProgress, screenTime, celebration, celebrate, lang, tr, l, speakText, sayBuddy],
+    [settings, updateSettings, progress, award, resetProgress, screenTime, celebration, celebrate, lang, tr, l, sayBuddy],
   );
 
   return <Ctx.Provider value={value}>{children}</Ctx.Provider>;

@@ -37,7 +37,7 @@ function Stat({ value, label }: { value: string | number; label: string }) {
 }
 
 export function Parents() {
-  const { tr, settings, updateSettings, progress, resetProgress, screenTime, speakText } = useStore();
+  const { tr, settings, updateSettings, progress, resetProgress, screenTime, sayBuddy } = useStore();
   const [confirm, setConfirm] = useState(false);
   const [pinOpen, setPinOpen] = useState(false);
   const [pin, setPin] = useState('');
@@ -120,7 +120,7 @@ export function Parents() {
               { value: 1.15, label: '🐇' },
             ]}
           />
-          <Button variant="soft" className="mt-3 min-h-12" onClick={() => void speakText(tr('buddyGreet'))}>
+          <Button variant="soft" className="mt-3 min-h-12" onClick={() => void sayBuddy('buddyGreet')}>
             <Glyph name="speaker" size={20} /> {tr('testVoice')}
           </Button>
         </div>

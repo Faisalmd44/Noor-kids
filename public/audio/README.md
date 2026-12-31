@@ -46,6 +46,12 @@ One file per language: `buddy/en/`, `buddy/hi/` (also used for Hinglish), `buddy
 | `buddy/en/lets-learn.mp3` | Noor (English) |
 | `buddy/hi/lets-learn.mp3` | Noor (Hindi) |
 | `buddy/ur/lets-learn.mp3` | Noor (Urdu) |
+| `buddy/en/bedtime.mp3` | Noor (English) |
+| `buddy/hi/bedtime.mp3` | Noor (Hindi) |
+| `buddy/ur/bedtime.mp3` | Noor (Urdu) |
+| `buddy/en/good-night.mp3` | Noor (English) |
+| `buddy/hi/good-night.mp3` | Noor (Hindi) |
+| `buddy/ur/good-night.mp3` | Noor (Urdu) |
 
 ## Letters (Huroof-e-Tahajji)
 
@@ -354,6 +360,389 @@ Narration of each page per language; `moral.mp3` is the closing lesson page. Hin
 | `stories/sunnah-sleep/ur/05.mp3` | Sleeping the Sunnah Way (Urdu) page 5 |
 | `stories/sunnah-sleep/ur/moral.mp3` | Sleeping the Sunnah Way (Urdu) lesson |
 
+## Ayah meanings
+
+The simple meaning of each ayah (and each Ayat-ul-Kursi phrase), per language, in `surahs/meaning/<lang>/<surah>/NN`. Played by the speaker button under each ayah.
+
+| File | Content |
+| --- | --- |
+| `surahs/meaning/en/fatiha/01.mp3` | Al-Fatiha 1: meaning (English) |
+| `surahs/meaning/en/fatiha/02.mp3` | Al-Fatiha 2: meaning (English) |
+| `surahs/meaning/en/fatiha/03.mp3` | Al-Fatiha 3: meaning (English) |
+| `surahs/meaning/en/fatiha/04.mp3` | Al-Fatiha 4: meaning (English) |
+| `surahs/meaning/en/fatiha/05.mp3` | Al-Fatiha 5: meaning (English) |
+| `surahs/meaning/en/fatiha/06.mp3` | Al-Fatiha 6: meaning (English) |
+| `surahs/meaning/en/fatiha/07.mp3` | Al-Fatiha 7: meaning (English) |
+| `surahs/meaning/hi/fatiha/01.mp3` | Al-Fatiha 1: meaning (Hindi) |
+| `surahs/meaning/hi/fatiha/02.mp3` | Al-Fatiha 2: meaning (Hindi) |
+| `surahs/meaning/hi/fatiha/03.mp3` | Al-Fatiha 3: meaning (Hindi) |
+| `surahs/meaning/hi/fatiha/04.mp3` | Al-Fatiha 4: meaning (Hindi) |
+| `surahs/meaning/hi/fatiha/05.mp3` | Al-Fatiha 5: meaning (Hindi) |
+| `surahs/meaning/hi/fatiha/06.mp3` | Al-Fatiha 6: meaning (Hindi) |
+| `surahs/meaning/hi/fatiha/07.mp3` | Al-Fatiha 7: meaning (Hindi) |
+| `surahs/meaning/ur/fatiha/01.mp3` | Al-Fatiha 1: meaning (Urdu) |
+| `surahs/meaning/ur/fatiha/02.mp3` | Al-Fatiha 2: meaning (Urdu) |
+| `surahs/meaning/ur/fatiha/03.mp3` | Al-Fatiha 3: meaning (Urdu) |
+| `surahs/meaning/ur/fatiha/04.mp3` | Al-Fatiha 4: meaning (Urdu) |
+| `surahs/meaning/ur/fatiha/05.mp3` | Al-Fatiha 5: meaning (Urdu) |
+| `surahs/meaning/ur/fatiha/06.mp3` | Al-Fatiha 6: meaning (Urdu) |
+| `surahs/meaning/ur/fatiha/07.mp3` | Al-Fatiha 7: meaning (Urdu) |
+| `surahs/meaning/en/ikhlas/01.mp3` | Al-Ikhlas 1: meaning (English) |
+| `surahs/meaning/en/ikhlas/02.mp3` | Al-Ikhlas 2: meaning (English) |
+| `surahs/meaning/en/ikhlas/03.mp3` | Al-Ikhlas 3: meaning (English) |
+| `surahs/meaning/en/ikhlas/04.mp3` | Al-Ikhlas 4: meaning (English) |
+| `surahs/meaning/hi/ikhlas/01.mp3` | Al-Ikhlas 1: meaning (Hindi) |
+| `surahs/meaning/hi/ikhlas/02.mp3` | Al-Ikhlas 2: meaning (Hindi) |
+| `surahs/meaning/hi/ikhlas/03.mp3` | Al-Ikhlas 3: meaning (Hindi) |
+| `surahs/meaning/hi/ikhlas/04.mp3` | Al-Ikhlas 4: meaning (Hindi) |
+| `surahs/meaning/ur/ikhlas/01.mp3` | Al-Ikhlas 1: meaning (Urdu) |
+| `surahs/meaning/ur/ikhlas/02.mp3` | Al-Ikhlas 2: meaning (Urdu) |
+| `surahs/meaning/ur/ikhlas/03.mp3` | Al-Ikhlas 3: meaning (Urdu) |
+| `surahs/meaning/ur/ikhlas/04.mp3` | Al-Ikhlas 4: meaning (Urdu) |
+| `surahs/meaning/en/falaq/01.mp3` | Al-Falaq 1: meaning (English) |
+| `surahs/meaning/en/falaq/02.mp3` | Al-Falaq 2: meaning (English) |
+| `surahs/meaning/en/falaq/03.mp3` | Al-Falaq 3: meaning (English) |
+| `surahs/meaning/en/falaq/04.mp3` | Al-Falaq 4: meaning (English) |
+| `surahs/meaning/en/falaq/05.mp3` | Al-Falaq 5: meaning (English) |
+| `surahs/meaning/hi/falaq/01.mp3` | Al-Falaq 1: meaning (Hindi) |
+| `surahs/meaning/hi/falaq/02.mp3` | Al-Falaq 2: meaning (Hindi) |
+| `surahs/meaning/hi/falaq/03.mp3` | Al-Falaq 3: meaning (Hindi) |
+| `surahs/meaning/hi/falaq/04.mp3` | Al-Falaq 4: meaning (Hindi) |
+| `surahs/meaning/hi/falaq/05.mp3` | Al-Falaq 5: meaning (Hindi) |
+| `surahs/meaning/ur/falaq/01.mp3` | Al-Falaq 1: meaning (Urdu) |
+| `surahs/meaning/ur/falaq/02.mp3` | Al-Falaq 2: meaning (Urdu) |
+| `surahs/meaning/ur/falaq/03.mp3` | Al-Falaq 3: meaning (Urdu) |
+| `surahs/meaning/ur/falaq/04.mp3` | Al-Falaq 4: meaning (Urdu) |
+| `surahs/meaning/ur/falaq/05.mp3` | Al-Falaq 5: meaning (Urdu) |
+| `surahs/meaning/en/nas/01.mp3` | An-Nas 1: meaning (English) |
+| `surahs/meaning/en/nas/02.mp3` | An-Nas 2: meaning (English) |
+| `surahs/meaning/en/nas/03.mp3` | An-Nas 3: meaning (English) |
+| `surahs/meaning/en/nas/04.mp3` | An-Nas 4: meaning (English) |
+| `surahs/meaning/en/nas/05.mp3` | An-Nas 5: meaning (English) |
+| `surahs/meaning/en/nas/06.mp3` | An-Nas 6: meaning (English) |
+| `surahs/meaning/hi/nas/01.mp3` | An-Nas 1: meaning (Hindi) |
+| `surahs/meaning/hi/nas/02.mp3` | An-Nas 2: meaning (Hindi) |
+| `surahs/meaning/hi/nas/03.mp3` | An-Nas 3: meaning (Hindi) |
+| `surahs/meaning/hi/nas/04.mp3` | An-Nas 4: meaning (Hindi) |
+| `surahs/meaning/hi/nas/05.mp3` | An-Nas 5: meaning (Hindi) |
+| `surahs/meaning/hi/nas/06.mp3` | An-Nas 6: meaning (Hindi) |
+| `surahs/meaning/ur/nas/01.mp3` | An-Nas 1: meaning (Urdu) |
+| `surahs/meaning/ur/nas/02.mp3` | An-Nas 2: meaning (Urdu) |
+| `surahs/meaning/ur/nas/03.mp3` | An-Nas 3: meaning (Urdu) |
+| `surahs/meaning/ur/nas/04.mp3` | An-Nas 4: meaning (Urdu) |
+| `surahs/meaning/ur/nas/05.mp3` | An-Nas 5: meaning (Urdu) |
+| `surahs/meaning/ur/nas/06.mp3` | An-Nas 6: meaning (Urdu) |
+| `surahs/meaning/en/kawthar/01.mp3` | Al-Kawthar 1: meaning (English) |
+| `surahs/meaning/en/kawthar/02.mp3` | Al-Kawthar 2: meaning (English) |
+| `surahs/meaning/en/kawthar/03.mp3` | Al-Kawthar 3: meaning (English) |
+| `surahs/meaning/hi/kawthar/01.mp3` | Al-Kawthar 1: meaning (Hindi) |
+| `surahs/meaning/hi/kawthar/02.mp3` | Al-Kawthar 2: meaning (Hindi) |
+| `surahs/meaning/hi/kawthar/03.mp3` | Al-Kawthar 3: meaning (Hindi) |
+| `surahs/meaning/ur/kawthar/01.mp3` | Al-Kawthar 1: meaning (Urdu) |
+| `surahs/meaning/ur/kawthar/02.mp3` | Al-Kawthar 2: meaning (Urdu) |
+| `surahs/meaning/ur/kawthar/03.mp3` | Al-Kawthar 3: meaning (Urdu) |
+| `surahs/meaning/en/asr/01.mp3` | Al-Asr 1: meaning (English) |
+| `surahs/meaning/en/asr/02.mp3` | Al-Asr 2: meaning (English) |
+| `surahs/meaning/en/asr/03.mp3` | Al-Asr 3: meaning (English) |
+| `surahs/meaning/hi/asr/01.mp3` | Al-Asr 1: meaning (Hindi) |
+| `surahs/meaning/hi/asr/02.mp3` | Al-Asr 2: meaning (Hindi) |
+| `surahs/meaning/hi/asr/03.mp3` | Al-Asr 3: meaning (Hindi) |
+| `surahs/meaning/ur/asr/01.mp3` | Al-Asr 1: meaning (Urdu) |
+| `surahs/meaning/ur/asr/02.mp3` | Al-Asr 2: meaning (Urdu) |
+| `surahs/meaning/ur/asr/03.mp3` | Al-Asr 3: meaning (Urdu) |
+| `surahs/meaning/en/kafirun/01.mp3` | Al-Kafirun 1: meaning (English) |
+| `surahs/meaning/en/kafirun/02.mp3` | Al-Kafirun 2: meaning (English) |
+| `surahs/meaning/en/kafirun/03.mp3` | Al-Kafirun 3: meaning (English) |
+| `surahs/meaning/en/kafirun/04.mp3` | Al-Kafirun 4: meaning (English) |
+| `surahs/meaning/en/kafirun/05.mp3` | Al-Kafirun 5: meaning (English) |
+| `surahs/meaning/en/kafirun/06.mp3` | Al-Kafirun 6: meaning (English) |
+| `surahs/meaning/hi/kafirun/01.mp3` | Al-Kafirun 1: meaning (Hindi) |
+| `surahs/meaning/hi/kafirun/02.mp3` | Al-Kafirun 2: meaning (Hindi) |
+| `surahs/meaning/hi/kafirun/03.mp3` | Al-Kafirun 3: meaning (Hindi) |
+| `surahs/meaning/hi/kafirun/04.mp3` | Al-Kafirun 4: meaning (Hindi) |
+| `surahs/meaning/hi/kafirun/05.mp3` | Al-Kafirun 5: meaning (Hindi) |
+| `surahs/meaning/hi/kafirun/06.mp3` | Al-Kafirun 6: meaning (Hindi) |
+| `surahs/meaning/ur/kafirun/01.mp3` | Al-Kafirun 1: meaning (Urdu) |
+| `surahs/meaning/ur/kafirun/02.mp3` | Al-Kafirun 2: meaning (Urdu) |
+| `surahs/meaning/ur/kafirun/03.mp3` | Al-Kafirun 3: meaning (Urdu) |
+| `surahs/meaning/ur/kafirun/04.mp3` | Al-Kafirun 4: meaning (Urdu) |
+| `surahs/meaning/ur/kafirun/05.mp3` | Al-Kafirun 5: meaning (Urdu) |
+| `surahs/meaning/ur/kafirun/06.mp3` | Al-Kafirun 6: meaning (Urdu) |
+| `surahs/meaning/en/nasr/01.mp3` | An-Nasr 1: meaning (English) |
+| `surahs/meaning/en/nasr/02.mp3` | An-Nasr 2: meaning (English) |
+| `surahs/meaning/en/nasr/03.mp3` | An-Nasr 3: meaning (English) |
+| `surahs/meaning/hi/nasr/01.mp3` | An-Nasr 1: meaning (Hindi) |
+| `surahs/meaning/hi/nasr/02.mp3` | An-Nasr 2: meaning (Hindi) |
+| `surahs/meaning/hi/nasr/03.mp3` | An-Nasr 3: meaning (Hindi) |
+| `surahs/meaning/ur/nasr/01.mp3` | An-Nasr 1: meaning (Urdu) |
+| `surahs/meaning/ur/nasr/02.mp3` | An-Nasr 2: meaning (Urdu) |
+| `surahs/meaning/ur/nasr/03.mp3` | An-Nasr 3: meaning (Urdu) |
+| `surahs/meaning/en/kursi/01.mp3` | Ayat-ul-Kursi 1: meaning (English) |
+| `surahs/meaning/en/kursi/02.mp3` | Ayat-ul-Kursi 2: meaning (English) |
+| `surahs/meaning/en/kursi/03.mp3` | Ayat-ul-Kursi 3: meaning (English) |
+| `surahs/meaning/en/kursi/04.mp3` | Ayat-ul-Kursi 4: meaning (English) |
+| `surahs/meaning/en/kursi/05.mp3` | Ayat-ul-Kursi 5: meaning (English) |
+| `surahs/meaning/en/kursi/06.mp3` | Ayat-ul-Kursi 6: meaning (English) |
+| `surahs/meaning/en/kursi/07.mp3` | Ayat-ul-Kursi 7: meaning (English) |
+| `surahs/meaning/en/kursi/08.mp3` | Ayat-ul-Kursi 8: meaning (English) |
+| `surahs/meaning/en/kursi/09.mp3` | Ayat-ul-Kursi 9: meaning (English) |
+| `surahs/meaning/hi/kursi/01.mp3` | Ayat-ul-Kursi 1: meaning (Hindi) |
+| `surahs/meaning/hi/kursi/02.mp3` | Ayat-ul-Kursi 2: meaning (Hindi) |
+| `surahs/meaning/hi/kursi/03.mp3` | Ayat-ul-Kursi 3: meaning (Hindi) |
+| `surahs/meaning/hi/kursi/04.mp3` | Ayat-ul-Kursi 4: meaning (Hindi) |
+| `surahs/meaning/hi/kursi/05.mp3` | Ayat-ul-Kursi 5: meaning (Hindi) |
+| `surahs/meaning/hi/kursi/06.mp3` | Ayat-ul-Kursi 6: meaning (Hindi) |
+| `surahs/meaning/hi/kursi/07.mp3` | Ayat-ul-Kursi 7: meaning (Hindi) |
+| `surahs/meaning/hi/kursi/08.mp3` | Ayat-ul-Kursi 8: meaning (Hindi) |
+| `surahs/meaning/hi/kursi/09.mp3` | Ayat-ul-Kursi 9: meaning (Hindi) |
+| `surahs/meaning/ur/kursi/01.mp3` | Ayat-ul-Kursi 1: meaning (Urdu) |
+| `surahs/meaning/ur/kursi/02.mp3` | Ayat-ul-Kursi 2: meaning (Urdu) |
+| `surahs/meaning/ur/kursi/03.mp3` | Ayat-ul-Kursi 3: meaning (Urdu) |
+| `surahs/meaning/ur/kursi/04.mp3` | Ayat-ul-Kursi 4: meaning (Urdu) |
+| `surahs/meaning/ur/kursi/05.mp3` | Ayat-ul-Kursi 5: meaning (Urdu) |
+| `surahs/meaning/ur/kursi/06.mp3` | Ayat-ul-Kursi 6: meaning (Urdu) |
+| `surahs/meaning/ur/kursi/07.mp3` | Ayat-ul-Kursi 7: meaning (Urdu) |
+| `surahs/meaning/ur/kursi/08.mp3` | Ayat-ul-Kursi 8: meaning (Urdu) |
+| `surahs/meaning/ur/kursi/09.mp3` | Ayat-ul-Kursi 9: meaning (Urdu) |
+
+## Wudu & Salah instructions
+
+Each step’s title and instruction, read when the step opens.
+
+| File | Content |
+| --- | --- |
+| `guides/en/wudu-01.mp3` | How to Make Wudu, step 1: Intention & Bismillah (English) |
+| `guides/en/wudu-02.mp3` | How to Make Wudu, step 2: Wash Hands (English) |
+| `guides/en/wudu-03.mp3` | How to Make Wudu, step 3: Rinse Mouth (English) |
+| `guides/en/wudu-04.mp3` | How to Make Wudu, step 4: Clean Nose (English) |
+| `guides/en/wudu-05.mp3` | How to Make Wudu, step 5: Wash Face (English) |
+| `guides/en/wudu-06.mp3` | How to Make Wudu, step 6: Wash Arms (English) |
+| `guides/en/wudu-07.mp3` | How to Make Wudu, step 7: Wipe Head (English) |
+| `guides/en/wudu-08.mp3` | How to Make Wudu, step 8: Wipe Ears (English) |
+| `guides/en/wudu-09.mp3` | How to Make Wudu, step 9: Wash Feet (English) |
+| `guides/en/wudu-10.mp3` | How to Make Wudu, step 10: Dua after Wudu (English) |
+| `guides/hi/wudu-01.mp3` | How to Make Wudu, step 1: Intention & Bismillah (Hindi) |
+| `guides/hi/wudu-02.mp3` | How to Make Wudu, step 2: Wash Hands (Hindi) |
+| `guides/hi/wudu-03.mp3` | How to Make Wudu, step 3: Rinse Mouth (Hindi) |
+| `guides/hi/wudu-04.mp3` | How to Make Wudu, step 4: Clean Nose (Hindi) |
+| `guides/hi/wudu-05.mp3` | How to Make Wudu, step 5: Wash Face (Hindi) |
+| `guides/hi/wudu-06.mp3` | How to Make Wudu, step 6: Wash Arms (Hindi) |
+| `guides/hi/wudu-07.mp3` | How to Make Wudu, step 7: Wipe Head (Hindi) |
+| `guides/hi/wudu-08.mp3` | How to Make Wudu, step 8: Wipe Ears (Hindi) |
+| `guides/hi/wudu-09.mp3` | How to Make Wudu, step 9: Wash Feet (Hindi) |
+| `guides/hi/wudu-10.mp3` | How to Make Wudu, step 10: Dua after Wudu (Hindi) |
+| `guides/ur/wudu-01.mp3` | How to Make Wudu, step 1: Intention & Bismillah (Urdu) |
+| `guides/ur/wudu-02.mp3` | How to Make Wudu, step 2: Wash Hands (Urdu) |
+| `guides/ur/wudu-03.mp3` | How to Make Wudu, step 3: Rinse Mouth (Urdu) |
+| `guides/ur/wudu-04.mp3` | How to Make Wudu, step 4: Clean Nose (Urdu) |
+| `guides/ur/wudu-05.mp3` | How to Make Wudu, step 5: Wash Face (Urdu) |
+| `guides/ur/wudu-06.mp3` | How to Make Wudu, step 6: Wash Arms (Urdu) |
+| `guides/ur/wudu-07.mp3` | How to Make Wudu, step 7: Wipe Head (Urdu) |
+| `guides/ur/wudu-08.mp3` | How to Make Wudu, step 8: Wipe Ears (Urdu) |
+| `guides/ur/wudu-09.mp3` | How to Make Wudu, step 9: Wash Feet (Urdu) |
+| `guides/ur/wudu-10.mp3` | How to Make Wudu, step 10: Dua after Wudu (Urdu) |
+| `guides/en/salah-01.mp3` | How to Pray 2 Rakat, step 1: Face the Qiblah (English) |
+| `guides/en/salah-02.mp3` | How to Pray 2 Rakat, step 2: Takbir (English) |
+| `guides/en/salah-03.mp3` | How to Pray 2 Rakat, step 3: Qiyam (Standing) (English) |
+| `guides/en/salah-04.mp3` | How to Pray 2 Rakat, step 4: Ruku (Bowing) (English) |
+| `guides/en/salah-05.mp3` | How to Pray 2 Rakat, step 5: Stand Up Again (English) |
+| `guides/en/salah-06.mp3` | How to Pray 2 Rakat, step 6: Sajdah (Prostration) (English) |
+| `guides/en/salah-07.mp3` | How to Pray 2 Rakat, step 7: Sit for a Moment (English) |
+| `guides/en/salah-08.mp3` | How to Pray 2 Rakat, step 8: Second Rakat (English) |
+| `guides/en/salah-09.mp3` | How to Pray 2 Rakat, step 9: Tashahhud (Sitting) (English) |
+| `guides/en/salah-10.mp3` | How to Pray 2 Rakat, step 10: Salam (English) |
+| `guides/hi/salah-01.mp3` | How to Pray 2 Rakat, step 1: Face the Qiblah (Hindi) |
+| `guides/hi/salah-02.mp3` | How to Pray 2 Rakat, step 2: Takbir (Hindi) |
+| `guides/hi/salah-03.mp3` | How to Pray 2 Rakat, step 3: Qiyam (Standing) (Hindi) |
+| `guides/hi/salah-04.mp3` | How to Pray 2 Rakat, step 4: Ruku (Bowing) (Hindi) |
+| `guides/hi/salah-05.mp3` | How to Pray 2 Rakat, step 5: Stand Up Again (Hindi) |
+| `guides/hi/salah-06.mp3` | How to Pray 2 Rakat, step 6: Sajdah (Prostration) (Hindi) |
+| `guides/hi/salah-07.mp3` | How to Pray 2 Rakat, step 7: Sit for a Moment (Hindi) |
+| `guides/hi/salah-08.mp3` | How to Pray 2 Rakat, step 8: Second Rakat (Hindi) |
+| `guides/hi/salah-09.mp3` | How to Pray 2 Rakat, step 9: Tashahhud (Sitting) (Hindi) |
+| `guides/hi/salah-10.mp3` | How to Pray 2 Rakat, step 10: Salam (Hindi) |
+| `guides/ur/salah-01.mp3` | How to Pray 2 Rakat, step 1: Face the Qiblah (Urdu) |
+| `guides/ur/salah-02.mp3` | How to Pray 2 Rakat, step 2: Takbir (Urdu) |
+| `guides/ur/salah-03.mp3` | How to Pray 2 Rakat, step 3: Qiyam (Standing) (Urdu) |
+| `guides/ur/salah-04.mp3` | How to Pray 2 Rakat, step 4: Ruku (Bowing) (Urdu) |
+| `guides/ur/salah-05.mp3` | How to Pray 2 Rakat, step 5: Stand Up Again (Urdu) |
+| `guides/ur/salah-06.mp3` | How to Pray 2 Rakat, step 6: Sajdah (Prostration) (Urdu) |
+| `guides/ur/salah-07.mp3` | How to Pray 2 Rakat, step 7: Sit for a Moment (Urdu) |
+| `guides/ur/salah-08.mp3` | How to Pray 2 Rakat, step 8: Second Rakat (Urdu) |
+| `guides/ur/salah-09.mp3` | How to Pray 2 Rakat, step 9: Tashahhud (Sitting) (Urdu) |
+| `guides/ur/salah-10.mp3` | How to Pray 2 Rakat, step 10: Salam (Urdu) |
+
+## Good manners cards
+
+The explanation on the back of each card, read when it flips.
+
+| File | Content |
+| --- | --- |
+| `adab/en/salam.mp3` | Say Salam (English) |
+| `adab/hi/salam.mp3` | Say Salam (Hindi) |
+| `adab/ur/salam.mp3` | Say Salam (Urdu) |
+| `adab/en/parents.mp3` | Respect Parents (English) |
+| `adab/hi/parents.mp3` | Respect Parents (Hindi) |
+| `adab/ur/parents.mp3` | Respect Parents (Urdu) |
+| `adab/en/honesty.mp3` | Always Be Honest (English) |
+| `adab/hi/honesty.mp3` | Always Be Honest (Hindi) |
+| `adab/ur/honesty.mp3` | Always Be Honest (Urdu) |
+| `adab/en/kindness.mp3` | Be Kind (English) |
+| `adab/hi/kindness.mp3` | Be Kind (Hindi) |
+| `adab/ur/kindness.mp3` | Be Kind (Urdu) |
+| `adab/en/sharing.mp3` | Share with Others (English) |
+| `adab/hi/sharing.mp3` | Share with Others (Hindi) |
+| `adab/ur/sharing.mp3` | Share with Others (Urdu) |
+| `adab/en/thanks.mp3` | Say Thank You (English) |
+| `adab/hi/thanks.mp3` | Say Thank You (Hindi) |
+| `adab/ur/thanks.mp3` | Say Thank You (Urdu) |
+| `adab/en/right-hand.mp3` | Eat with Right Hand (English) |
+| `adab/hi/right-hand.mp3` | Eat with Right Hand (Hindi) |
+| `adab/ur/right-hand.mp3` | Eat with Right Hand (Urdu) |
+| `adab/en/clean.mp3` | Stay Clean (English) |
+| `adab/hi/clean.mp3` | Stay Clean (Hindi) |
+| `adab/ur/clean.mp3` | Stay Clean (Urdu) |
+| `adab/en/animals.mp3` | Love Animals (English) |
+| `adab/hi/animals.mp3` | Love Animals (Hindi) |
+| `adab/ur/animals.mp3` | Love Animals (Urdu) |
+| `adab/en/smile.mp3` | Smile! (English) |
+| `adab/hi/smile.mp3` | Smile! (Hindi) |
+| `adab/ur/smile.mp3` | Smile! (Urdu) |
+
+## Quiz questions
+
+Trivia questions (`trivia-<id>`) and dua-quiz questions (`dua-<dua>`).
+
+| File | Content |
+| --- | --- |
+| `quiz/en/trivia-creator.mp3` | Trivia: Who made the sun and the moon? (English) |
+| `quiz/hi/trivia-creator.mp3` | Trivia: Who made the sun and the moon? (Hindi) |
+| `quiz/ur/trivia-creator.mp3` | Trivia: Who made the sun and the moon? (Urdu) |
+| `quiz/en/trivia-before-eat.mp3` | Trivia: What do we say before eating? (English) |
+| `quiz/hi/trivia-before-eat.mp3` | Trivia: What do we say before eating? (Hindi) |
+| `quiz/ur/trivia-before-eat.mp3` | Trivia: What do we say before eating? (Urdu) |
+| `quiz/en/trivia-greet.mp3` | Trivia: What do we say when we meet someone? (English) |
+| `quiz/hi/trivia-greet.mp3` | Trivia: What do we say when we meet someone? (Hindi) |
+| `quiz/ur/trivia-greet.mp3` | Trivia: What do we say when we meet someone? (Urdu) |
+| `quiz/en/trivia-sneeze.mp3` | Trivia: What do we say after we sneeze? (English) |
+| `quiz/hi/trivia-sneeze.mp3` | Trivia: What do we say after we sneeze? (Hindi) |
+| `quiz/ur/trivia-sneeze.mp3` | Trivia: What do we say after we sneeze? (Urdu) |
+| `quiz/en/trivia-book.mp3` | Trivia: What is the name of our holy book? (English) |
+| `quiz/hi/trivia-book.mp3` | Trivia: What is the name of our holy book? (Hindi) |
+| `quiz/ur/trivia-book.mp3` | Trivia: What is the name of our holy book? (Urdu) |
+| `quiz/en/trivia-prayers.mp3` | Trivia: How many times do we pray every day? (English) |
+| `quiz/hi/trivia-prayers.mp3` | Trivia: How many times do we pray every day? (Hindi) |
+| `quiz/ur/trivia-prayers.mp3` | Trivia: How many times do we pray every day? (Urdu) |
+| `quiz/en/trivia-fasting.mp3` | Trivia: In which month do Muslims fast? (English) |
+| `quiz/hi/trivia-fasting.mp3` | Trivia: In which month do Muslims fast? (Hindi) |
+| `quiz/ur/trivia-fasting.mp3` | Trivia: In which month do Muslims fast? (Urdu) |
+| `quiz/en/trivia-whale.mp3` | Trivia: Prophet Yunus (AS) was inside which animal? (English) |
+| `quiz/hi/trivia-whale.mp3` | Trivia: Prophet Yunus (AS) was inside which animal? (Hindi) |
+| `quiz/ur/trivia-whale.mp3` | Trivia: Prophet Yunus (AS) was inside which animal? (Urdu) |
+| `quiz/en/trivia-ark.mp3` | Trivia: Which Prophet built the big Ark? (English) |
+| `quiz/hi/trivia-ark.mp3` | Trivia: Which Prophet built the big Ark? (Hindi) |
+| `quiz/ur/trivia-ark.mp3` | Trivia: Which Prophet built the big Ark? (Urdu) |
+| `quiz/en/trivia-camel.mp3` | Trivia: The Prophet ﷺ was kind to a crying… (English) |
+| `quiz/hi/trivia-camel.mp3` | Trivia: The Prophet ﷺ was kind to a crying… (Hindi) |
+| `quiz/ur/trivia-camel.mp3` | Trivia: The Prophet ﷺ was kind to a crying… (Urdu) |
+| `quiz/en/trivia-amin.mp3` | Trivia: People called the Prophet ﷺ Al-Amin. What does it mean? (English) |
+| `quiz/hi/trivia-amin.mp3` | Trivia: People called the Prophet ﷺ Al-Amin. What does it mean? (Hindi) |
+| `quiz/ur/trivia-amin.mp3` | Trivia: People called the Prophet ﷺ Al-Amin. What does it mean? (Urdu) |
+| `quiz/en/trivia-first-surah.mp3` | Trivia: Which is the first surah of the Quran? (English) |
+| `quiz/hi/trivia-first-surah.mp3` | Trivia: Which is the first surah of the Quran? (Hindi) |
+| `quiz/ur/trivia-first-surah.mp3` | Trivia: Which is the first surah of the Quran? (Urdu) |
+| `quiz/en/trivia-last-surah.mp3` | Trivia: Which is the last surah of the Quran? (English) |
+| `quiz/hi/trivia-last-surah.mp3` | Trivia: Which is the last surah of the Quran? (Hindi) |
+| `quiz/ur/trivia-last-surah.mp3` | Trivia: Which is the last surah of the Quran? (Urdu) |
+| `quiz/en/trivia-before-salah.mp3` | Trivia: What do we do before Salah? (English) |
+| `quiz/hi/trivia-before-salah.mp3` | Trivia: What do we do before Salah? (Hindi) |
+| `quiz/ur/trivia-before-salah.mp3` | Trivia: What do we do before Salah? (Urdu) |
+| `quiz/en/trivia-fajr.mp3` | Trivia: How many fard rakat are in Fajr? (English) |
+| `quiz/hi/trivia-fajr.mp3` | Trivia: How many fard rakat are in Fajr? (Hindi) |
+| `quiz/ur/trivia-fajr.mp3` | Trivia: How many fard rakat are in Fajr? (Urdu) |
+| `quiz/en/trivia-born.mp3` | Trivia: In which city was the Prophet ﷺ born? (English) |
+| `quiz/hi/trivia-born.mp3` | Trivia: In which city was the Prophet ﷺ born? (Hindi) |
+| `quiz/ur/trivia-born.mp3` | Trivia: In which city was the Prophet ﷺ born? (Urdu) |
+| `quiz/en/trivia-fire.mp3` | Trivia: What did Allah tell the fire for Ibrahim (AS)? (English) |
+| `quiz/hi/trivia-fire.mp3` | Trivia: What did Allah tell the fire for Ibrahim (AS)? (Hindi) |
+| `quiz/ur/trivia-fire.mp3` | Trivia: What did Allah tell the fire for Ibrahim (AS)? (Urdu) |
+| `quiz/en/trivia-eid-after.mp3` | Trivia: Which Eid comes right after Ramadan? (English) |
+| `quiz/hi/trivia-eid-after.mp3` | Trivia: Which Eid comes right after Ramadan? (Hindi) |
+| `quiz/ur/trivia-eid-after.mp3` | Trivia: Which Eid comes right after Ramadan? (Urdu) |
+| `quiz/en/trivia-first-month.mp3` | Trivia: What is the first month of the Islamic year? (English) |
+| `quiz/hi/trivia-first-month.mp3` | Trivia: What is the first month of the Islamic year? (Hindi) |
+| `quiz/ur/trivia-first-month.mp3` | Trivia: What is the first month of the Islamic year? (Urdu) |
+| `quiz/en/trivia-sajdah.mp3` | Trivia: What do we say in sajdah? (English) |
+| `quiz/hi/trivia-sajdah.mp3` | Trivia: What do we say in sajdah? (Hindi) |
+| `quiz/ur/trivia-sajdah.mp3` | Trivia: What do we say in sajdah? (Urdu) |
+| `quiz/en/trivia-ruku.mp3` | Trivia: What do we say in ruku? (English) |
+| `quiz/hi/trivia-ruku.mp3` | Trivia: What do we say in ruku? (Hindi) |
+| `quiz/ur/trivia-ruku.mp3` | Trivia: What do we say in ruku? (Urdu) |
+| `quiz/en/trivia-letters.mp3` | Trivia: How many letters are in the Arabic alphabet? (English) |
+| `quiz/hi/trivia-letters.mp3` | Trivia: How many letters are in the Arabic alphabet? (Hindi) |
+| `quiz/ur/trivia-letters.mp3` | Trivia: How many letters are in the Arabic alphabet? (Urdu) |
+| `quiz/en/trivia-kursi.mp3` | Trivia: Ayat-ul-Kursi is in which surah? (English) |
+| `quiz/hi/trivia-kursi.mp3` | Trivia: Ayat-ul-Kursi is in which surah? (Hindi) |
+| `quiz/ur/trivia-kursi.mp3` | Trivia: Ayat-ul-Kursi is in which surah? (Urdu) |
+| `quiz/en/trivia-shepherd.mp3` | Trivia: Who was the honest shepherd boy? (English) |
+| `quiz/hi/trivia-shepherd.mp3` | Trivia: Who was the honest shepherd boy? (Hindi) |
+| `quiz/ur/trivia-shepherd.mp3` | Trivia: Who was the honest shepherd boy? (Urdu) |
+| `quiz/en/dua-waking-up.mp3` | Dua quiz: When you wake up (English) |
+| `quiz/hi/dua-waking-up.mp3` | Dua quiz: When you wake up (Hindi) |
+| `quiz/ur/dua-waking-up.mp3` | Dua quiz: When you wake up (Urdu) |
+| `quiz/en/dua-sleeping.mp3` | Dua quiz: Before you sleep (English) |
+| `quiz/hi/dua-sleeping.mp3` | Dua quiz: Before you sleep (Hindi) |
+| `quiz/ur/dua-sleeping.mp3` | Dua quiz: Before you sleep (Urdu) |
+| `quiz/en/dua-before-eating.mp3` | Dua quiz: Before you eat (English) |
+| `quiz/hi/dua-before-eating.mp3` | Dua quiz: Before you eat (Hindi) |
+| `quiz/ur/dua-before-eating.mp3` | Dua quiz: Before you eat (Urdu) |
+| `quiz/en/dua-after-eating.mp3` | Dua quiz: After you finish eating (English) |
+| `quiz/hi/dua-after-eating.mp3` | Dua quiz: After you finish eating (Hindi) |
+| `quiz/ur/dua-after-eating.mp3` | Dua quiz: After you finish eating (Urdu) |
+| `quiz/en/dua-entering-washroom.mp3` | Dua quiz: Before going into the washroom (English) |
+| `quiz/hi/dua-entering-washroom.mp3` | Dua quiz: Before going into the washroom (Hindi) |
+| `quiz/ur/dua-entering-washroom.mp3` | Dua quiz: Before going into the washroom (Urdu) |
+| `quiz/en/dua-leaving-washroom.mp3` | Dua quiz: After coming out of the washroom (English) |
+| `quiz/hi/dua-leaving-washroom.mp3` | Dua quiz: After coming out of the washroom (Hindi) |
+| `quiz/ur/dua-leaving-washroom.mp3` | Dua quiz: After coming out of the washroom (Urdu) |
+| `quiz/en/dua-travelling.mp3` | Dua quiz: When you sit in a car, bus or plane (English) |
+| `quiz/hi/dua-travelling.mp3` | Dua quiz: When you sit in a car, bus or plane (Hindi) |
+| `quiz/ur/dua-travelling.mp3` | Dua quiz: When you sit in a car, bus or plane (Urdu) |
+| `quiz/en/dua-leaving-home.mp3` | Dua quiz: When you go out of the house (English) |
+| `quiz/hi/dua-leaving-home.mp3` | Dua quiz: When you go out of the house (Hindi) |
+| `quiz/ur/dua-leaving-home.mp3` | Dua quiz: When you go out of the house (Urdu) |
+| `quiz/en/dua-entering-masjid.mp3` | Dua quiz: When you enter the masjid (English) |
+| `quiz/hi/dua-entering-masjid.mp3` | Dua quiz: When you enter the masjid (Hindi) |
+| `quiz/ur/dua-entering-masjid.mp3` | Dua quiz: When you enter the masjid (Urdu) |
+| `quiz/en/dua-more-knowledge.mp3` | Dua quiz: Before you study (English) |
+| `quiz/hi/dua-more-knowledge.mp3` | Dua quiz: Before you study (Hindi) |
+| `quiz/ur/dua-more-knowledge.mp3` | Dua quiz: Before you study (Urdu) |
+| `quiz/en/dua-for-parents.mp3` | Dua quiz: To pray for your mum and dad (English) |
+| `quiz/hi/dua-for-parents.mp3` | Dua quiz: To pray for your mum and dad (Hindi) |
+| `quiz/ur/dua-for-parents.mp3` | Dua quiz: To pray for your mum and dad (Urdu) |
+| `quiz/en/dua-after-sneezing.mp3` | Dua quiz: When you sneeze (English) |
+| `quiz/hi/dua-after-sneezing.mp3` | Dua quiz: When you sneeze (Hindi) |
+| `quiz/ur/dua-after-sneezing.mp3` | Dua quiz: When you sneeze (Urdu) |
+
+## Special days
+
+The whole card (title and points) for Ramadan, both Eids and Muharram.
+
+| File | Content |
+| --- | --- |
+| `special/en/ramadan.mp3` | Ramzan Mubarak! (English) |
+| `special/hi/ramadan.mp3` | Ramzan Mubarak! (Hindi) |
+| `special/ur/ramadan.mp3` | Ramzan Mubarak! (Urdu) |
+| `special/en/eid-fitr.mp3` | Eid-ul-Fitr Mubarak! (English) |
+| `special/hi/eid-fitr.mp3` | Eid-ul-Fitr Mubarak! (Hindi) |
+| `special/ur/eid-fitr.mp3` | Eid-ul-Fitr Mubarak! (Urdu) |
+| `special/en/eid-adha.mp3` | Eid-ul-Adha Mubarak! (English) |
+| `special/hi/eid-adha.mp3` | Eid-ul-Adha Mubarak! (Hindi) |
+| `special/ur/eid-adha.mp3` | Eid-ul-Adha Mubarak! (Urdu) |
+| `special/en/muharram.mp3` | Islamic New Year (English) |
+| `special/hi/muharram.mp3` | Islamic New Year (Hindi) |
+| `special/ur/muharram.mp3` | Islamic New Year (Urdu) |
+
 ## Phrases
 
 Arabic phrases from the manners cards (`adab-…`) and the Wudu/Salah guide steps (`wudu-NN`, `salah-NN`).
@@ -375,4 +764,4 @@ Arabic phrases from the manners cards (`adab-…`) and the Wudu/Salah guide step
 
 ## Spoken by the device voice
 
-Wudu/Salah step instructions, manners card texts, ayah meanings, quiz questions and special-day cards.
+Nothing on any screen. The device voice is only a last resort if a file above is missing.

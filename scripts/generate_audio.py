@@ -51,8 +51,25 @@ AUDIO_EXTS = (".mp3", ".m4a", ".ogg", ".wav")
 # ---------------------------------------------------------------------------------------------
 # Providers
 # ---------------------------------------------------------------------------------------------
+# Arabic voice for letters, example words, duas and phrases (surah clips keep their own voice and
+# real Qari recordings are never touched). Saudi MSA voice: reads full tashkeel cleanly and pronounces
+# ج as "j", which matters for Qaida. Override with ARABIC_VOICE (e.g. ar-EG-SalmaNeural); compare
+# candidates with --compare-arabic.
+ARABIC_VOICE = os.environ.get("ARABIC_VOICE", "").strip() or "ar-SA-HamedNeural"
+ARABIC_KINDS = {"letter", "example", "dua", "phrase"}
+ARABIC_CANDIDATES = [
+    "ar-SA-HamedNeural",
+    "ar-SA-ZariyahNeural",
+    "ar-EG-SalmaNeural",
+    "ar-EG-ShakirNeural",
+    "ar-AE-FatimaNeural",
+    "ar-JO-SanaNeural",
+    "ar-SY-AmanyNeural",
+    "ar-KW-NouraNeural",
+]
+
 EDGE_VOICES = {
-    "ar": "ar-SA-ZariyahNeural",
+    "ar": "ar-SA-ZariyahNeural",  # surahs/kursi phrase clips (unchanged)
     "en": "en-IN-NeerjaNeural",
     "hi": "hi-IN-SwaraNeural",  # also used for Hinglish (the app plays the Hindi files)
     "ur": "ur-PK-UzmaNeural",
@@ -61,14 +78,23 @@ EDGE_VOICES = {
 # (rate, pitch) per clip kind for edge-tts: a little slower and softer sounds warmer for children.
 EDGE_PROSODY = {
     "buddy": ("-4%", "+3Hz"),
-    "letter": ("-12%", "+0Hz"),
-    "example": ("-12%", "+0Hz"),
+    "letter": ("-10%", "+0Hz"),
+    "example": ("-10%", "+0Hz"),
     "ayah": ("-20%", "+0Hz"),
-    "dua": ("-16%", "+0Hz"),
-    "phrase": ("-14%", "+0Hz"),
+    "dua": ("-10%", "+0Hz"),
+    "phrase": ("-10%", "+0Hz"),
     "meaning": ("-8%", "-1Hz"),
     "story": ("-10%", "-1Hz"),
+    "ayah-meaning": ("-8%", "-1Hz"),
+    "step": ("-8%", "-1Hz"),
+    "adab": ("-8%", "-1Hz"),
+    "quiz": ("-6%", "+0Hz"),
+    "special": ("-8%", "-1Hz"),
 }
+
+
+def edge_voice(lang: str, kind: str) -> str:
+    return ARABIC_VOICE if lang == "ar" and kind in ARABIC_KINDS else EDGE_VOICES[lang]
 
 ELEVEN_MODEL = "eleven_multilingual_v2"
 ELEVEN_API = os.environ.get("ELEVENLABS_API_BASE", "https://api.elevenlabs.io").rstrip("/")
@@ -76,7 +102,7 @@ ELEVEN_API = os.environ.get("ELEVENLABS_API_BASE", "https://api.elevenlabs.io").
 ELEVEN_DEFAULT_VOICE = "XrExE9yKIg1WjnnlVkGX"
 ELEVEN_FORMAT = "mp3_44100_64"  # small files, available on the free tier
 # Only spoken-language narration goes to ElevenLabs. Arabic content never does.
-ELEVEN_KINDS = {"buddy", "story", "meaning"}
+ELEVEN_KINDS = {"buddy", "story", "meaning", "ayah-meaning", "step", "adab", "quiz", "special"}
 # Urdu is not one of eleven_multilingual_v2's supported languages, so it stays on edge-tts unless enabled.
 ELEVEN_DEFAULT_LANGS = ("en", "hi")
 ELEVEN_SETTINGS = {
@@ -85,6 +111,9 @@ ELEVEN_SETTINGS = {
     "story": {"stability": 0.45, "similarity_boost": 0.75, "style": 0.25, "use_speaker_boost": True, "speed": 0.9},
     "meaning": {"stability": 0.45, "similarity_boost": 0.75, "style": 0.2, "use_speaker_boost": True, "speed": 0.9},
 }
+for _k in ("ayah-meaning", "step", "adab", "special"):
+    ELEVEN_SETTINGS[_k] = ELEVEN_SETTINGS["meaning"]
+ELEVEN_SETTINGS["quiz"] = {"stability": 0.42, "similarity_boost": 0.75, "style": 0.3, "use_speaker_boost": True, "speed": 0.95}
 
 # Quality rank: a clip is never replaced by a lower-ranked provider when its text is unchanged.
 RANK = {"edge": 1, "elevenlabs": 2}
@@ -331,7 +360,7 @@ def eleven_chars_left(api_key: str) -> int | None:
 # ---------------------------------------------------------------------------------------------
 CATEGORY_ALIASES = {"story": "stories", "letter": "letters", "surah": "surahs", "dua": "duas", "phrase": "phrases"}
 # ElevenLabs order when credits are limited: Noor's voice first, then dua meanings, then stories.
-ELEVEN_PRIORITY = {"buddy": 0, "meaning": 1, "story": 2}
+ELEVEN_PRIORITY = {"buddy": 0, "meaning": 1, "quiz": 2, "adab": 3, "step": 4, "ayah-meaning": 5, "special": 6, "story": 7}
 
 
 def choose_provider(job: dict, mode: str, eleven_ok: bool, eleven_langs: set[str]) -> str | None:
@@ -352,7 +381,7 @@ def plan(jobs, state, args, eleven_ok, eleven_langs, voices) -> tuple[list[Task]
             stats["not_selected"] += 1
             continue
         if provider == "edge":
-            voice = EDGE_VOICES[j["lang"]]
+            voice = edge_voice(j["lang"], j["kind"])
             rate, pitch = EDGE_PROSODY[j["kind"]]
             render = sha1(f"edge|{voice}|{rate}|{pitch}")
         else:
@@ -399,6 +428,34 @@ def plan(jobs, state, args, eleven_ok, eleven_langs, voices) -> tuple[list[Task]
 # ---------------------------------------------------------------------------------------------
 
 
+COMPARE_KEYS = ["letters/jim", "letters/ain", "letters/examples/qaf", "duas/sleeping", "duas/travelling", "phrases/salah-09"]
+
+
+async def compare_arabic(voices: list[str]) -> int:
+    """Same samples in every candidate voice, into audio-samples/<voice>/, for listening side by side."""
+    jobs = {j["key"]: j for j in load_jobs()}
+    out = ROOT / "audio-samples"
+    failures = 0
+    for voice in voices:
+        for key in COMPARE_KEYS:
+            j = jobs[key]
+            try:
+                data = await edge_synth(prepare(j["text"], "ar"), voice, j["kind"])
+            except Exception as e:  # noqa: BLE001
+                failures += 1
+                print(f"  FAILED {voice} {key}: {e}", file=sys.stderr)
+                continue
+            p = out / voice / f"{key.replace('/', '_')}.mp3"
+            p.parent.mkdir(parents=True, exist_ok=True)
+            p.write_bytes(data)
+        print(f"  {voice}: done")
+    print(f"Samples in {out.relative_to(ROOT)}/ ({len(voices)} voices x {len(COMPARE_KEYS)} clips). "
+          "Pick one and set ARABIC_VOICE (workflow input arabic_voice).")
+    if failures:
+        print(f"{failures} sample(s) failed (service hiccup); the other samples are still usable.", file=sys.stderr)
+    return 0
+
+
 async def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--provider", choices=["auto", "edge", "elevenlabs"], default="auto",
@@ -418,7 +475,12 @@ async def main() -> int:
     ap.add_argument("--eleven-concurrency", type=int, default=2, help="parallel ElevenLabs requests (free tier allows 2)")
     ap.add_argument("--allow-failures", action="store_true", help="exit 0 even if some clips failed")
     ap.add_argument("--show-text", action="store_true", help="print the prepared text of each planned clip")
+    ap.add_argument("--compare-arabic", nargs="?", const=",".join(ARABIC_CANDIDATES), metavar="VOICES",
+                    help="write the same sample clips with several Arabic voices to audio-samples/ to listen and compare")
     args = ap.parse_args()
+
+    if args.compare_arabic:
+        return await compare_arabic([v.strip() for v in args.compare_arabic.split(",") if v.strip()])
 
     api_key = os.environ.get("ELEVENLABS_API_KEY", "").strip()
     voices = {"default": os.environ.get("ELEVENLABS_VOICE_ID", "").strip() or ELEVEN_DEFAULT_VOICE}
@@ -433,12 +495,14 @@ async def main() -> int:
 
     jobs = load_jobs()
     if args.category:
-        wanted = {CATEGORY_ALIASES.get(c.strip(), c.strip()) for c in args.category.split(",") if c.strip()}
-        unknown = wanted - {j["key"].split("/")[0] for j in jobs}
+        # A category is a top folder (buddy, quiz, …) or any path prefix (surahs/meaning, duas/meaning/en).
+        wanted = [CATEGORY_ALIASES.get(c.strip(), c.strip()).strip("/") for c in args.category.split(",") if c.strip()]
+        match = lambda key, c: key == c or key.startswith(c + "/")  # noqa: E731
+        unknown = [c for c in wanted if not any(match(j["key"], c) for j in jobs)]
         if unknown:
-            print(f"Unknown category: {', '.join(sorted(unknown))}", file=sys.stderr)
+            print(f"Unknown category: {', '.join(unknown)}", file=sys.stderr)
             return 2
-        jobs = [j for j in jobs if j["key"].split("/")[0] in wanted]
+        jobs = [j for j in jobs if any(match(j["key"], c) for c in wanted)]
 
     state = load_state(load_jobs())
     tasks, stats = plan(jobs, state, args, bool(api_key), eleven_langs, voices)
@@ -544,7 +608,7 @@ async def main() -> int:
                 print(f"  {len(gaps)} clip(s) without audio: filling them with edge-tts for now.")
                 fill = []
                 for t in gaps:
-                    voice = EDGE_VOICES[t.lang]
+                    voice = edge_voice(t.lang, t.kind)
                     rate, pitch = EDGE_PROSODY[t.kind]
                     fill.append(Task(t.key, t.kind, t.lang, "edge", voice, prepare(next(j["text"] for j in jobs if j["key"] == t.key), t.lang, "edge"),
                                      t.text_hash, sha1(f"edge|{voice}|{rate}|{pitch}"), "fallback"))

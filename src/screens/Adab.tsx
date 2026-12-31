@@ -3,7 +3,7 @@ import { useStore } from '../state/store';
 import { ADAB } from '../content/adab';
 import { recordCompletion } from '../lib/progress';
 import { audio } from '../lib/audioService';
-import { phraseClip, speechClip } from '../lib/clips';
+import { adabClip, phraseClip } from '../lib/clips';
 import { sfx } from '../lib/sfx';
 import { Screen, useStopOnLeave } from '../components/ui';
 import { Icon } from '../components/art/Icon';
@@ -21,7 +21,7 @@ export function Adab() {
     const now = !flipped[id];
     setFlipped((f) => ({ ...f, [id]: now }));
     if (now) {
-      void audio.play(speechClip(l(card.text), lang), { id: `adab-${id}` });
+      void audio.play(adabClip(id, lang, l(card.text)), { id: `adab-${id}` });
       if (!progress.adab.includes(id)) {
         const r = award((p) => recordCompletion(p, 'adab', id), { quiet: true });
         if (r.newBadges.length) celebrate({ stars: 0, badges: r.newBadges });

@@ -8,7 +8,7 @@ import { TRIVIA } from '../content/trivia';
 import { recordMatchWin, recordQuiz } from '../lib/progress';
 import { buildOptions, pickQuestions, scoreQuiz, shuffle } from '../lib/quiz';
 import { audio } from '../lib/audioService';
-import { letterClip, speechClip } from '../lib/clips';
+import { letterClip, quizDuaClip, quizTriviaClip } from '../lib/clips';
 import type { Lang, T4 } from '../i18n/types';
 import { sfx } from '../lib/sfx';
 import { AudioButton, Button, Screen, StarRow, Tile, useStopOnLeave } from '../components/ui';
@@ -208,7 +208,7 @@ function buildQuiz(kind: QuizKind, age: 'little' | 'young', l: (t: T4) => string
       .map((d) => ({
         id: d.id,
         prompt: tr('whichDua', { when: l(d.when) }),
-        speak: () => void audio.play(speechClip(tr('whichDua', { when: l(d.when) }), lang), { id: 'quiz' }),
+        speak: () => void audio.play(quizDuaClip(d, lang, tr('whichDua', { when: l(d.when) })), { id: 'quiz' }),
         answerId: d.id,
         options: buildOptions(d, pool, 3).map((o) => ({ id: o.id, label: little ? l(o.title) : o.tr, icon: o.icon })),
       }));
@@ -218,7 +218,7 @@ function buildQuiz(kind: QuizKind, age: 'little' | 'young', l: (t: T4) => string
     return {
       id: q.id,
       prompt,
-      speak: () => void audio.play(speechClip(prompt, lang), { id: 'quiz' }),
+      speak: () => void audio.play(quizTriviaClip(q.id, lang, prompt), { id: 'quiz' }),
       answerId: '0',
       options: shuffle(q.options.map((o, i) => ({ id: String(i), label: l(o) }))),
     };

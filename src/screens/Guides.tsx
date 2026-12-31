@@ -4,7 +4,7 @@ import { useNav } from '../state/nav';
 import { GUIDES } from '../content/guides';
 import { recordCompletion } from '../lib/progress';
 import { audio } from '../lib/audioService';
-import { guidePhraseId, phraseClip, speechClip } from '../lib/clips';
+import { guidePhraseId, guideStepClip, phraseClip } from '../lib/clips';
 import { sfx } from '../lib/sfx';
 import { ArabicText, AudioButton, Button, RoundButton, Screen, useStopOnLeave } from '../components/ui';
 import { Pose } from '../components/art/Pose';
@@ -62,9 +62,9 @@ export function GuideDetail({ id }: { id: 'wudu' | 'salah' }) {
 
   // Audio cue for every step.
   useEffect(() => {
-    const t = window.setTimeout(() => void audio.play(speechClip(`${l(step.title)}. ${l(step.text)}`, lang), { id: 'guide-step' }), 300);
+    const t = window.setTimeout(() => void audio.play(guideStepClip(id, i, lang, `${l(step.title)}. ${l(step.text)}`), { id: 'guide-step' }), 300);
     return () => window.clearTimeout(t);
-  }, [i, lang, l, step]);
+  }, [i, id, lang, l, step]);
 
   const go = (n: number) => {
     sfx.flip();
@@ -96,7 +96,7 @@ export function GuideDetail({ id }: { id: 'wudu' | 'salah' }) {
               <h2 className="text-2xl font-extrabold leading-tight">{l(step.title)}</h2>
               <p className="mt-1 text-lg font-semibold leading-relaxed text-ink-soft">{l(step.text)}</p>
             </div>
-            <AudioButton id="guide-step" size={56} label={tr('play')} onPlay={() => void audio.play(speechClip(`${l(step.title)}. ${l(step.text)}`, lang), { id: 'guide-step' })} />
+            <AudioButton id="guide-step" size={56} label={tr('play')} onPlay={() => void audio.play(guideStepClip(id, i, lang, `${l(step.title)}. ${l(step.text)}`), { id: 'guide-step' })} />
           </div>
           {step.say && (
             <div className="mt-4 rounded-[24px] bg-cream p-4">

@@ -10,3 +10,4 @@ coverage/
 *.jks
 .env
 scripts/__pycache__/
+audio-samples/

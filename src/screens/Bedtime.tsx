@@ -8,7 +8,7 @@ import { duaById } from '../content/duas';
 import { audio } from '../lib/audioService';
 import { duaClip, surahClips } from '../lib/clips';
 import { sfx } from '../lib/sfx';
-import { AudioControls, Screen, Segmented, useStopOnLeave } from '../components/ui';
+import { AudioButton, AudioControls, Screen, Segmented, useStopOnLeave } from '../components/ui';
 import { Mascot } from '../components/art/Mascot';
 import { Icon } from '../components/art/Icon';
 import { Glyph } from '../components/art/Glyph';
@@ -17,7 +17,7 @@ import { StoryCard } from './Stories';
 const TIMER_OPTIONS = [0, 5, 10, 15, 30];
 
 export function Bedtime() {
-  const { tr, l, settings, updateSettings } = useStore();
+  const { tr, l, settings, updateSettings, sayBuddy } = useStore();
   const nav = useNav();
   const bedtime = useBedtime();
   const started = useRef(false);
@@ -44,6 +44,7 @@ export function Bedtime() {
       <div className="flex items-center gap-3 rounded-[30px] glass-dark p-4">
         <Mascot mood="sleepy" size={104} />
         <p className="flex-1 text-lg font-bold leading-snug text-[#e9e6ff]/90">{tr('bedtimeHello')}</p>
+        <AudioButton id="buddy" dark size={52} label={tr('play')} onPlay={() => void sayBuddy('bedtimeHello')} />
       </div>
 
       <div className="mt-4 rounded-[28px] glass-dark p-4">
@@ -114,8 +115,13 @@ export function Bedtime() {
 
 /** Very dim full-screen "good night" shown when the sleep timer ends. */
 export function GoodNightOverlay() {
-  const { tr } = useStore();
+  const { tr, settings, sayBuddy } = useStore();
   const { sleeping, wake } = useBedtime();
+  // A soft spoken "good night" from Noor when the sleep timer ends.
+  useEffect(() => {
+    if (sleeping && settings.buddyOn) void sayBuddy('goodNight');
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [sleeping]);
   useBackHandler(sleeping, () => {
     wake();
     return true;
