@@ -126,60 +126,60 @@
   "render_hash": "f6f69d1f300b54915be704b0f67a1b3dc3a1acdf"
  },
  "duas/after-eating": {
-  "file_sha1": "8945b73d170e3e9d523ef6b880993c71bddfc088",
-  "voice": "ar-SA-ZariyahNeural",
   "provider": "edge",
+  "voice": "ar-SA-HamedNeural",
   "text_hash": "0027706a73339f8e5614d383610eec3a11b45d63",
-  "render_hash": "b944164a35fbfa3507fee3344421f04e53c50190"
+  "render_hash": "8b951343e0a2d386f2706db59f13e008f2d4a2b2",
+  "file_sha1": "0a591dc698dffc7d123c9aebae919f37ffe1771f"
  },
  "duas/after-sneezing": {
-  "file_sha1": "0a50245b6fe81989c1c0f4daa4ff437f39f2935e",
-  "voice": "ar-SA-ZariyahNeural",
   "provider": "edge",
+  "voice": "ar-SA-HamedNeural",
   "text_hash": "b708ba5467de6398b97a698668bf09bd651b2e67",
-  "render_hash": "b944164a35fbfa3507fee3344421f04e53c50190"
+  "render_hash": "8b951343e0a2d386f2706db59f13e008f2d4a2b2",
+  "file_sha1": "6641638d56c5287542b8c6869d1b3355da6f37d4"
  },
  "duas/before-eating": {
-  "file_sha1": "495ce7ad757177fcce3d672fc43b73fb66b1f507",
-  "voice": "ar-SA-ZariyahNeural",
   "provider": "edge",
+  "voice": "ar-SA-HamedNeural",
   "text_hash": "c69597f4d01c9ef14b9706d72ef3e6f2f3933939",
-  "render_hash": "b944164a35fbfa3507fee3344421f04e53c50190"
+  "render_hash": "8b951343e0a2d386f2706db59f13e008f2d4a2b2",
+  "file_sha1": "484e914887d08f202decc3c3371b3bd3444dd3cd"
  },
  "duas/entering-masjid": {
-  "file_sha1": "a8b1ae3709555ec01fed7fb04813aecd1a9116b6",
-  "voice": "ar-SA-ZariyahNeural",
   "provider": "edge",
+  "voice": "ar-SA-HamedNeural",
   "text_hash": "4224a03bf97ce96ad44a1395e282b5ef3210feb5",
-  "render_hash": "b944164a35fbfa3507fee3344421f04e53c50190"
+  "render_hash": "8b951343e0a2d386f2706db59f13e008f2d4a2b2",
+  "file_sha1": "16ae03abb2f0eda6fa1ac58e6f1b3773da1eb1ae"
  },
  "duas/entering-washroom": {
-  "file_sha1": "b09e2a6bb746c20f6ccb0a2302e9fde67627b5cb",
-  "voice": "ar-SA-ZariyahNeural",
   "provider": "edge",
+  "voice": "ar-SA-HamedNeural",
   "text_hash": "28b2b29230cd5f031bbf84c52d431bdec0d955b1",
-  "render_hash": "b944164a35fbfa3507fee3344421f04e53c50190"
+  "render_hash": "8b951343e0a2d386f2706db59f13e008f2d4a2b2",
+  "file_sha1": "18a5804eb48239dd946fbb7bf4853637b835eb5f"
  },
  "duas/for-parents": {
-  "file_sha1": "b10285c8d129fe9949e3e4e05224b85ee215b304",
-  "voice": "ar-SA-ZariyahNeural",
   "provider": "edge",
+  "voice": "ar-SA-HamedNeural",
   "text_hash": "3887c4171c27db9fc32efd5d0fe3e8aa2aac2326",
-  "render_hash": "b944164a35fbfa3507fee3344421f04e53c50190"
+  "render_hash": "8b951343e0a2d386f2706db59f13e008f2d4a2b2",
+  "file_sha1": "451439c68936bb9f59ae8f389d34ca75452c45b8"
  },
  "duas/leaving-home": {
-  "file_sha1": "e26b55227423401216749f6c93d788ab880d4932",
-  "voice": "ar-SA-ZariyahNeural",
   "provider": "edge",
+  "voice": "ar-SA-HamedNeural",
   "text_hash": "0a3d456255a571ded492776c79826fbfe4b13788",
-  "render_hash": "b944164a35fbfa3507fee3344421f04e53c50190"
+  "render_hash": "8b951343e0a2d386f2706db59f13e008f2d4a2b2",
+  "file_sha1": "42e979b7b39d929d66e3871886844c07b388d8cd"
  },
  "duas/leaving-washroom": {
-  "file_sha1": "8a46bf983fedf35bc22c6a210021377825416a06",
-  "voice": "ar-SA-ZariyahNeural",
   "provider": "edge",
+  "voice": "ar-SA-HamedNeural",
   "text_hash": "d59ad6c0c30646e5dc077944748f23deedd9d4a6",
-  "render_hash": "b944164a35fbfa3507fee3344421f04e53c50190"
+  "render_hash": "8b951343e0a2d386f2706db59f13e008f2d4a2b2",
+  "file_sha1": "6f0db03025d7759d5a214eba96753129eea3fa8b"
  },
  "duas/meaning/en/after-eating": {
   "provider": "elevenlabs",
@@ -434,508 +434,508 @@
   "render_hash": "c568091e8503ecf20586179aff7f263bc42db002"
  },
  "duas/more-knowledge": {
-  "file_sha1": "a91056fbd14a7c62ec0bedb50bad8c5bf96b2061",
-  "voice": "ar-SA-ZariyahNeural",
   "provider": "edge",
+  "voice": "ar-SA-HamedNeural",
   "text_hash": "481eed23f0b3e6cf84114821fbe57ccd46c7c060",
-  "render_hash": "b944164a35fbfa3507fee3344421f04e53c50190"
+  "render_hash": "8b951343e0a2d386f2706db59f13e008f2d4a2b2",
+  "file_sha1": "afa5819f5abb5185db195b7725ec91ea4c160682"
  },
  "duas/sleeping": {
-  "file_sha1": "fc6006f88281147234b8cf4f4e15608527f97611",
-  "voice": "ar-SA-ZariyahNeural",
   "provider": "edge",
+  "voice": "ar-SA-HamedNeural",
   "text_hash": "00d168e3fe2f82a8e61b992438d72b86c91c7bbe",
-  "render_hash": "b944164a35fbfa3507fee3344421f04e53c50190"
+  "render_hash": "8b951343e0a2d386f2706db59f13e008f2d4a2b2",
+  "file_sha1": "6d1347d82cee688998d1fec91a7a53dde9fe11e8"
  },
  "duas/travelling": {
-  "file_sha1": "488c39db7c13557c9363d7407d8488ccb64fa98c",
-  "voice": "ar-SA-ZariyahNeural",
   "provider": "edge",
+  "voice": "ar-SA-HamedNeural",
   "text_hash": "82afbe963fdb37843c2291e6591d637561b03de8",
-  "render_hash": "b944164a35fbfa3507fee3344421f04e53c50190"
+  "render_hash": "8b951343e0a2d386f2706db59f13e008f2d4a2b2",
+  "file_sha1": "b224d78140adb069cbed9cc2e78bf1c073c7a882"
  },
  "duas/waking-up": {
-  "file_sha1": "9a19c3eea170a07d90ca66194342b4f31a80b095",
-  "voice": "ar-SA-ZariyahNeural",
   "provider": "edge",
+  "voice": "ar-SA-HamedNeural",
   "text_hash": "9d28faf6af461e328fd9f1dfe4f53f43a8f6ad70",
-  "render_hash": "b944164a35fbfa3507fee3344421f04e53c50190"
+  "render_hash": "8b951343e0a2d386f2706db59f13e008f2d4a2b2",
+  "file_sha1": "144025d67047dabc9f922214d030cda9591cd338"
  },
  "letters/ain": {
-  "file_sha1": "a8263c4a30fb49c22cf8c5badba8c7537140e651",
-  "voice": "ar-SA-ZariyahNeural",
   "provider": "edge",
+  "voice": "ar-SA-HamedNeural",
   "text_hash": "96514334586749684459491b147ed77ecc69a846",
-  "render_hash": "cf6f49390c8eddc391d9b15a1762a7ecf62ba044"
+  "render_hash": "8b951343e0a2d386f2706db59f13e008f2d4a2b2",
+  "file_sha1": "2be2f785ef0c8c7db2259748f07c74a9a940963b"
  },
  "letters/alif": {
-  "file_sha1": "13be47863173983a1f5a36a40c33e71f30b7bb62",
-  "voice": "ar-SA-ZariyahNeural",
   "provider": "edge",
+  "voice": "ar-SA-HamedNeural",
   "text_hash": "cc810578151cce39e6e254f66050f241c23d608c",
-  "render_hash": "cf6f49390c8eddc391d9b15a1762a7ecf62ba044"
+  "render_hash": "8b951343e0a2d386f2706db59f13e008f2d4a2b2",
+  "file_sha1": "1118e2a419ee3a4e0a9b27986baefea1e0ef6f17"
  },
  "letters/ba": {
-  "file_sha1": "29e7b29dd5b599370ba5957078c392c60be14037",
-  "voice": "ar-SA-ZariyahNeural",
   "provider": "edge",
+  "voice": "ar-SA-HamedNeural",
   "text_hash": "ba13b0f8ad6a7967d66a7ce7a62bb335e2ca6761",
-  "render_hash": "cf6f49390c8eddc391d9b15a1762a7ecf62ba044"
+  "render_hash": "8b951343e0a2d386f2706db59f13e008f2d4a2b2",
+  "file_sha1": "a93bc9e8ae730a6a1ab86d3ed369fc79a5b02eb1"
  },
  "letters/dad": {
-  "file_sha1": "24cc3cdbc51eaab0d3696f92bd2c14b7f777f4ac",
-  "voice": "ar-SA-ZariyahNeural",
   "provider": "edge",
+  "voice": "ar-SA-HamedNeural",
   "text_hash": "a2b742b5609a575237f816ec0772ab67989eceb1",
-  "render_hash": "cf6f49390c8eddc391d9b15a1762a7ecf62ba044"
+  "render_hash": "8b951343e0a2d386f2706db59f13e008f2d4a2b2",
+  "file_sha1": "d1e44069b2084959c073f1b76ce9bb35a1ea0516"
  },
  "letters/dal": {
-  "file_sha1": "063b5a2aefb3f648e3d4dd32bbfd68d012f2a7d6",
-  "voice": "ar-SA-ZariyahNeural",
   "provider": "edge",
+  "voice": "ar-SA-HamedNeural",
   "text_hash": "21153ab95fc81fca8a410a9e8e613f62e3ad40d8",
-  "render_hash": "cf6f49390c8eddc391d9b15a1762a7ecf62ba044"
+  "render_hash": "8b951343e0a2d386f2706db59f13e008f2d4a2b2",
+  "file_sha1": "da6e596f78ffee8f49a60484f1c3f31f64baecb4"
  },
  "letters/dhal": {
-  "file_sha1": "33cd7504e1bcbeba0e2cbd3b85a23fc675158b52",
-  "voice": "ar-SA-ZariyahNeural",
   "provider": "edge",
+  "voice": "ar-SA-HamedNeural",
   "text_hash": "6b212eae2b53206cac66f0f26f416fa4a98ab604",
-  "render_hash": "cf6f49390c8eddc391d9b15a1762a7ecf62ba044"
+  "render_hash": "8b951343e0a2d386f2706db59f13e008f2d4a2b2",
+  "file_sha1": "664f5f11cd861f8acceaf6f0bcc7b8f0d7bb6ddc"
  },
  "letters/examples/ain": {
-  "file_sha1": "c604ea14367d84ef434bae1b01131e727523c4f9",
-  "voice": "ar-SA-ZariyahNeural",
   "provider": "edge",
+  "voice": "ar-SA-HamedNeural",
   "text_hash": "d83af47be443f762b97a2e22c70e113683ad802c",
-  "render_hash": "cf6f49390c8eddc391d9b15a1762a7ecf62ba044"
+  "render_hash": "8b951343e0a2d386f2706db59f13e008f2d4a2b2",
+  "file_sha1": "6ada909d18ff2cfeed9d0353a807c1cf2421cf92"
  },
  "letters/examples/alif": {
-  "file_sha1": "53f6bd7d64064f1065d2acb9a83a1eeceaa546f7",
-  "voice": "ar-SA-ZariyahNeural",
   "provider": "edge",
+  "voice": "ar-SA-HamedNeural",
   "text_hash": "3052051017c92cd17d119cc396ccb17578fb88e2",
-  "render_hash": "cf6f49390c8eddc391d9b15a1762a7ecf62ba044"
+  "render_hash": "8b951343e0a2d386f2706db59f13e008f2d4a2b2",
+  "file_sha1": "bc5acc5704d7c193f56708ad3c7e648633e1957e"
  },
  "letters/examples/ba": {
-  "file_sha1": "61f19fcc18e50c4d0b2da565033bd4d018cf78de",
-  "voice": "ar-SA-ZariyahNeural",
   "provider": "edge",
+  "voice": "ar-SA-HamedNeural",
   "text_hash": "0f36519cac84a5bb7f39dfc48d9a13cf9741f88f",
-  "render_hash": "cf6f49390c8eddc391d9b15a1762a7ecf62ba044"
+  "render_hash": "8b951343e0a2d386f2706db59f13e008f2d4a2b2",
+  "file_sha1": "3a349d405282aafb5ce24920573c01d100277054"
  },
  "letters/examples/dad": {
-  "file_sha1": "4c844f06dca9d603488ad600935d5cabd6fd00cd",
-  "voice": "ar-SA-ZariyahNeural",
   "provider": "edge",
+  "voice": "ar-SA-HamedNeural",
   "text_hash": "7cd2d7bcf101c0c416a287d57320408464f05f78",
-  "render_hash": "cf6f49390c8eddc391d9b15a1762a7ecf62ba044"
+  "render_hash": "8b951343e0a2d386f2706db59f13e008f2d4a2b2",
+  "file_sha1": "ea25851018684d46868869aa17a7056d1f0e7f0d"
  },
  "letters/examples/dal": {
-  "file_sha1": "0f8d7c0ecda751a69aa2de7528e92dad07808354",
-  "voice": "ar-SA-ZariyahNeural",
   "provider": "edge",
+  "voice": "ar-SA-HamedNeural",
   "text_hash": "537bdc570e09430aa6af78914fba434c9b5f3908",
-  "render_hash": "cf6f49390c8eddc391d9b15a1762a7ecf62ba044"
+  "render_hash": "8b951343e0a2d386f2706db59f13e008f2d4a2b2",
+  "file_sha1": "b74edc5710691379fe135b28f93a5eff2de1d6e7"
  },
  "letters/examples/dhal": {
-  "file_sha1": "bc47fd884ea8be8615a73e188bfd4149e0c42074",
-  "voice": "ar-SA-ZariyahNeural",
   "provider": "edge",
+  "voice": "ar-SA-HamedNeural",
   "text_hash": "2843b94f900c107444d0a4100e8476aad74e5d14",
-  "render_hash": "cf6f49390c8eddc391d9b15a1762a7ecf62ba044"
+  "render_hash": "8b951343e0a2d386f2706db59f13e008f2d4a2b2",
+  "file_sha1": "4b71dd67ab3bd413af14fbad2bc0f590bb455f6e"
  },
  "letters/examples/fa": {
-  "file_sha1": "d6f870948ce15b14bb0ab1c7f7197f9895a8f5fe",
-  "voice": "ar-SA-ZariyahNeural",
   "provider": "edge",
+  "voice": "ar-SA-HamedNeural",
   "text_hash": "698bb6fea9b674b9568374986d298664b2f3337f",
-  "render_hash": "cf6f49390c8eddc391d9b15a1762a7ecf62ba044"
+  "render_hash": "8b951343e0a2d386f2706db59f13e008f2d4a2b2",
+  "file_sha1": "2efd144a350cf0aa54214b344297cfe4dd5b864d"
  },
  "letters/examples/ghain": {
-  "file_sha1": "d41c497f19d63a31819f74ee94c28a0ad1f2ecd4",
-  "voice": "ar-SA-ZariyahNeural",
   "provider": "edge",
+  "voice": "ar-SA-HamedNeural",
   "text_hash": "fe3649e0e9014320e1c6a29f5ec8cb57cf5e88d0",
-  "render_hash": "cf6f49390c8eddc391d9b15a1762a7ecf62ba044"
+  "render_hash": "8b951343e0a2d386f2706db59f13e008f2d4a2b2",
+  "file_sha1": "6c81fc6ca3751a3a4c218e6455f46165d0b0b7c7"
  },
  "letters/examples/ha": {
-  "file_sha1": "906f2841b075a798552ae117eeb5df0e24083407",
-  "voice": "ar-SA-ZariyahNeural",
   "provider": "edge",
+  "voice": "ar-SA-HamedNeural",
   "text_hash": "e98e7a3158377ca14c4ba20a3cc36353e07f4161",
-  "render_hash": "cf6f49390c8eddc391d9b15a1762a7ecf62ba044"
+  "render_hash": "8b951343e0a2d386f2706db59f13e008f2d4a2b2",
+  "file_sha1": "859b70d0ad182aca7bded96f64d87db7b9f341ec"
  },
  "letters/examples/haa": {
-  "file_sha1": "55b2a8fdfe54fba188f0a0713bf6118d8814aaf5",
-  "voice": "ar-SA-ZariyahNeural",
   "provider": "edge",
+  "voice": "ar-SA-HamedNeural",
   "text_hash": "4eb058ab8a4d9aaeb7540920f43c9341ba6098b7",
-  "render_hash": "cf6f49390c8eddc391d9b15a1762a7ecf62ba044"
+  "render_hash": "8b951343e0a2d386f2706db59f13e008f2d4a2b2",
+  "file_sha1": "039120d445f538edcca9c9c7b26587e6792b9ad5"
  },
  "letters/examples/jim": {
-  "file_sha1": "d5611c5ca31884cd69956a57d73750cc1396774f",
-  "voice": "ar-SA-ZariyahNeural",
   "provider": "edge",
+  "voice": "ar-SA-HamedNeural",
   "text_hash": "ed30ca4d75346aa6e64ac474c112f511bac9e2d2",
-  "render_hash": "cf6f49390c8eddc391d9b15a1762a7ecf62ba044"
+  "render_hash": "8b951343e0a2d386f2706db59f13e008f2d4a2b2",
+  "file_sha1": "a73e6998fa32ccaa3337d607d739cc3fbe84545b"
  },
  "letters/examples/kaf": {
-  "file_sha1": "6996284750912807cc648232c406874dc60f78f3",
-  "voice": "ar-SA-ZariyahNeural",
   "provider": "edge",
+  "voice": "ar-SA-HamedNeural",
   "text_hash": "6a1dbd2b6617709fcd9c70a11e5a56184c2b34aa",
-  "render_hash": "cf6f49390c8eddc391d9b15a1762a7ecf62ba044"
+  "render_hash": "8b951343e0a2d386f2706db59f13e008f2d4a2b2",
+  "file_sha1": "04097580cced1cbe58014c8fdb2b7eda045c860c"
  },
  "letters/examples/kha": {
-  "file_sha1": "5c282da373153f134aa30fc92aeff67fee50d6fd",
-  "voice": "ar-SA-ZariyahNeural",
   "provider": "edge",
+  "voice": "ar-SA-HamedNeural",
   "text_hash": "1e3643d8c6e455d451adaa8f94021d1ca5d53819",
-  "render_hash": "cf6f49390c8eddc391d9b15a1762a7ecf62ba044"
+  "render_hash": "8b951343e0a2d386f2706db59f13e008f2d4a2b2",
+  "file_sha1": "794579b04dcc864bfb76494e493be53f82225afd"
  },
  "letters/examples/lam": {
-  "file_sha1": "f447c0bc155e5e7dcdd16cc7ee78b83899dbe21e",
-  "voice": "ar-SA-ZariyahNeural",
   "provider": "edge",
+  "voice": "ar-SA-HamedNeural",
   "text_hash": "45a5bd12479c3e122225c5fb5eb0aa65d723d2ed",
-  "render_hash": "cf6f49390c8eddc391d9b15a1762a7ecf62ba044"
+  "render_hash": "8b951343e0a2d386f2706db59f13e008f2d4a2b2",
+  "file_sha1": "de2ec0a8e173e7e5b6dc0b4ef8927ab54c95922d"
  },
  "letters/examples/mim": {
-  "file_sha1": "aca70213c58adc93f75640449ee963934a3f5baf",
-  "voice": "ar-SA-ZariyahNeural",
   "provider": "edge",
+  "voice": "ar-SA-HamedNeural",
   "text_hash": "cc9d429d93922778874bbee08e1581a236ee6dc4",
-  "render_hash": "cf6f49390c8eddc391d9b15a1762a7ecf62ba044"
+  "render_hash": "8b951343e0a2d386f2706db59f13e008f2d4a2b2",
+  "file_sha1": "4acbd1dd9e642557720fc5cf9504eb6034cbf5a7"
  },
  "letters/examples/nun": {
-  "file_sha1": "1c1af68f4bb536648dc71644dd002abc8de8080c",
-  "voice": "ar-SA-ZariyahNeural",
   "provider": "edge",
+  "voice": "ar-SA-HamedNeural",
   "text_hash": "c770b08ecba75ae198de2d268966af5e736963bd",
-  "render_hash": "cf6f49390c8eddc391d9b15a1762a7ecf62ba044"
+  "render_hash": "8b951343e0a2d386f2706db59f13e008f2d4a2b2",
+  "file_sha1": "7e8bf81b1722717d340f2bede32cdb5ea6e447ae"
  },
  "letters/examples/qaf": {
-  "file_sha1": "331e34510b98ecba1503455268ef04e56ad8986d",
-  "voice": "ar-SA-ZariyahNeural",
   "provider": "edge",
+  "voice": "ar-SA-HamedNeural",
   "text_hash": "d50ea885cf6657d55454b1eacd7dbd209f737290",
-  "render_hash": "cf6f49390c8eddc391d9b15a1762a7ecf62ba044"
+  "render_hash": "8b951343e0a2d386f2706db59f13e008f2d4a2b2",
+  "file_sha1": "7deb976b5a3f86d2502b6ed1be366cbbf6d555e6"
  },
  "letters/examples/ra": {
-  "file_sha1": "ab64220c6284cd3c4946d589eaec940e951aef22",
-  "voice": "ar-SA-ZariyahNeural",
   "provider": "edge",
+  "voice": "ar-SA-HamedNeural",
   "text_hash": "a52b7d79adba2fed05e5fec7e7ccc4235d45f326",
-  "render_hash": "cf6f49390c8eddc391d9b15a1762a7ecf62ba044"
+  "render_hash": "8b951343e0a2d386f2706db59f13e008f2d4a2b2",
+  "file_sha1": "d811ddaba5e21b83c4a71eadc392eff80040a86d"
  },
  "letters/examples/sad": {
-  "file_sha1": "96ad0ebc7cb57715574f4d01c6710ac319475117",
-  "voice": "ar-SA-ZariyahNeural",
   "provider": "edge",
+  "voice": "ar-SA-HamedNeural",
   "text_hash": "cba4b7c536179f684c4c4aab9145e72d76fb5c4c",
-  "render_hash": "cf6f49390c8eddc391d9b15a1762a7ecf62ba044"
+  "render_hash": "8b951343e0a2d386f2706db59f13e008f2d4a2b2",
+  "file_sha1": "a5cb0a361edab0a73f82265c3c7cea26bd152e30"
  },
  "letters/examples/shin": {
-  "file_sha1": "970238114d88c98ccdabbb0445090cfd67c79ec5",
-  "voice": "ar-SA-ZariyahNeural",
   "provider": "edge",
+  "voice": "ar-SA-HamedNeural",
   "text_hash": "a4631752ea08b61f31cf7802b363167d697c3834",
-  "render_hash": "cf6f49390c8eddc391d9b15a1762a7ecf62ba044"
+  "render_hash": "8b951343e0a2d386f2706db59f13e008f2d4a2b2",
+  "file_sha1": "99f3764cdaa68347b6864a3d656a0a3fe80b9db7"
  },
  "letters/examples/sin": {
-  "file_sha1": "dd4667384d5e35c04e916fcd37168fd2a6138733",
-  "voice": "ar-SA-ZariyahNeural",
   "provider": "edge",
+  "voice": "ar-SA-HamedNeural",
   "text_hash": "0907003209e6be46f4903bc6c28f445f50d92996",
-  "render_hash": "cf6f49390c8eddc391d9b15a1762a7ecf62ba044"
+  "render_hash": "8b951343e0a2d386f2706db59f13e008f2d4a2b2",
+  "file_sha1": "052ce5c0ef1b330cd1a8eb9e4238a50e83135d05"
  },
  "letters/examples/ta": {
-  "file_sha1": "4323810240f1adffb43458f738d5b93358e760a4",
-  "voice": "ar-SA-ZariyahNeural",
   "provider": "edge",
+  "voice": "ar-SA-HamedNeural",
   "text_hash": "1cfca7c48ef42400800779f60810044acdede514",
-  "render_hash": "cf6f49390c8eddc391d9b15a1762a7ecf62ba044"
+  "render_hash": "8b951343e0a2d386f2706db59f13e008f2d4a2b2",
+  "file_sha1": "25da84502b4b69544ed8614acf5b321d843959ea"
  },
  "letters/examples/taa": {
-  "file_sha1": "09f0f28a4d0662cdc1bfbec346d92ff7788f465b",
-  "voice": "ar-SA-ZariyahNeural",
   "provider": "edge",
+  "voice": "ar-SA-HamedNeural",
   "text_hash": "9fa0800cd7434640d0aa12ce9d6a901dfab61b8d",
-  "render_hash": "cf6f49390c8eddc391d9b15a1762a7ecf62ba044"
+  "render_hash": "8b951343e0a2d386f2706db59f13e008f2d4a2b2",
+  "file_sha1": "8e92f9b170189431cd4320dd6152d5b569e2927c"
  },
  "letters/examples/tha": {
-  "file_sha1": "58c00ed87a80db2d2fcfb960aa3b04caff2fd4bb",
-  "voice": "ar-SA-ZariyahNeural",
   "provider": "edge",
+  "voice": "ar-SA-HamedNeural",
   "text_hash": "6b702d2fab09f763015adc89eaa2a6bcb7a77a7e",
-  "render_hash": "cf6f49390c8eddc391d9b15a1762a7ecf62ba044"
+  "render_hash": "8b951343e0a2d386f2706db59f13e008f2d4a2b2",
+  "file_sha1": "8cc799ba0ed9a56b7c2c3d4c451b72d460821771"
  },
  "letters/examples/waw": {
-  "file_sha1": "685111ae4332a75a9a6728619d9be41fb996d33f",
-  "voice": "ar-SA-ZariyahNeural",
   "provider": "edge",
+  "voice": "ar-SA-HamedNeural",
   "text_hash": "66a9cd86861ce4193e576262ffa5012a24cb9c4d",
-  "render_hash": "cf6f49390c8eddc391d9b15a1762a7ecf62ba044"
+  "render_hash": "8b951343e0a2d386f2706db59f13e008f2d4a2b2",
+  "file_sha1": "62c52645b127bea28a2eec7f4da43f324b84173e"
  },
  "letters/examples/ya": {
-  "file_sha1": "03fa89483c2dac5e62d6c8ea2c39d3276af13014",
-  "voice": "ar-SA-ZariyahNeural",
   "provider": "edge",
+  "voice": "ar-SA-HamedNeural",
   "text_hash": "fb011a11c03d14c27d40b43e6f0201b6420836a5",
-  "render_hash": "cf6f49390c8eddc391d9b15a1762a7ecf62ba044"
+  "render_hash": "8b951343e0a2d386f2706db59f13e008f2d4a2b2",
+  "file_sha1": "14393ce08ba8250c1841c4fe9f568cc4ea9e2d96"
  },
  "letters/examples/zaa": {
-  "file_sha1": "acf74a34d6223d2724316ab82d4c88906a405afe",
-  "voice": "ar-SA-ZariyahNeural",
   "provider": "edge",
+  "voice": "ar-SA-HamedNeural",
   "text_hash": "954ee8f680a4f57e73d41d4f0944206388359d11",
-  "render_hash": "cf6f49390c8eddc391d9b15a1762a7ecf62ba044"
+  "render_hash": "8b951343e0a2d386f2706db59f13e008f2d4a2b2",
+  "file_sha1": "7cc678fdf34a78125e0fcb1ba49bed7d01f9ad85"
  },
  "letters/examples/zay": {
-  "file_sha1": "cbc1b31b1e3526501f08b654b89fe9f5f44bbee9",
-  "voice": "ar-SA-ZariyahNeural",
   "provider": "edge",
+  "voice": "ar-SA-HamedNeural",
   "text_hash": "aced10e0fe46a479cdfdaddaf30b0bcc0e408195",
-  "render_hash": "cf6f49390c8eddc391d9b15a1762a7ecf62ba044"
+  "render_hash": "8b951343e0a2d386f2706db59f13e008f2d4a2b2",
+  "file_sha1": "70c6ccd168093a806ee61c707efcdf5662984abd"
  },
  "letters/fa": {
-  "file_sha1": "b4e84427e6e22e114d1ee570db19cb8a20e25cde",
-  "voice": "ar-SA-ZariyahNeural",
   "provider": "edge",
+  "voice": "ar-SA-HamedNeural",
   "text_hash": "727ba51a1214c6751a8561e706a7ba1361d1db0e",
-  "render_hash": "cf6f49390c8eddc391d9b15a1762a7ecf62ba044"
+  "render_hash": "8b951343e0a2d386f2706db59f13e008f2d4a2b2",
+  "file_sha1": "8fd5264ec9451c1fb9b92f0292b4a9c1d099324c"
  },
  "letters/ghain": {
-  "file_sha1": "3058f4038f4fdc54b86867e61bb09017ac51b5bd",
-  "voice": "ar-SA-ZariyahNeural",
   "provider": "edge",
+  "voice": "ar-SA-HamedNeural",
   "text_hash": "9b95b48cee18ef7cd2fc352a2f96c6d1f3261cf0",
-  "render_hash": "cf6f49390c8eddc391d9b15a1762a7ecf62ba044"
+  "render_hash": "8b951343e0a2d386f2706db59f13e008f2d4a2b2",
+  "file_sha1": "8e36f8181ce464a22285a0bc82bdc01466599752"
  },
  "letters/ha": {
-  "file_sha1": "0f112d0717a4b72e17191f9fc7d46726624da975",
-  "voice": "ar-SA-ZariyahNeural",
   "provider": "edge",
+  "voice": "ar-SA-HamedNeural",
   "text_hash": "fb14b28122a26c35afdaba566e1eecd394e65d55",
-  "render_hash": "cf6f49390c8eddc391d9b15a1762a7ecf62ba044"
+  "render_hash": "8b951343e0a2d386f2706db59f13e008f2d4a2b2",
+  "file_sha1": "b28f524c2f4d26df827012a0585402363c311b72"
  },
  "letters/haa": {
-  "file_sha1": "1cfafd9d1a112b2dfa2d8f14711a374e5366a682",
-  "voice": "ar-SA-ZariyahNeural",
   "provider": "edge",
+  "voice": "ar-SA-HamedNeural",
   "text_hash": "73f724dcc6745437c66631d7c3dd41f96e51f167",
-  "render_hash": "cf6f49390c8eddc391d9b15a1762a7ecf62ba044"
+  "render_hash": "8b951343e0a2d386f2706db59f13e008f2d4a2b2",
+  "file_sha1": "05ef0c84006a9fd23f297c72193177c2324f1ac2"
  },
  "letters/jim": {
-  "file_sha1": "780aaf3318f03ecab5725a8a005e118e13ed5d04",
-  "voice": "ar-SA-ZariyahNeural",
   "provider": "edge",
+  "voice": "ar-SA-HamedNeural",
   "text_hash": "99ef7f98b34d32286225a72b914b3f3aa3fe0685",
-  "render_hash": "cf6f49390c8eddc391d9b15a1762a7ecf62ba044"
+  "render_hash": "8b951343e0a2d386f2706db59f13e008f2d4a2b2",
+  "file_sha1": "06becee8543f738bf9bdfd02c59361c96481ca76"
  },
  "letters/kaf": {
-  "file_sha1": "eb31c2accf60247d7e3f7f9e249851fab57b7bf9",
-  "voice": "ar-SA-ZariyahNeural",
   "provider": "edge",
+  "voice": "ar-SA-HamedNeural",
   "text_hash": "b5f21763f1a5211c157e71e4c056837e2684b5c2",
-  "render_hash": "cf6f49390c8eddc391d9b15a1762a7ecf62ba044"
+  "render_hash": "8b951343e0a2d386f2706db59f13e008f2d4a2b2",
+  "file_sha1": "69e62cc583941c6645cf79a21f61c669b6cfcc57"
  },
  "letters/kha": {
-  "file_sha1": "6a63b5529e30845510ba2739c4957f104c67acc8",
-  "voice": "ar-SA-ZariyahNeural",
   "provider": "edge",
+  "voice": "ar-SA-HamedNeural",
   "text_hash": "c38c24514397b809a8b8655fc9008c3aaa4d13c3",
-  "render_hash": "cf6f49390c8eddc391d9b15a1762a7ecf62ba044"
+  "render_hash": "8b951343e0a2d386f2706db59f13e008f2d4a2b2",
+  "file_sha1": "506c36ab12033d24b90cea6f25d76990e8497a1b"
  },
  "letters/lam": {
-  "file_sha1": "9d24187e21b89e4cb919051c3b25f5fe8513ee0f",
-  "voice": "ar-SA-ZariyahNeural",
   "provider": "edge",
+  "voice": "ar-SA-HamedNeural",
   "text_hash": "738b3a0066fcb979e7dbf10db397006b1fc230b0",
-  "render_hash": "cf6f49390c8eddc391d9b15a1762a7ecf62ba044"
+  "render_hash": "8b951343e0a2d386f2706db59f13e008f2d4a2b2",
+  "file_sha1": "4583acfcd453724ee6b3fb7ec24357104809d30d"
  },
  "letters/mim": {
-  "file_sha1": "c5ec947a740be00259e3fa97393ff1d07f0f0cbf",
-  "voice": "ar-SA-ZariyahNeural",
   "provider": "edge",
+  "voice": "ar-SA-HamedNeural",
   "text_hash": "ccac3fc47ac2fea1e8ed8f932d5781ca87d99c1c",
-  "render_hash": "cf6f49390c8eddc391d9b15a1762a7ecf62ba044"
+  "render_hash": "8b951343e0a2d386f2706db59f13e008f2d4a2b2",
+  "file_sha1": "bf777d43651032edb0fc247fc9e5b6b3e77e4ab0"
  },
  "letters/nun": {
-  "file_sha1": "c200feae45d7cb4498fb4c634d4c04a43450d720",
-  "voice": "ar-SA-ZariyahNeural",
   "provider": "edge",
+  "voice": "ar-SA-HamedNeural",
   "text_hash": "65beecb0197f07fc1f12361b6fcc7d4ccec6ddda",
-  "render_hash": "cf6f49390c8eddc391d9b15a1762a7ecf62ba044"
+  "render_hash": "8b951343e0a2d386f2706db59f13e008f2d4a2b2",
+  "file_sha1": "3bc63caf4a03f201cdd42d8eefeefeba6934931f"
  },
  "letters/qaf": {
-  "file_sha1": "5e0974e3f9b5e7770f56692b8a0704f01ffc94e0",
-  "voice": "ar-SA-ZariyahNeural",
   "provider": "edge",
+  "voice": "ar-SA-HamedNeural",
   "text_hash": "ac0acdb056ea8fce57bf61748dc35e5d68003222",
-  "render_hash": "cf6f49390c8eddc391d9b15a1762a7ecf62ba044"
+  "render_hash": "8b951343e0a2d386f2706db59f13e008f2d4a2b2",
+  "file_sha1": "5a4db2800ab3ecf89b38de0bd32192b81608334e"
  },
  "letters/ra": {
-  "file_sha1": "7bdcd986f2b194a104516b964eba10da045b5583",
-  "voice": "ar-SA-ZariyahNeural",
   "provider": "edge",
+  "voice": "ar-SA-HamedNeural",
   "text_hash": "185dfb4ff64662d14b7e3994b524021c9aeab5a8",
-  "render_hash": "cf6f49390c8eddc391d9b15a1762a7ecf62ba044"
+  "render_hash": "8b951343e0a2d386f2706db59f13e008f2d4a2b2",
+  "file_sha1": "d1a033b19469367c34151731784f6da9429fab38"
  },
  "letters/sad": {
-  "file_sha1": "a829935961d0c966540539b10f9e7305a81fc148",
-  "voice": "ar-SA-ZariyahNeural",
   "provider": "edge",
+  "voice": "ar-SA-HamedNeural",
   "text_hash": "2a46ee17a3adce2ea3a1b0cbeb4802ff3b38c7c7",
-  "render_hash": "cf6f49390c8eddc391d9b15a1762a7ecf62ba044"
+  "render_hash": "8b951343e0a2d386f2706db59f13e008f2d4a2b2",
+  "file_sha1": "b68d48eda6ac8b963998f6a0699b1ae6ba390c1f"
  },
  "letters/shin": {
-  "file_sha1": "49506294cf0f664ce53d3bb456387f97667f94bc",
-  "voice": "ar-SA-ZariyahNeural",
   "provider": "edge",
+  "voice": "ar-SA-HamedNeural",
   "text_hash": "ef877713f61f61a55f8018b5bc1d3ca6fc0e3587",
-  "render_hash": "cf6f49390c8eddc391d9b15a1762a7ecf62ba044"
+  "render_hash": "8b951343e0a2d386f2706db59f13e008f2d4a2b2",
+  "file_sha1": "07a90debbc0d73036085092a594912304a197760"
  },
  "letters/sin": {
-  "file_sha1": "090363ba0139bcd35e4afc76fc738914f1dd6c05",
-  "voice": "ar-SA-ZariyahNeural",
   "provider": "edge",
+  "voice": "ar-SA-HamedNeural",
   "text_hash": "d6d2992d2838d14f5a99a5b6d82c91f8d9be9399",
-  "render_hash": "cf6f49390c8eddc391d9b15a1762a7ecf62ba044"
+  "render_hash": "8b951343e0a2d386f2706db59f13e008f2d4a2b2",
+  "file_sha1": "13aadb583ba24c2d7000036a40ee97b42fbfafde"
  },
  "letters/ta": {
-  "file_sha1": "39b8cfd9b3d0a6c4686cbdb1f7b51fef6fb781cb",
-  "voice": "ar-SA-ZariyahNeural",
   "provider": "edge",
+  "voice": "ar-SA-HamedNeural",
   "text_hash": "69171989adbf960d6d70a686ed1c6790cef2364a",
-  "render_hash": "cf6f49390c8eddc391d9b15a1762a7ecf62ba044"
+  "render_hash": "8b951343e0a2d386f2706db59f13e008f2d4a2b2",
+  "file_sha1": "8d247e2865dc357aca9167167bdcf51d44f8746c"
  },
  "letters/taa": {
-  "file_sha1": "2a2f00c1360b332f6678df911426f1d475394d0d",
-  "voice": "ar-SA-ZariyahNeural",
   "provider": "edge",
+  "voice": "ar-SA-HamedNeural",
   "text_hash": "dd4742d108c5764fa45996949de8e2407e991410",
-  "render_hash": "cf6f49390c8eddc391d9b15a1762a7ecf62ba044"
+  "render_hash": "8b951343e0a2d386f2706db59f13e008f2d4a2b2",
+  "file_sha1": "7ac7478967b98053ea276eb5fc14a67a47ede3a5"
  },
  "letters/tha": {
-  "file_sha1": "33b535dfbeaea483b9b0743a9a14cd678bb37f5b",
-  "voice": "ar-SA-ZariyahNeural",
   "provider": "edge",
+  "voice": "ar-SA-HamedNeural",
   "text_hash": "ba84c565afaf4c8bd574d2d3a933ba47e4efe327",
-  "render_hash": "cf6f49390c8eddc391d9b15a1762a7ecf62ba044"
+  "render_hash": "8b951343e0a2d386f2706db59f13e008f2d4a2b2",
+  "file_sha1": "35babe685d6345207fafbf6f3fce8657510a3f7a"
  },
  "letters/waw": {
-  "file_sha1": "71da48868f57c9df516ddad363f049e3ce3ae9ca",
-  "voice": "ar-SA-ZariyahNeural",
   "provider": "edge",
+  "voice": "ar-SA-HamedNeural",
   "text_hash": "bc4941befc5ec69a5dfe0d43fbdd6fe79cb4e57e",
-  "render_hash": "cf6f49390c8eddc391d9b15a1762a7ecf62ba044"
+  "render_hash": "8b951343e0a2d386f2706db59f13e008f2d4a2b2",
+  "file_sha1": "23d1c63bd6466fafb6964c2287002b136be051a7"
  },
  "letters/ya": {
-  "file_sha1": "331d845143f502fdb8058b7b505a5b1dd83f4552",
-  "voice": "ar-SA-ZariyahNeural",
   "provider": "edge",
+  "voice": "ar-SA-HamedNeural",
   "text_hash": "249ad34274e91af1344d9b88542dcc4734731156",
-  "render_hash": "cf6f49390c8eddc391d9b15a1762a7ecf62ba044"
+  "render_hash": "8b951343e0a2d386f2706db59f13e008f2d4a2b2",
+  "file_sha1": "b1866beab53374b8460f345bc917d23bbed63f43"
  },
  "letters/zaa": {
-  "file_sha1": "3177c4eaf024435148595a9ce3009a46bd7aeeb2",
-  "voice": "ar-SA-ZariyahNeural",
   "provider": "edge",
+  "voice": "ar-SA-HamedNeural",
   "text_hash": "e5a36b506e2bd4b62170cd503204a0a56433c94f",
-  "render_hash": "cf6f49390c8eddc391d9b15a1762a7ecf62ba044"
+  "render_hash": "8b951343e0a2d386f2706db59f13e008f2d4a2b2",
+  "file_sha1": "eae8f9c85b65879912f9230f86349f7cd8b8713e"
  },
  "letters/zay": {
-  "file_sha1": "3edabf2071b352b4d47277ba7d1bd8daa76ffbff",
-  "voice": "ar-SA-ZariyahNeural",
   "provider": "edge",
+  "voice": "ar-SA-HamedNeural",
   "text_hash": "2dcf2343a3770d32e303a4d9870360e51ef15b86",
-  "render_hash": "cf6f49390c8eddc391d9b15a1762a7ecf62ba044"
+  "render_hash": "8b951343e0a2d386f2706db59f13e008f2d4a2b2",
+  "file_sha1": "bad2505a921329a9839e980a0d3cb45875711b4b"
  },
  "phrases/adab-salam": {
-  "file_sha1": "e87651411c4913f3238e50a6cafd87e1a563967d",
-  "voice": "ar-SA-ZariyahNeural",
   "provider": "edge",
+  "voice": "ar-SA-HamedNeural",
   "text_hash": "c6c08f76f917bc0eb60f33e545208af6dda104b1",
-  "render_hash": "749c59e00558ddbe2633c23bf4628a95f38eab6c"
+  "render_hash": "8b951343e0a2d386f2706db59f13e008f2d4a2b2",
+  "file_sha1": "df39774581771994e10a59567128ba398ecc4a76"
  },
  "phrases/adab-thanks": {
-  "file_sha1": "205efd924e4f25f55b69d3922e592732517290d9",
-  "voice": "ar-SA-ZariyahNeural",
   "provider": "edge",
+  "voice": "ar-SA-HamedNeural",
   "text_hash": "c935751e2580b969a127a00a6de70559324023fb",
-  "render_hash": "749c59e00558ddbe2633c23bf4628a95f38eab6c"
+  "render_hash": "8b951343e0a2d386f2706db59f13e008f2d4a2b2",
+  "file_sha1": "556501cc304e3deaec5f6f188444f64e83987743"
  },
  "phrases/salah-02": {
-  "file_sha1": "d63e2b372923d71273eb94af0a111a50c0c7905c",
-  "voice": "ar-SA-ZariyahNeural",
   "provider": "edge",
+  "voice": "ar-SA-HamedNeural",
   "text_hash": "fd448a743a6d3a37d15f59f128f84ffaf9e18e6a",
-  "render_hash": "749c59e00558ddbe2633c23bf4628a95f38eab6c"
+  "render_hash": "8b951343e0a2d386f2706db59f13e008f2d4a2b2",
+  "file_sha1": "7f622f4a029ea664ca34d419f65f00f5e603927b"
  },
  "phrases/salah-03": {
-  "file_sha1": "820aa4d2436b6c1912dec08f25c2bc1b653646f3",
-  "voice": "ar-SA-ZariyahNeural",
   "provider": "edge",
+  "voice": "ar-SA-HamedNeural",
   "text_hash": "43f3ed5ea61792cc2cf87d25457cf3220ea27c69",
-  "render_hash": "749c59e00558ddbe2633c23bf4628a95f38eab6c"
+  "render_hash": "8b951343e0a2d386f2706db59f13e008f2d4a2b2",
+  "file_sha1": "fec5b0e751f3d85e629d2932e1810ad6e7ec46f8"
  },
  "phrases/salah-04": {
-  "file_sha1": "74aa7c7724ef45ce02370e17ffa22b06017672c0",
-  "voice": "ar-SA-ZariyahNeural",
   "provider": "edge",
+  "voice": "ar-SA-HamedNeural",
   "text_hash": "83bed0406ed436f7a8ef6ce8075d98ad14c5c237",
-  "render_hash": "749c59e00558ddbe2633c23bf4628a95f38eab6c"
+  "render_hash": "8b951343e0a2d386f2706db59f13e008f2d4a2b2",
+  "file_sha1": "1d49e1917405df31e1d981c8e1f5178dae15a1f3"
  },
  "phrases/salah-05": {
-  "file_sha1": "3cb1fdd619d719f582fe8eb99abe04af577521e3",
-  "voice": "ar-SA-ZariyahNeural",
   "provider": "edge",
+  "voice": "ar-SA-HamedNeural",
   "text_hash": "da4a718545da9f1214512aba69adeb84d35a8259",
-  "render_hash": "749c59e00558ddbe2633c23bf4628a95f38eab6c"
+  "render_hash": "8b951343e0a2d386f2706db59f13e008f2d4a2b2",
+  "file_sha1": "973ab5464156e0e49a992cec2f4ebaa13a2dd887"
  },
  "phrases/salah-06": {
-  "file_sha1": "7406c8d158d7a9d19098e39bd5e8069b41d1e4a8",
-  "voice": "ar-SA-ZariyahNeural",
   "provider": "edge",
+  "voice": "ar-SA-HamedNeural",
   "text_hash": "f01abbeca9681c94e2a430d6ed64693903fb1980",
-  "render_hash": "749c59e00558ddbe2633c23bf4628a95f38eab6c"
+  "render_hash": "8b951343e0a2d386f2706db59f13e008f2d4a2b2",
+  "file_sha1": "3c488abb76c3f42d6efa61351675da68a2fcd4f0"
  },
  "phrases/salah-07": {
-  "file_sha1": "47dce6cec0bb2a5dff6eee2fc038889651965c95",
-  "voice": "ar-SA-ZariyahNeural",
   "provider": "edge",
+  "voice": "ar-SA-HamedNeural",
   "text_hash": "c24cbb947968a9c1590ace6b4a82a41cb53432b0",
-  "render_hash": "749c59e00558ddbe2633c23bf4628a95f38eab6c"
+  "render_hash": "8b951343e0a2d386f2706db59f13e008f2d4a2b2",
+  "file_sha1": "9bb810711592c61a348584b63ef81133f5f441e7"
  },
  "phrases/salah-09": {
-  "file_sha1": "53ce95df8b2bc21b0e4d5024a8e93a7dc6c312eb",
-  "voice": "ar-SA-ZariyahNeural",
   "provider": "edge",
+  "voice": "ar-SA-HamedNeural",
   "text_hash": "46d710b1d11d940faeb8ef2ee7292d399824740a",
-  "render_hash": "749c59e00558ddbe2633c23bf4628a95f38eab6c"
+  "render_hash": "8b951343e0a2d386f2706db59f13e008f2d4a2b2",
+  "file_sha1": "28aa26a530a9f44ad726b587cd1b4091fd6d6ac1"
  },
  "phrases/salah-10": {
-  "file_sha1": "358f8b608b85360f06988a32923714e41c837190",
-  "voice": "ar-SA-ZariyahNeural",
   "provider": "edge",
+  "voice": "ar-SA-HamedNeural",
   "text_hash": "965bf5ea317e5e395a58c72f4f58c8f6b49e6bdc",
-  "render_hash": "749c59e00558ddbe2633c23bf4628a95f38eab6c"
+  "render_hash": "8b951343e0a2d386f2706db59f13e008f2d4a2b2",
+  "file_sha1": "5c926286860920b15cdd7d63f6f2508a4318b008"
  },
  "phrases/wudu-01": {
-  "file_sha1": "b300c34cfb635c5e8954c594441f1e4b7fef8e4f",
-  "voice": "ar-SA-ZariyahNeural",
   "provider": "edge",
+  "voice": "ar-SA-HamedNeural",
   "text_hash": "c69597f4d01c9ef14b9706d72ef3e6f2f3933939",
-  "render_hash": "749c59e00558ddbe2633c23bf4628a95f38eab6c"
+  "render_hash": "8b951343e0a2d386f2706db59f13e008f2d4a2b2",
+  "file_sha1": "dea8e4f9c2cf9b7eea7a2789e223d5f3e405f207"
  },
  "phrases/wudu-10": {
-  "file_sha1": "4a98c49834ce6d963154c0005764fb3efc332470",
-  "voice": "ar-SA-ZariyahNeural",
   "provider": "edge",
+  "voice": "ar-SA-HamedNeural",
   "text_hash": "30e1b61abbdd15333db8b050444b23215766cf8c",
-  "render_hash": "749c59e00558ddbe2633c23bf4628a95f38eab6c"
+  "render_hash": "8b951343e0a2d386f2706db59f13e008f2d4a2b2",
+  "file_sha1": "77c2ed32abf7d252e94162e70c84c5d4b0cc0c7a"
  },
  "stories/amin/en/01": {
   "provider": "elevenlabs",
