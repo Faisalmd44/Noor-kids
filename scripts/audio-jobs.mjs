@@ -72,7 +72,7 @@ const SECTIONS = {
   buddy: ['Buddy (Noor the moon)', 'One file per language: `buddy/en/`, `buddy/hi/` (also used for Hinglish), `buddy/ur/`. An optional `buddy/<name>.mp3` is used for any language without its own file. The greeting with the child\u2019s name plays `salam`.'],
   letters: ['Letters (Huroof-e-Tahajji)', 'Letter names, plus the example word for each letter in `letters/examples/`. The Slow button plays them at 0.8x.'],
   duas: ['Duas', 'The Arabic dua in `duas/`, and its meaning per language in `duas/meaning/<lang>/`.'],
-  surahs: ['Surahs', 'One file per ayah. If you have a single recording of a whole surah, you can add it as `surahs/<surah>.mp3`; it is used for "Play all" only when some ayah files are missing.'],
+  surahs: ['Surahs', 'Real Qari recitations from EveryAyah, fetched by `scripts/fetch_qari.py` (default: Husary Muallim) and marked `qari` in `.generated.json` so the TTS generators never touch them. One file per ayah; Ayat-ul-Kursi\u2019s recitation is `surahs/kursi.mp3` (one ayah, played for "Play all" and Bedtime), while `surahs/kursi/NN` are the generated phrase clips. A hand-placed `surahs/<surah>.mp3` always wins for "Play all".'],
   stories: ['Stories', 'Narration of each page per language; `moral.mp3` is the closing lesson page. Hinglish uses the Hindi narration.'],
   phrases: ['Phrases', 'Arabic phrases from the manners cards (`adab-…`) and the Wudu/Salah guide steps (`wudu-NN`, `salah-NN`).'],
 };
@@ -118,7 +118,7 @@ overwrites a file it did not create.
 
 Which provider made each file is recorded in \`.generated.json\`.
 
-Neural TTS reads Arabic well but is not tajweed recitation. For Quran, a qualified Qari's recording is best.
+Surah audio is real recitation (see Surahs below), not TTS.
 
 **Recording tips for replacements:** mono MP3 (\`.m4a/.ogg/.wav\` also work), trimmed silence, even volume
 (about −16 LUFS), natural pace (Slow mode plays at 0.8x with pitch preserved).

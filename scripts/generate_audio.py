@@ -88,6 +88,8 @@ ELEVEN_SETTINGS = {
 
 # Quality rank: a clip is never replaced by a lower-ranked provider when its text is unchanged.
 RANK = {"edge": 1, "elevenlabs": 2}
+# Real recitations fetched by scripts/fetch_qari.py. This script never overwrites or deletes them.
+PROTECTED_PROVIDERS = {"qari"}
 
 # ---------------------------------------------------------------------------------------------
 # Text preparation so Islamic words are pronounced properly by each voice.
@@ -197,7 +199,7 @@ def load_state(jobs: list[dict]) -> dict:
     by_key = {j["key"]: j for j in jobs}
     for key, e in state.items():
         if "provider" in e:
-            continue
+            continue  # includes "qari" entries
         e["provider"] = "edge"
         j = by_key.get(key)
         if j:
@@ -212,7 +214,11 @@ def load_state(jobs: list[dict]) -> dict:
 
 
 def human_file(key: str, state: dict) -> Path | None:
-    """An audio file for this key that the generator did not write (or that was replaced since)."""
+    """An audio file for this key that the generator did not write (or that was replaced since),
+    or a Qari recitation fetched by scripts/fetch_qari.py."""
+    entry = state.get(key)
+    if entry and entry.get("provider") in PROTECTED_PROVIDERS and (AUDIO / f"{key}.mp3").exists():
+        return AUDIO / f"{key}.mp3"
     for ext in AUDIO_EXTS:
         p = AUDIO / f"{key}{ext}"
         if not p.exists():
@@ -458,7 +464,7 @@ async def main() -> int:
 
     eleven_chars = sum(len(t.text) for t in eleven_tasks)
     print(
-        f"{len(jobs)} clips selected: {stats['done']} done, {stats['human']} human recordings kept, "
+        f"{len(jobs)} clips selected: {stats['done']} done, {stats['human']} human/Qari recordings kept, "
         f"{stats['kept_better']} better-quality clips kept, {stats['stale_kept']} changed but skipped (--only-missing), "
         f"{stats['not_selected']} not handled by this provider."
     )
@@ -547,7 +553,7 @@ async def main() -> int:
     finally:
         # Remove generated clips whose content no longer exists (never touches human recordings).
         valid = {j["key"] for j in load_jobs()}
-        for key in [k for k in state if k not in valid]:
+        for key in [k for k in state if k not in valid and state[k].get("provider") not in PROTECTED_PROVIDERS]:
             p = AUDIO / f"{key}.mp3"
             if p.exists() and sha1(p.read_bytes()) == state[key].get("file_sha1"):
                 p.unlink()

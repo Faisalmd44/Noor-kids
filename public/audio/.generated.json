@@ -1841,200 +1841,178 @@
   "render_hash": "c19e8ea47741cdb7b15d84491151db69abb35e29"
  },
  "surahs/asr/01": {
-  "file_sha1": "1e6938724a51cc71b9cdd1360a2fb90104a7a4d3",
-  "voice": "ar-SA-ZariyahNeural",
-  "provider": "edge",
-  "text_hash": "0ac67c3ba1afb3f904843568632e8be46223b30a",
-  "render_hash": "39bb93b467ac8af7b7ffdea0fda10dc5ed1e2d44"
+  "provider": "qari",
+  "reciter": "Husary_Muallim_128kbps",
+  "source": "https://everyayah.com/data/Husary_Muallim_128kbps/103001.mp3",
+  "file_sha1": "b396bc67d4676e988da16184a2f8a3eb07c351bb"
  },
  "surahs/asr/02": {
-  "file_sha1": "d578e83a96ddcc3ef9a98813d4e64ca08646f53d",
-  "voice": "ar-SA-ZariyahNeural",
-  "provider": "edge",
-  "text_hash": "05eedf39d8ccd6bf04ff102496d27ca433772fbb",
-  "render_hash": "39bb93b467ac8af7b7ffdea0fda10dc5ed1e2d44"
+  "provider": "qari",
+  "reciter": "Husary_Muallim_128kbps",
+  "source": "https://everyayah.com/data/Husary_Muallim_128kbps/103002.mp3",
+  "file_sha1": "e6290842ef56ffeafbe0343ab0d762658c3bc441"
  },
  "surahs/asr/03": {
-  "file_sha1": "82a88c18270f089850b6e1a328d6b72b52a4f044",
-  "voice": "ar-SA-ZariyahNeural",
-  "provider": "edge",
-  "text_hash": "b8346ff4768a0eb93c5eec9b25d221dbb63b95ad",
-  "render_hash": "39bb93b467ac8af7b7ffdea0fda10dc5ed1e2d44"
+  "provider": "qari",
+  "reciter": "Husary_Muallim_128kbps",
+  "source": "https://everyayah.com/data/Husary_Muallim_128kbps/103003.mp3",
+  "file_sha1": "7e35b9e610dd0a413915dbce94044cf5fe9b9c03"
  },
  "surahs/falaq/01": {
-  "file_sha1": "e689685be301faa8f9b39fe7fa1517a3092f59cb",
-  "voice": "ar-SA-ZariyahNeural",
-  "provider": "edge",
-  "text_hash": "02781fbe76f49aec3e594001a6c63d4186bd3a7f",
-  "render_hash": "39bb93b467ac8af7b7ffdea0fda10dc5ed1e2d44"
+  "provider": "qari",
+  "reciter": "Husary_Muallim_128kbps",
+  "source": "https://everyayah.com/data/Husary_Muallim_128kbps/113001.mp3",
+  "file_sha1": "24bbce7864bbd45d023c287c22c2ab3a293bc321"
  },
  "surahs/falaq/02": {
-  "file_sha1": "03ff868c1908202db00d22cd6b5f3b78286cd1ff",
-  "voice": "ar-SA-ZariyahNeural",
-  "provider": "edge",
-  "text_hash": "735d9bfd952ef5bae4fbada5ca3ed16f23c59c53",
-  "render_hash": "39bb93b467ac8af7b7ffdea0fda10dc5ed1e2d44"
+  "provider": "qari",
+  "reciter": "Husary_Muallim_128kbps",
+  "source": "https://everyayah.com/data/Husary_Muallim_128kbps/113002.mp3",
+  "file_sha1": "89901eae93fbcdb0880f84e414bab3ff1f43b7b5"
  },
  "surahs/falaq/03": {
-  "file_sha1": "f35d1230e7d373eba25decb3f7cbabbbbf4445dd",
-  "voice": "ar-SA-ZariyahNeural",
-  "provider": "edge",
-  "text_hash": "465ff03dccee90ea629ad0f48c70d9b12cc72a7a",
-  "render_hash": "39bb93b467ac8af7b7ffdea0fda10dc5ed1e2d44"
+  "provider": "qari",
+  "reciter": "Husary_Muallim_128kbps",
+  "source": "https://everyayah.com/data/Husary_Muallim_128kbps/113003.mp3",
+  "file_sha1": "5f787717cd4f99b470474db27326c4e9aa9d280e"
  },
  "surahs/falaq/04": {
-  "file_sha1": "1873f9aff1f4552173858213b7a512d427a38c9d",
-  "voice": "ar-SA-ZariyahNeural",
-  "provider": "edge",
-  "text_hash": "c5b345821f6a4ace17a818586bb61378a74c06c2",
-  "render_hash": "39bb93b467ac8af7b7ffdea0fda10dc5ed1e2d44"
+  "provider": "qari",
+  "reciter": "Husary_Muallim_128kbps",
+  "source": "https://everyayah.com/data/Husary_Muallim_128kbps/113004.mp3",
+  "file_sha1": "78a06c0eb0af5e762f1df9df9dc7e6820bace76f"
  },
  "surahs/falaq/05": {
-  "file_sha1": "35fbd1c0ffd22a0f6c508acbd6ce03a36969d84d",
-  "voice": "ar-SA-ZariyahNeural",
-  "provider": "edge",
-  "text_hash": "4a237001bd8c49770f58076fc27056a207705064",
-  "render_hash": "39bb93b467ac8af7b7ffdea0fda10dc5ed1e2d44"
+  "provider": "qari",
+  "reciter": "Husary_Muallim_128kbps",
+  "source": "https://everyayah.com/data/Husary_Muallim_128kbps/113005.mp3",
+  "file_sha1": "b863bcaf8a8361881380254e1ba641c3669b9dd2"
  },
  "surahs/fatiha/01": {
-  "file_sha1": "9d447c28dd86dca80f17943b27926ce5a776760b",
-  "voice": "ar-SA-ZariyahNeural",
-  "provider": "edge",
-  "text_hash": "2cd8e7fd2c5f5b96243725a93e39675fb931ace8",
-  "render_hash": "39bb93b467ac8af7b7ffdea0fda10dc5ed1e2d44"
+  "provider": "qari",
+  "reciter": "Husary_Muallim_128kbps",
+  "source": "https://everyayah.com/data/Husary_Muallim_128kbps/001001.mp3",
+  "file_sha1": "a9375164d64d5a2a9591e12d309d7a11a5592183"
  },
  "surahs/fatiha/02": {
-  "file_sha1": "760c96c42b88c5633facc71eb079059a15e7ec59",
-  "voice": "ar-SA-ZariyahNeural",
-  "provider": "edge",
-  "text_hash": "eec3a899d6c6ce1d8eb6b6a4afc6540756322fc0",
-  "render_hash": "39bb93b467ac8af7b7ffdea0fda10dc5ed1e2d44"
+  "provider": "qari",
+  "reciter": "Husary_Muallim_128kbps",
+  "source": "https://everyayah.com/data/Husary_Muallim_128kbps/001002.mp3",
+  "file_sha1": "35d6ab9cb449344ff2bce15b6bda6b6629ab5b71"
  },
  "surahs/fatiha/03": {
-  "file_sha1": "c6975d5e09d019c22993a652b79a51ad7ff6d213",
-  "voice": "ar-SA-ZariyahNeural",
-  "provider": "edge",
-  "text_hash": "fbad4a408f496bb6aad733de3379379960cc3385",
-  "render_hash": "39bb93b467ac8af7b7ffdea0fda10dc5ed1e2d44"
+  "provider": "qari",
+  "reciter": "Husary_Muallim_128kbps",
+  "source": "https://everyayah.com/data/Husary_Muallim_128kbps/001003.mp3",
+  "file_sha1": "a060647085beee393140b55a9fda8ab548d07cc4"
  },
  "surahs/fatiha/04": {
-  "file_sha1": "ff20d9d7f920ab3d9ccb5a8facc302423e5a399e",
-  "voice": "ar-SA-ZariyahNeural",
-  "provider": "edge",
-  "text_hash": "6fc45d1258fb43d49e363ec16d582ff58dc1e3bf",
-  "render_hash": "39bb93b467ac8af7b7ffdea0fda10dc5ed1e2d44"
+  "provider": "qari",
+  "reciter": "Husary_Muallim_128kbps",
+  "source": "https://everyayah.com/data/Husary_Muallim_128kbps/001004.mp3",
+  "file_sha1": "c88a1721a1903516afb92b19700600183fd7e961"
  },
  "surahs/fatiha/05": {
-  "file_sha1": "8f4404d011864064378837e2db6c29e4407471a4",
-  "voice": "ar-SA-ZariyahNeural",
-  "provider": "edge",
-  "text_hash": "e5dde88f6af0225f659bf376e4c6d3d77a340fe8",
-  "render_hash": "39bb93b467ac8af7b7ffdea0fda10dc5ed1e2d44"
+  "provider": "qari",
+  "reciter": "Husary_Muallim_128kbps",
+  "source": "https://everyayah.com/data/Husary_Muallim_128kbps/001005.mp3",
+  "file_sha1": "39e0df015b0b0d3983625339ffd3a1ee3c349c94"
  },
  "surahs/fatiha/06": {
-  "file_sha1": "fbd90b58c241f48e5f62ab635eecfa309a0bcb21",
-  "voice": "ar-SA-ZariyahNeural",
-  "provider": "edge",
-  "text_hash": "aaf37355db4d68a422a6f9f9e3c60298dc995629",
-  "render_hash": "39bb93b467ac8af7b7ffdea0fda10dc5ed1e2d44"
+  "provider": "qari",
+  "reciter": "Husary_Muallim_128kbps",
+  "source": "https://everyayah.com/data/Husary_Muallim_128kbps/001006.mp3",
+  "file_sha1": "e19c073c6d8954bc70f633deff36254ac7f7f7ef"
  },
  "surahs/fatiha/07": {
-  "file_sha1": "7c537c990e2ff8faf60e5f2ade7ebf0a77baf8ea",
-  "voice": "ar-SA-ZariyahNeural",
-  "provider": "edge",
-  "text_hash": "e33ff910aa204011033cfc2f584c7ba850ff6de8",
-  "render_hash": "39bb93b467ac8af7b7ffdea0fda10dc5ed1e2d44"
+  "provider": "qari",
+  "reciter": "Husary_Muallim_128kbps",
+  "source": "https://everyayah.com/data/Husary_Muallim_128kbps/001007.mp3",
+  "file_sha1": "34996688c3b887f5869c82db848f7c4c4de53e7f"
  },
  "surahs/ikhlas/01": {
-  "file_sha1": "394d4f97eb39bca73bd24354fe87a310cff1c242",
-  "voice": "ar-SA-ZariyahNeural",
-  "provider": "edge",
-  "text_hash": "dfc705236329a4b8ad115532710a51b02b0171f9",
-  "render_hash": "39bb93b467ac8af7b7ffdea0fda10dc5ed1e2d44"
+  "provider": "qari",
+  "reciter": "Husary_Muallim_128kbps",
+  "source": "https://everyayah.com/data/Husary_Muallim_128kbps/112001.mp3",
+  "file_sha1": "ba8f9d4026e9d3e651e4de675e243f92636a8bf6"
  },
  "surahs/ikhlas/02": {
-  "file_sha1": "9f11a1e5e44178c39570e4708a0b207fa0e02038",
-  "voice": "ar-SA-ZariyahNeural",
-  "provider": "edge",
-  "text_hash": "245546cc1707ef28c042f0ffa8afc58131079ed2",
-  "render_hash": "39bb93b467ac8af7b7ffdea0fda10dc5ed1e2d44"
+  "provider": "qari",
+  "reciter": "Husary_Muallim_128kbps",
+  "source": "https://everyayah.com/data/Husary_Muallim_128kbps/112002.mp3",
+  "file_sha1": "cdc884a73254efd4ec17aed7cc355fb89c23a199"
  },
  "surahs/ikhlas/03": {
-  "file_sha1": "aef963a8aaf293f1f363845cddffcadd11e89363",
-  "voice": "ar-SA-ZariyahNeural",
-  "provider": "edge",
-  "text_hash": "3fcc53fe0a9e01ab6f36d63bef30b8565ae8128b",
-  "render_hash": "39bb93b467ac8af7b7ffdea0fda10dc5ed1e2d44"
+  "provider": "qari",
+  "reciter": "Husary_Muallim_128kbps",
+  "source": "https://everyayah.com/data/Husary_Muallim_128kbps/112003.mp3",
+  "file_sha1": "ca5ea8291e135526ce7b353074300527e4416445"
  },
  "surahs/ikhlas/04": {
-  "file_sha1": "02b10890b5a9fc53d78992b1483d414ab4c6cafd",
-  "voice": "ar-SA-ZariyahNeural",
-  "provider": "edge",
-  "text_hash": "d79447d9f48b20cc28985fe5eae396e4e5e8fc05",
-  "render_hash": "39bb93b467ac8af7b7ffdea0fda10dc5ed1e2d44"
+  "provider": "qari",
+  "reciter": "Husary_Muallim_128kbps",
+  "source": "https://everyayah.com/data/Husary_Muallim_128kbps/112004.mp3",
+  "file_sha1": "455af1b5e780f4d6d3604316978692e046ef3d1f"
  },
  "surahs/kafirun/01": {
-  "file_sha1": "52189b2d9e14b71b55cf5c732396b6194f9c195f",
-  "voice": "ar-SA-ZariyahNeural",
-  "provider": "edge",
-  "text_hash": "4f0e66750e0aa5f03434b42aca3fb5644baafe88",
-  "render_hash": "39bb93b467ac8af7b7ffdea0fda10dc5ed1e2d44"
+  "provider": "qari",
+  "reciter": "Husary_Muallim_128kbps",
+  "source": "https://everyayah.com/data/Husary_Muallim_128kbps/109001.mp3",
+  "file_sha1": "54f160bf5753971433bfd62392cd2d4f28d2db23"
  },
  "surahs/kafirun/02": {
-  "file_sha1": "f857428ee512469901b48922b26c948171ff4d4c",
-  "voice": "ar-SA-ZariyahNeural",
-  "provider": "edge",
-  "text_hash": "cdb2459f1fe81c4b4f954feb7c20df9be26cfad9",
-  "render_hash": "39bb93b467ac8af7b7ffdea0fda10dc5ed1e2d44"
+  "provider": "qari",
+  "reciter": "Husary_Muallim_128kbps",
+  "source": "https://everyayah.com/data/Husary_Muallim_128kbps/109002.mp3",
+  "file_sha1": "e5249aa64ad6b58b0bf17406269bb8a146c4369d"
  },
  "surahs/kafirun/03": {
-  "file_sha1": "570efae7d7fd08d016594b5fc7f8c1d274df7761",
-  "voice": "ar-SA-ZariyahNeural",
-  "provider": "edge",
-  "text_hash": "883ce55fb6ece66947b8bd95c01ee77482faa671",
-  "render_hash": "39bb93b467ac8af7b7ffdea0fda10dc5ed1e2d44"
+  "provider": "qari",
+  "reciter": "Husary_Muallim_128kbps",
+  "source": "https://everyayah.com/data/Husary_Muallim_128kbps/109003.mp3",
+  "file_sha1": "b5b3ec645b5fdbb08316e95685ef854049e7a7a3"
  },
  "surahs/kafirun/04": {
-  "file_sha1": "78a1a9eded1cade8758d475353e62a4c74dd5322",
-  "voice": "ar-SA-ZariyahNeural",
-  "provider": "edge",
-  "text_hash": "84d5a7863510512885857eff2682e26ac04cab29",
-  "render_hash": "39bb93b467ac8af7b7ffdea0fda10dc5ed1e2d44"
+  "provider": "qari",
+  "reciter": "Husary_Muallim_128kbps",
+  "source": "https://everyayah.com/data/Husary_Muallim_128kbps/109004.mp3",
+  "file_sha1": "d3ef9fd4f84019a73ea4e591282d7ac18be22cc5"
  },
  "surahs/kafirun/05": {
-  "file_sha1": "eb1122adeb5b921d7f64833e6b910cb8cfae63eb",
-  "voice": "ar-SA-ZariyahNeural",
-  "provider": "edge",
-  "text_hash": "883ce55fb6ece66947b8bd95c01ee77482faa671",
-  "render_hash": "39bb93b467ac8af7b7ffdea0fda10dc5ed1e2d44"
+  "provider": "qari",
+  "reciter": "Husary_Muallim_128kbps",
+  "source": "https://everyayah.com/data/Husary_Muallim_128kbps/109005.mp3",
+  "file_sha1": "85f37fc1855a51aa6636b45db0dc709d60aee4ae"
  },
  "surahs/kafirun/06": {
-  "file_sha1": "7bf032d3a65679b4977ab68193c0eea5260a23f2",
-  "voice": "ar-SA-ZariyahNeural",
-  "provider": "edge",
-  "text_hash": "2c6535736cc968fcd5bbd2bef7e10102d141cada",
-  "render_hash": "39bb93b467ac8af7b7ffdea0fda10dc5ed1e2d44"
+  "provider": "qari",
+  "reciter": "Husary_Muallim_128kbps",
+  "source": "https://everyayah.com/data/Husary_Muallim_128kbps/109006.mp3",
+  "file_sha1": "5826d9cacb936bb82fe84a05aa12c4aeac8cac3a"
  },
  "surahs/kawthar/01": {
-  "file_sha1": "b9811b0505f6749257bcf47a358f0ffbdd8be723",
-  "voice": "ar-SA-ZariyahNeural",
-  "provider": "edge",
-  "text_hash": "3b36e89de5d26b157fbff6b38902eee704930d07",
-  "render_hash": "39bb93b467ac8af7b7ffdea0fda10dc5ed1e2d44"
+  "provider": "qari",
+  "reciter": "Husary_Muallim_128kbps",
+  "source": "https://everyayah.com/data/Husary_Muallim_128kbps/108001.mp3",
+  "file_sha1": "5435eb6a4ed7917fdb902f793b547a52b574e305"
  },
  "surahs/kawthar/02": {
-  "file_sha1": "440c1550812a116f5bd1078617a46686a732dfb7",
-  "voice": "ar-SA-ZariyahNeural",
-  "provider": "edge",
-  "text_hash": "ca873d089c76e497b8ed90b365560fcc2f176925",
-  "render_hash": "39bb93b467ac8af7b7ffdea0fda10dc5ed1e2d44"
+  "provider": "qari",
+  "reciter": "Husary_Muallim_128kbps",
+  "source": "https://everyayah.com/data/Husary_Muallim_128kbps/108002.mp3",
+  "file_sha1": "dabd45e658f1968cc9ce6fe354533cf28b65be8f"
  },
  "surahs/kawthar/03": {
-  "file_sha1": "efd47d1c966655ed24833be6a7079814c6622e81",
-  "voice": "ar-SA-ZariyahNeural",
-  "provider": "edge",
-  "text_hash": "c14d88a909dd12e425b5ed15405069747cfcc077",
-  "render_hash": "39bb93b467ac8af7b7ffdea0fda10dc5ed1e2d44"
+  "provider": "qari",
+  "reciter": "Husary_Muallim_128kbps",
+  "source": "https://everyayah.com/data/Husary_Muallim_128kbps/108003.mp3",
+  "file_sha1": "9a5a2107ee3dc7f7b084a549afb3f4c617d43639"
+ },
+ "surahs/kursi": {
+  "provider": "qari",
+  "reciter": "Husary_Muallim_128kbps",
+  "source": "https://everyayah.com/data/Husary_Muallim_128kbps/002255.mp3",
+  "file_sha1": "7d32db172be669298c97e0f2ac5b0c4710c86050"
  },
  "surahs/kursi/01": {
   "file_sha1": "bd28ce601bd02641008d346eac994d78ce65ab9e",
@@ -2100,66 +2078,57 @@
   "render_hash": "39bb93b467ac8af7b7ffdea0fda10dc5ed1e2d44"
  },
  "surahs/nas/01": {
-  "file_sha1": "e80368cf20988175887bee0a6a83e5f43f7bc3a0",
-  "voice": "ar-SA-ZariyahNeural",
-  "provider": "edge",
-  "text_hash": "69e7227af10b1729fac886a0532fc6870d9967d5",
-  "render_hash": "39bb93b467ac8af7b7ffdea0fda10dc5ed1e2d44"
+  "provider": "qari",
+  "reciter": "Husary_Muallim_128kbps",
+  "source": "https://everyayah.com/data/Husary_Muallim_128kbps/114001.mp3",
+  "file_sha1": "371a60a87424e21f4f4b638fac1d70f485653ccc"
  },
  "surahs/nas/02": {
-  "file_sha1": "a6968b7c1167ed224e8946a9001c3b8c3253767c",
-  "voice": "ar-SA-ZariyahNeural",
-  "provider": "edge",
-  "text_hash": "ba04225c59036623d3a1ccd3ccd02852db477c85",
-  "render_hash": "39bb93b467ac8af7b7ffdea0fda10dc5ed1e2d44"
+  "provider": "qari",
+  "reciter": "Husary_Muallim_128kbps",
+  "source": "https://everyayah.com/data/Husary_Muallim_128kbps/114002.mp3",
+  "file_sha1": "17ac2a95993f3c5c915afaf70b4bdee0528ad0f6"
  },
  "surahs/nas/03": {
-  "file_sha1": "56bc4837da22938e5e920ef926f35a7d895b48a4",
-  "voice": "ar-SA-ZariyahNeural",
-  "provider": "edge",
-  "text_hash": "91aa3a84758cd38e7c9baea5d221564e3cee389b",
-  "render_hash": "39bb93b467ac8af7b7ffdea0fda10dc5ed1e2d44"
+  "provider": "qari",
+  "reciter": "Husary_Muallim_128kbps",
+  "source": "https://everyayah.com/data/Husary_Muallim_128kbps/114003.mp3",
+  "file_sha1": "59e22cf50e504aa3e1060e11996f0525490928e1"
  },
  "surahs/nas/04": {
-  "file_sha1": "6064562600d7d62315d0cd84dcb30332d5e9e66f",
-  "voice": "ar-SA-ZariyahNeural",
-  "provider": "edge",
-  "text_hash": "fd5da57bf73e44faf8700e49d44eda763679619c",
-  "render_hash": "39bb93b467ac8af7b7ffdea0fda10dc5ed1e2d44"
+  "provider": "qari",
+  "reciter": "Husary_Muallim_128kbps",
+  "source": "https://everyayah.com/data/Husary_Muallim_128kbps/114004.mp3",
+  "file_sha1": "c09701691c0f8668688d5550fbd8928424bccb3d"
  },
  "surahs/nas/05": {
-  "file_sha1": "f77015572cbb81b3259e04fda36eb9b25ad34a4a",
-  "voice": "ar-SA-ZariyahNeural",
-  "provider": "edge",
-  "text_hash": "88d2bae88e2f086316ba67c3dd738678f1f2e665",
-  "render_hash": "39bb93b467ac8af7b7ffdea0fda10dc5ed1e2d44"
+  "provider": "qari",
+  "reciter": "Husary_Muallim_128kbps",
+  "source": "https://everyayah.com/data/Husary_Muallim_128kbps/114005.mp3",
+  "file_sha1": "2ab02b1bc2173b96f3316ed0a326939a699e1c5a"
  },
  "surahs/nas/06": {
-  "file_sha1": "913fbbcbe31bbf91e87378aee40175b0d37dd7f6",
-  "voice": "ar-SA-ZariyahNeural",
-  "provider": "edge",
-  "text_hash": "db96ded06891f037fc1a23d7f22759d99ebc9aa9",
-  "render_hash": "39bb93b467ac8af7b7ffdea0fda10dc5ed1e2d44"
+  "provider": "qari",
+  "reciter": "Husary_Muallim_128kbps",
+  "source": "https://everyayah.com/data/Husary_Muallim_128kbps/114006.mp3",
+  "file_sha1": "cf02377d1ab0a2bce023504558eca6aaa3b3c22f"
  },
  "surahs/nasr/01": {
-  "file_sha1": "19525c72869cefae82ee776be415c695d33a76f8",
-  "voice": "ar-SA-ZariyahNeural",
-  "provider": "edge",
-  "text_hash": "3fa593293c77bc02c2e1e0d43e9e3a08eddf36e8",
-  "render_hash": "39bb93b467ac8af7b7ffdea0fda10dc5ed1e2d44"
+  "provider": "qari",
+  "reciter": "Husary_Muallim_128kbps",
+  "source": "https://everyayah.com/data/Husary_Muallim_128kbps/110001.mp3",
+  "file_sha1": "f398b2de6b15d6ae60b8e540f46ff6195bf48559"
  },
  "surahs/nasr/02": {
-  "file_sha1": "befca1bd658fa4ec313380795a67cd92c03d3fe7",
-  "voice": "ar-SA-ZariyahNeural",
-  "provider": "edge",
-  "text_hash": "dd3fc8617e20561b6111e0c82814604d01c9d3a7",
-  "render_hash": "39bb93b467ac8af7b7ffdea0fda10dc5ed1e2d44"
+  "provider": "qari",
+  "reciter": "Husary_Muallim_128kbps",
+  "source": "https://everyayah.com/data/Husary_Muallim_128kbps/110002.mp3",
+  "file_sha1": "faad40915b782d76642048100235ad76466336c0"
  },
  "surahs/nasr/03": {
-  "file_sha1": "fd5635b596f7578ebecc2ea0d69de09c7a3f8774",
-  "voice": "ar-SA-ZariyahNeural",
-  "provider": "edge",
-  "text_hash": "f02a532fb4e60001d34891ae837a7b679c00a4f0",
-  "render_hash": "39bb93b467ac8af7b7ffdea0fda10dc5ed1e2d44"
+  "provider": "qari",
+  "reciter": "Husary_Muallim_128kbps",
+  "source": "https://everyayah.com/data/Husary_Muallim_128kbps/110003.mp3",
+  "file_sha1": "52d5ee67fa3611f6709a8883d4c782f82f739a15"
  }
 }
