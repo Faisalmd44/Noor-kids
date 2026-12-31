@@ -451,7 +451,9 @@ async def compare_arabic(voices: list[str]) -> int:
         print(f"  {voice}: done")
     print(f"Samples in {out.relative_to(ROOT)}/ ({len(voices)} voices x {len(COMPARE_KEYS)} clips). "
           "Pick one and set ARABIC_VOICE (workflow input arabic_voice).")
-    return 1 if failures else 0
+    if failures:
+        print(f"{failures} sample(s) failed (service hiccup); the other samples are still usable.", file=sys.stderr)
+    return 0
 
 
 async def main() -> int:

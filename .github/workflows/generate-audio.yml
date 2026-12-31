@@ -69,7 +69,7 @@ jobs:
         if: ${{ inputs.compare_arabic }}
         run: python scripts/generate_audio.py --compare-arabic
       - uses: actions/upload-artifact@v7
-        if: ${{ inputs.compare_arabic }}
+        if: ${{ always() && inputs.compare_arabic }}
         with:
           name: arabic-voice-samples
           path: audio-samples
