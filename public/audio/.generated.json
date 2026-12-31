@@ -1,0 +1,1547 @@
+{
+ "buddy/en/alhamdulillah": {
+  "hash": "8096bb5637a7eb32363e69c33a2f2cce64897d48",
+  "file_sha1": "8d774dec44017cd8f726a045946972509a7f6497",
+  "voice": "en-IN-NeerjaNeural"
+ },
+ "buddy/en/lets-learn": {
+  "hash": "bb71975334e3d726f46377fde05e175c4319ae70",
+  "file_sha1": "99f885009ff9f2e94752734152481ffc37c8a29e",
+  "voice": "en-IN-NeerjaNeural"
+ },
+ "buddy/en/salam": {
+  "hash": "f7f70430f172a3097ff988a5976fed8c1b69ff14",
+  "file_sha1": "d594110186bc74f9da92ebd8ea1714d6ac7ceb00",
+  "voice": "en-IN-NeerjaNeural"
+ },
+ "buddy/en/shabash": {
+  "hash": "f5553c8c76f35473195fb216fae414a3848549f4",
+  "file_sha1": "f75dabd4eeb0982eda7fda00bae0cb47e5c3e86f",
+  "voice": "en-IN-NeerjaNeural"
+ },
+ "buddy/en/subhanallah": {
+  "hash": "014a581862f505fbb642a5b845560e199239bad6",
+  "file_sha1": "4f382f833de17c6f115bc54cefb2fce0871fc85d",
+  "voice": "en-IN-NeerjaNeural"
+ },
+ "buddy/en/try-again": {
+  "hash": "9febf6a5661a00fcce31302fe72519fdb98835ea",
+  "file_sha1": "65e1087584f21871b7926cfec3ca292e13eae1e3",
+  "voice": "en-IN-NeerjaNeural"
+ },
+ "buddy/hi/alhamdulillah": {
+  "hash": "33cd08c7ec169b7cac992c120986706d8a105dbd",
+  "file_sha1": "047d3d8ccd450d5b9b69376db196d4c946e021bd",
+  "voice": "hi-IN-SwaraNeural"
+ },
+ "buddy/hi/lets-learn": {
+  "hash": "24c7043fd9d72fb7094e43ceb0e6da80457229e6",
+  "file_sha1": "fd933a08ed0d6e4c8768a1424d3658398a696d07",
+  "voice": "hi-IN-SwaraNeural"
+ },
+ "buddy/hi/salam": {
+  "hash": "4e6ad510b3f2bea3e6a53e8c98c63a52f4f9c2ab",
+  "file_sha1": "b5bc5b5ff6a28352e6665fc091c09bf2aad09b53",
+  "voice": "hi-IN-SwaraNeural"
+ },
+ "buddy/hi/shabash": {
+  "hash": "c568a490e80ef17c3af8c209d8b55db4f8cdda76",
+  "file_sha1": "dfbc50e59a643a4fd3732011b29ccc429ea0f654",
+  "voice": "hi-IN-SwaraNeural"
+ },
+ "buddy/hi/subhanallah": {
+  "hash": "731c99470a66e136cbb628d494812f7847746ef1",
+  "file_sha1": "40b75cc997dda68d3770f1642ebd8275bab4ece7",
+  "voice": "hi-IN-SwaraNeural"
+ },
+ "buddy/hi/try-again": {
+  "hash": "8efd0ecc9b6eff40849f1172dcaef63a6b6a7b75",
+  "file_sha1": "963b4ababdf1bf0fb63eafbc25ecd4152f0ac25f",
+  "voice": "hi-IN-SwaraNeural"
+ },
+ "buddy/ur/alhamdulillah": {
+  "hash": "e01787238ba34d8a623e464fb2e6548a5d369bcc",
+  "file_sha1": "72e875aef2cd1bae86535f742c40cec6ef74230f",
+  "voice": "ur-PK-UzmaNeural"
+ },
+ "buddy/ur/lets-learn": {
+  "hash": "beb2e4a8c52e807f04f7f99b54d301eb7e150d14",
+  "file_sha1": "610b9175996872ecf095758306d77ed48b3ac79d",
+  "voice": "ur-PK-UzmaNeural"
+ },
+ "buddy/ur/salam": {
+  "hash": "98dc1f2aa4b6c3f64ec024f74cedf7550a352484",
+  "file_sha1": "1a5a8b915981646b8e12ac80031e18638a4d17fb",
+  "voice": "ur-PK-UzmaNeural"
+ },
+ "buddy/ur/shabash": {
+  "hash": "9684f7e195ee7683e907dc20242bae9486ca7a05",
+  "file_sha1": "85674d085b3a54d4887cab788b28c15ecc5d5bce",
+  "voice": "ur-PK-UzmaNeural"
+ },
+ "buddy/ur/subhanallah": {
+  "hash": "b2627300f2a3a95c0501211ece418658cc1a25e3",
+  "file_sha1": "c7c1c5274185cb4d84506ba87ff25064e166dbdd",
+  "voice": "ur-PK-UzmaNeural"
+ },
+ "buddy/ur/try-again": {
+  "hash": "f971b179abc3c30939e335e19405abd20d3c1650",
+  "file_sha1": "388549f4ecb418e5096ab742ebba3c67ab42655c",
+  "voice": "ur-PK-UzmaNeural"
+ },
+ "duas/after-eating": {
+  "hash": "a7c09a049fd0acfb0bab1694b29974557740537e",
+  "file_sha1": "8945b73d170e3e9d523ef6b880993c71bddfc088",
+  "voice": "ar-SA-ZariyahNeural"
+ },
+ "duas/after-sneezing": {
+  "hash": "0e540f8c89a544c2146b6da5e1ec84f24f1051f8",
+  "file_sha1": "0a50245b6fe81989c1c0f4daa4ff437f39f2935e",
+  "voice": "ar-SA-ZariyahNeural"
+ },
+ "duas/before-eating": {
+  "hash": "78ffb861df83f327fd30a7a1f8bc5a2aad38748d",
+  "file_sha1": "495ce7ad757177fcce3d672fc43b73fb66b1f507",
+  "voice": "ar-SA-ZariyahNeural"
+ },
+ "duas/entering-masjid": {
+  "hash": "fa8f694ec9d7d736b36fd263df837f5f22825c70",
+  "file_sha1": "a8b1ae3709555ec01fed7fb04813aecd1a9116b6",
+  "voice": "ar-SA-ZariyahNeural"
+ },
+ "duas/entering-washroom": {
+  "hash": "895bb789b87a1f6c981fcde664b3073aa5fd97e0",
+  "file_sha1": "b09e2a6bb746c20f6ccb0a2302e9fde67627b5cb",
+  "voice": "ar-SA-ZariyahNeural"
+ },
+ "duas/for-parents": {
+  "hash": "95487297d861f9631bb5134fc18b431adbf142dd",
+  "file_sha1": "b10285c8d129fe9949e3e4e05224b85ee215b304",
+  "voice": "ar-SA-ZariyahNeural"
+ },
+ "duas/leaving-home": {
+  "hash": "f66351135faf794b042303985540d8a5c38814a4",
+  "file_sha1": "e26b55227423401216749f6c93d788ab880d4932",
+  "voice": "ar-SA-ZariyahNeural"
+ },
+ "duas/leaving-washroom": {
+  "hash": "ec71bd4dc1bf940fb017f853f8ca912460f1ca4e",
+  "file_sha1": "8a46bf983fedf35bc22c6a210021377825416a06",
+  "voice": "ar-SA-ZariyahNeural"
+ },
+ "duas/meaning/en/after-eating": {
+  "hash": "b1397c0d7241764003763918d2dfea1b14bb268d",
+  "file_sha1": "d1139c53e87ddd93b8d88d6b56d614694af9b3ec",
+  "voice": "en-IN-NeerjaNeural"
+ },
+ "duas/meaning/en/after-sneezing": {
+  "hash": "2a9900182037e33ec5964b7eefd8ec82cc45b573",
+  "file_sha1": "59d3b6a5c6243a988af3b819d56ddd0fcfde85aa",
+  "voice": "en-IN-NeerjaNeural"
+ },
+ "duas/meaning/en/before-eating": {
+  "hash": "e59e67524d73b89dbd36db8c2bdcba0a3c1c3267",
+  "file_sha1": "0acb9ac4bbcaca309c9a56631b5bed4653e4bdf9",
+  "voice": "en-IN-NeerjaNeural"
+ },
+ "duas/meaning/en/entering-masjid": {
+  "hash": "fd8a2350c86399b150dd19d004bee7ac09cd2f28",
+  "file_sha1": "c05a42af5e6b6a30c46d0d763096f93009768249",
+  "voice": "en-IN-NeerjaNeural"
+ },
+ "duas/meaning/en/entering-washroom": {
+  "hash": "9082bcc25ec5b692ade2af883fadcc4080919f79",
+  "file_sha1": "967169bf1b87e05e3595d718e027c4580e6f4720",
+  "voice": "en-IN-NeerjaNeural"
+ },
+ "duas/meaning/en/for-parents": {
+  "hash": "c8bd6ec7d31598e1c2fc3dd83d122caa9baf2e31",
+  "file_sha1": "ca64633607da5a31a110a593d2fbcbc6251b7691",
+  "voice": "en-IN-NeerjaNeural"
+ },
+ "duas/meaning/en/leaving-home": {
+  "hash": "bc35549756715ef8547d26bb96b15aeb8ebfbc45",
+  "file_sha1": "5500c72cfe4d4ad1a76b24cba3bebaec0c89038a",
+  "voice": "en-IN-NeerjaNeural"
+ },
+ "duas/meaning/en/leaving-washroom": {
+  "hash": "690e384d948e7c16ad34c3826e27b795bdc380c7",
+  "file_sha1": "8e33f4c9a851166c1367dea8801ef2c9425ad8b7",
+  "voice": "en-IN-NeerjaNeural"
+ },
+ "duas/meaning/en/more-knowledge": {
+  "hash": "d935bcaedb24dfaf35602700d7bee975696417b7",
+  "file_sha1": "d78eec6f83105c7f15c225bd920e983c35edb2a3",
+  "voice": "en-IN-NeerjaNeural"
+ },
+ "duas/meaning/en/sleeping": {
+  "hash": "b4320d66419e0be8f3b178973c64ad37ae6329c0",
+  "file_sha1": "03a0553812a728ae7380a066c3fc6a0043afa40a",
+  "voice": "en-IN-NeerjaNeural"
+ },
+ "duas/meaning/en/travelling": {
+  "hash": "d7ee929f769cbc58170be5d27a9887d349a25fa2",
+  "file_sha1": "070bb4c4392eb351c57436f9b59904068bfb572b",
+  "voice": "en-IN-NeerjaNeural"
+ },
+ "duas/meaning/en/waking-up": {
+  "hash": "40a6af5099459f2cdbd4f72b443c6cad3892cee2",
+  "file_sha1": "c144c9f7c355fff24aeeffbc0fe007092b647985",
+  "voice": "en-IN-NeerjaNeural"
+ },
+ "duas/meaning/hi/after-eating": {
+  "hash": "298cfee5e04488465e655a6aaebd0e07718b37e4",
+  "file_sha1": "9bbe1caf2406b3cb7caa80a4c6b34ebe6c3b9e7c",
+  "voice": "hi-IN-SwaraNeural"
+ },
+ "duas/meaning/hi/after-sneezing": {
+  "hash": "90772c1d39c6e49900bc83ab57dee0f399f8a445",
+  "file_sha1": "9b90186d97daaf208f995940561728d47209cf4a",
+  "voice": "hi-IN-SwaraNeural"
+ },
+ "duas/meaning/hi/before-eating": {
+  "hash": "ff3313208811dd15cc9c610fcc1618d3a00615c9",
+  "file_sha1": "d19d318414c364386ad41e356dbef9bb397bd394",
+  "voice": "hi-IN-SwaraNeural"
+ },
+ "duas/meaning/hi/entering-masjid": {
+  "hash": "e12bb15399c6bed22264418465f01e890331bcef",
+  "file_sha1": "565ed8e114c1d978fd4081934dc76de43932542a",
+  "voice": "hi-IN-SwaraNeural"
+ },
+ "duas/meaning/hi/entering-washroom": {
+  "hash": "eda2ee25ea283d77ba974e29fda0c4568eda610d",
+  "file_sha1": "f96bdff8c5102550b6808b23fea2fd193bf7399c",
+  "voice": "hi-IN-SwaraNeural"
+ },
+ "duas/meaning/hi/for-parents": {
+  "hash": "d8557ac510ebabc44fe6350c687f3a1278cfaae6",
+  "file_sha1": "3926fe98be66314f440d564574937ff0a2f35861",
+  "voice": "hi-IN-SwaraNeural"
+ },
+ "duas/meaning/hi/leaving-home": {
+  "hash": "a6f7c7ffebbba15739486074bee2794980ab3d40",
+  "file_sha1": "0c19b7c66cfc5b69fa7413768720d61e8077ed8d",
+  "voice": "hi-IN-SwaraNeural"
+ },
+ "duas/meaning/hi/leaving-washroom": {
+  "hash": "1d0b8294ec801d24064f5cff8268be0252422f5f",
+  "file_sha1": "89b609ff55d79de51dba482683f98f89de1d700b",
+  "voice": "hi-IN-SwaraNeural"
+ },
+ "duas/meaning/hi/more-knowledge": {
+  "hash": "c62c9ec89f5f6a254e75443b7b7be12bcfd1cbaa",
+  "file_sha1": "ce221204e5729a2892759bfaa082710de1cca069",
+  "voice": "hi-IN-SwaraNeural"
+ },
+ "duas/meaning/hi/sleeping": {
+  "hash": "08d511e4d9978ec98f11609b3fe26aabe388cafe",
+  "file_sha1": "8748b8bcc08c76974357148ca0215c253df92acf",
+  "voice": "hi-IN-SwaraNeural"
+ },
+ "duas/meaning/hi/travelling": {
+  "hash": "bb33dd12ca8c1d40fd5a6a7cf5d99c605da697f0",
+  "file_sha1": "28263020bb8f2e338480c39a9b3c74ea50bddb37",
+  "voice": "hi-IN-SwaraNeural"
+ },
+ "duas/meaning/hi/waking-up": {
+  "hash": "47423a498430ba2c1491277333f49f305ccc82f0",
+  "file_sha1": "215b4b858bceffb6d3df88186a90f946346b96d8",
+  "voice": "hi-IN-SwaraNeural"
+ },
+ "duas/meaning/ur/after-eating": {
+  "hash": "f9f6de631e068e9d6d96b79a3f8be058a7c31591",
+  "file_sha1": "edc7def7f916d890b9c76ee090d29b0fbedce7b7",
+  "voice": "ur-PK-UzmaNeural"
+ },
+ "duas/meaning/ur/after-sneezing": {
+  "hash": "02ff767c19e83b3979cec254fae5b4d451fbaec9",
+  "file_sha1": "0b4d4da8e6f4288322e964aac53777884016c31c",
+  "voice": "ur-PK-UzmaNeural"
+ },
+ "duas/meaning/ur/before-eating": {
+  "hash": "b24e7e71ee948becf19decd84635d83e0673e173",
+  "file_sha1": "c0d108902f514f7991b02b52ab6273e0223cff7f",
+  "voice": "ur-PK-UzmaNeural"
+ },
+ "duas/meaning/ur/entering-masjid": {
+  "hash": "624fbf166b54f2a7464e658793cdf365517153b4",
+  "file_sha1": "0f9c87fa711a2add0e320198581aa7306e792579",
+  "voice": "ur-PK-UzmaNeural"
+ },
+ "duas/meaning/ur/entering-washroom": {
+  "hash": "680ca894eaa22fa9f10297d92869bd35b8cd881b",
+  "file_sha1": "462f46db0f90f41bac30258566233750722c0d7b",
+  "voice": "ur-PK-UzmaNeural"
+ },
+ "duas/meaning/ur/for-parents": {
+  "hash": "0ee6821ad245126d94415c2b647ac1397bd46cde",
+  "file_sha1": "9f4ee2605336313f23752edf2309d4109882597d",
+  "voice": "ur-PK-UzmaNeural"
+ },
+ "duas/meaning/ur/leaving-home": {
+  "hash": "b066cc9855b0d4a62794a9e7f2e5a7b2396cc080",
+  "file_sha1": "8c10b01aa293e1549d61c85d52b8683cb86f34b7",
+  "voice": "ur-PK-UzmaNeural"
+ },
+ "duas/meaning/ur/leaving-washroom": {
+  "hash": "79fad72235e61c4aa3e9c220a8cf25697b77800d",
+  "file_sha1": "de280e5ed4ecf2b2b7f777f15524e9b7c1d94a74",
+  "voice": "ur-PK-UzmaNeural"
+ },
+ "duas/meaning/ur/more-knowledge": {
+  "hash": "f494b0acbc16bcd015ea58e56ec122d0f5632c03",
+  "file_sha1": "545f6e6a12b33da16cca331f9f76972e5a26a5d4",
+  "voice": "ur-PK-UzmaNeural"
+ },
+ "duas/meaning/ur/sleeping": {
+  "hash": "96eff39e6d17eac893aacf48d100365fbce1889a",
+  "file_sha1": "b008e531bafcd784974cd8f3fae0a7c7262d62a3",
+  "voice": "ur-PK-UzmaNeural"
+ },
+ "duas/meaning/ur/travelling": {
+  "hash": "37b7766efa4b71bf5ec1fa48d2a908eaee7d0500",
+  "file_sha1": "d60d93fe36a5f24ee7207b8b8077c12605836cda",
+  "voice": "ur-PK-UzmaNeural"
+ },
+ "duas/meaning/ur/waking-up": {
+  "hash": "0c52bb68ddf42970ccbb1b7ff08371b516853a0a",
+  "file_sha1": "10a4b8afcee618d79d3c2777bfd6764f9a2e1b4d",
+  "voice": "ur-PK-UzmaNeural"
+ },
+ "duas/more-knowledge": {
+  "hash": "fc91414a52cf40d187ad8bf7e9c63bfea6f2c0b3",
+  "file_sha1": "a91056fbd14a7c62ec0bedb50bad8c5bf96b2061",
+  "voice": "ar-SA-ZariyahNeural"
+ },
+ "duas/sleeping": {
+  "hash": "e176fcc7ec2387b8f31f93b1f61c33408268c244",
+  "file_sha1": "fc6006f88281147234b8cf4f4e15608527f97611",
+  "voice": "ar-SA-ZariyahNeural"
+ },
+ "duas/travelling": {
+  "hash": "16af4dee7da879dfa41acdb63c1a85dd065b807d",
+  "file_sha1": "488c39db7c13557c9363d7407d8488ccb64fa98c",
+  "voice": "ar-SA-ZariyahNeural"
+ },
+ "duas/waking-up": {
+  "hash": "6826abd09b13f94cea70350ca6cc823cd7cc69af",
+  "file_sha1": "9a19c3eea170a07d90ca66194342b4f31a80b095",
+  "voice": "ar-SA-ZariyahNeural"
+ },
+ "letters/ain": {
+  "hash": "23a1799a7f176101ae8dabbbf773b63cfb32cf73",
+  "file_sha1": "a8263c4a30fb49c22cf8c5badba8c7537140e651",
+  "voice": "ar-SA-ZariyahNeural"
+ },
+ "letters/alif": {
+  "hash": "8ecd53cff88816573d933683528c93e223089e56",
+  "file_sha1": "13be47863173983a1f5a36a40c33e71f30b7bb62",
+  "voice": "ar-SA-ZariyahNeural"
+ },
+ "letters/ba": {
+  "hash": "d9109e70e0db641da7da199dfbb49fc1c6448553",
+  "file_sha1": "29e7b29dd5b599370ba5957078c392c60be14037",
+  "voice": "ar-SA-ZariyahNeural"
+ },
+ "letters/dad": {
+  "hash": "b6d14398e69b3e9d02a0c06aa7a57dcf1040cfe7",
+  "file_sha1": "24cc3cdbc51eaab0d3696f92bd2c14b7f777f4ac",
+  "voice": "ar-SA-ZariyahNeural"
+ },
+ "letters/dal": {
+  "hash": "b294581b65707947439b40ae22e7e339d25dc3d3",
+  "file_sha1": "063b5a2aefb3f648e3d4dd32bbfd68d012f2a7d6",
+  "voice": "ar-SA-ZariyahNeural"
+ },
+ "letters/dhal": {
+  "hash": "9f3c9304ca0b26c088eb887675c1536223651506",
+  "file_sha1": "33cd7504e1bcbeba0e2cbd3b85a23fc675158b52",
+  "voice": "ar-SA-ZariyahNeural"
+ },
+ "letters/examples/ain": {
+  "hash": "564341e698e59b71ccee331fcf453a5ad90194c4",
+  "file_sha1": "c604ea14367d84ef434bae1b01131e727523c4f9",
+  "voice": "ar-SA-ZariyahNeural"
+ },
+ "letters/examples/alif": {
+  "hash": "1c9f179940edaf38ee9e9597f3749e224fddaea3",
+  "file_sha1": "53f6bd7d64064f1065d2acb9a83a1eeceaa546f7",
+  "voice": "ar-SA-ZariyahNeural"
+ },
+ "letters/examples/ba": {
+  "hash": "4bff517a8cdef3818a68e5251267ebd4a97d6533",
+  "file_sha1": "61f19fcc18e50c4d0b2da565033bd4d018cf78de",
+  "voice": "ar-SA-ZariyahNeural"
+ },
+ "letters/examples/dad": {
+  "hash": "9041399bc3d372e3371e4c8e9bae6f9a46cda9c1",
+  "file_sha1": "4c844f06dca9d603488ad600935d5cabd6fd00cd",
+  "voice": "ar-SA-ZariyahNeural"
+ },
+ "letters/examples/dal": {
+  "hash": "bc99d292917b813a37c4db6c05e323055439f17b",
+  "file_sha1": "0f8d7c0ecda751a69aa2de7528e92dad07808354",
+  "voice": "ar-SA-ZariyahNeural"
+ },
+ "letters/examples/dhal": {
+  "hash": "84c30f0ed79b8a26498a1f273538172c3f2c503e",
+  "file_sha1": "bc47fd884ea8be8615a73e188bfd4149e0c42074",
+  "voice": "ar-SA-ZariyahNeural"
+ },
+ "letters/examples/fa": {
+  "hash": "41896bbd65fb0bf219a4b4eeb02336e6cc7881f2",
+  "file_sha1": "d6f870948ce15b14bb0ab1c7f7197f9895a8f5fe",
+  "voice": "ar-SA-ZariyahNeural"
+ },
+ "letters/examples/ghain": {
+  "hash": "8810c99fd705ca8b116d99fbe5f7d332b17aaed0",
+  "file_sha1": "d41c497f19d63a31819f74ee94c28a0ad1f2ecd4",
+  "voice": "ar-SA-ZariyahNeural"
+ },
+ "letters/examples/ha": {
+  "hash": "980555b68191aad4a339fd83dd5e9a2a46475772",
+  "file_sha1": "906f2841b075a798552ae117eeb5df0e24083407",
+  "voice": "ar-SA-ZariyahNeural"
+ },
+ "letters/examples/haa": {
+  "hash": "aa47b8bb993f452b82bdd72f6f2e1c31de839643",
+  "file_sha1": "55b2a8fdfe54fba188f0a0713bf6118d8814aaf5",
+  "voice": "ar-SA-ZariyahNeural"
+ },
+ "letters/examples/jim": {
+  "hash": "3f99586ca35d1e41705b00ed938a8a21780fc79e",
+  "file_sha1": "d5611c5ca31884cd69956a57d73750cc1396774f",
+  "voice": "ar-SA-ZariyahNeural"
+ },
+ "letters/examples/kaf": {
+  "hash": "12744645d3b24a4a04690b2abf184dea92265b72",
+  "file_sha1": "6996284750912807cc648232c406874dc60f78f3",
+  "voice": "ar-SA-ZariyahNeural"
+ },
+ "letters/examples/kha": {
+  "hash": "b7e7a0e3f2109319fb8b2b99369bcab2721e655a",
+  "file_sha1": "5c282da373153f134aa30fc92aeff67fee50d6fd",
+  "voice": "ar-SA-ZariyahNeural"
+ },
+ "letters/examples/lam": {
+  "hash": "fd66f05ded57d29e59a439c2b64b6b91f2aee93a",
+  "file_sha1": "f447c0bc155e5e7dcdd16cc7ee78b83899dbe21e",
+  "voice": "ar-SA-ZariyahNeural"
+ },
+ "letters/examples/mim": {
+  "hash": "da794b235e3779fece1ad44a77f60edd198b8ea8",
+  "file_sha1": "aca70213c58adc93f75640449ee963934a3f5baf",
+  "voice": "ar-SA-ZariyahNeural"
+ },
+ "letters/examples/nun": {
+  "hash": "e6c1b6c010ba67abcda644de98aa6f550cf0d3cc",
+  "file_sha1": "1c1af68f4bb536648dc71644dd002abc8de8080c",
+  "voice": "ar-SA-ZariyahNeural"
+ },
+ "letters/examples/qaf": {
+  "hash": "8e824d4418b020da24078ec8f9ce333525456bce",
+  "file_sha1": "331e34510b98ecba1503455268ef04e56ad8986d",
+  "voice": "ar-SA-ZariyahNeural"
+ },
+ "letters/examples/ra": {
+  "hash": "1f707ec9711a2e612e24967182d42b1d6ad01dc4",
+  "file_sha1": "ab64220c6284cd3c4946d589eaec940e951aef22",
+  "voice": "ar-SA-ZariyahNeural"
+ },
+ "letters/examples/sad": {
+  "hash": "6b310ae9c4331e2bc681be1bd544d544c7a251dd",
+  "file_sha1": "96ad0ebc7cb57715574f4d01c6710ac319475117",
+  "voice": "ar-SA-ZariyahNeural"
+ },
+ "letters/examples/shin": {
+  "hash": "93b9fcbe0a4e36a36250623e588d7c131b52e83e",
+  "file_sha1": "970238114d88c98ccdabbb0445090cfd67c79ec5",
+  "voice": "ar-SA-ZariyahNeural"
+ },
+ "letters/examples/sin": {
+  "hash": "146885391a1dfe22e3be19d251c30ad0ff995649",
+  "file_sha1": "dd4667384d5e35c04e916fcd37168fd2a6138733",
+  "voice": "ar-SA-ZariyahNeural"
+ },
+ "letters/examples/ta": {
+  "hash": "5e691221d920efd11b3cfbe0c04243f51230e4fb",
+  "file_sha1": "4323810240f1adffb43458f738d5b93358e760a4",
+  "voice": "ar-SA-ZariyahNeural"
+ },
+ "letters/examples/taa": {
+  "hash": "e63d729a4f0a78a9678c42a492882eff38447fa3",
+  "file_sha1": "09f0f28a4d0662cdc1bfbec346d92ff7788f465b",
+  "voice": "ar-SA-ZariyahNeural"
+ },
+ "letters/examples/tha": {
+  "hash": "14ed24239954a11569296dc6fc2024cb11a160ae",
+  "file_sha1": "58c00ed87a80db2d2fcfb960aa3b04caff2fd4bb",
+  "voice": "ar-SA-ZariyahNeural"
+ },
+ "letters/examples/waw": {
+  "hash": "ba903622d83eb87b7bef341608adbf6449fa64c3",
+  "file_sha1": "685111ae4332a75a9a6728619d9be41fb996d33f",
+  "voice": "ar-SA-ZariyahNeural"
+ },
+ "letters/examples/ya": {
+  "hash": "32163cccdde359f9da5bd6f86fe4fdcb89e04843",
+  "file_sha1": "03fa89483c2dac5e62d6c8ea2c39d3276af13014",
+  "voice": "ar-SA-ZariyahNeural"
+ },
+ "letters/examples/zaa": {
+  "hash": "7e9e659ac940a8d24e9d91d522c393f14739d3ab",
+  "file_sha1": "acf74a34d6223d2724316ab82d4c88906a405afe",
+  "voice": "ar-SA-ZariyahNeural"
+ },
+ "letters/examples/zay": {
+  "hash": "04b763dee1932cb0dbf3facc22d9c20483e8e62e",
+  "file_sha1": "cbc1b31b1e3526501f08b654b89fe9f5f44bbee9",
+  "voice": "ar-SA-ZariyahNeural"
+ },
+ "letters/fa": {
+  "hash": "9aa3ecef92736d307870557f5d066f448020df70",
+  "file_sha1": "b4e84427e6e22e114d1ee570db19cb8a20e25cde",
+  "voice": "ar-SA-ZariyahNeural"
+ },
+ "letters/ghain": {
+  "hash": "cfb27b4dd5272ea0caf930d5d3189307bdfc672b",
+  "file_sha1": "3058f4038f4fdc54b86867e61bb09017ac51b5bd",
+  "voice": "ar-SA-ZariyahNeural"
+ },
+ "letters/ha": {
+  "hash": "41285d6e6f0967c20123d99a606c6305c4c79090",
+  "file_sha1": "0f112d0717a4b72e17191f9fc7d46726624da975",
+  "voice": "ar-SA-ZariyahNeural"
+ },
+ "letters/haa": {
+  "hash": "b278b43abc774e73a5b5325ad37d1a9524d0a202",
+  "file_sha1": "1cfafd9d1a112b2dfa2d8f14711a374e5366a682",
+  "voice": "ar-SA-ZariyahNeural"
+ },
+ "letters/jim": {
+  "hash": "05631c78ed339b11b9ad0102129cd3caab03235b",
+  "file_sha1": "780aaf3318f03ecab5725a8a005e118e13ed5d04",
+  "voice": "ar-SA-ZariyahNeural"
+ },
+ "letters/kaf": {
+  "hash": "867949cadf6b1694cfa4ea8120286d4386cbe4a9",
+  "file_sha1": "eb31c2accf60247d7e3f7f9e249851fab57b7bf9",
+  "voice": "ar-SA-ZariyahNeural"
+ },
+ "letters/kha": {
+  "hash": "a0cd99e580a763371b5e84d744c14b558c66c2a2",
+  "file_sha1": "6a63b5529e30845510ba2739c4957f104c67acc8",
+  "voice": "ar-SA-ZariyahNeural"
+ },
+ "letters/lam": {
+  "hash": "1a39a3e73d30e0941bd4acfb7cdc3eea85a28627",
+  "file_sha1": "9d24187e21b89e4cb919051c3b25f5fe8513ee0f",
+  "voice": "ar-SA-ZariyahNeural"
+ },
+ "letters/mim": {
+  "hash": "87aae0cded7bd73941e5760cf82bea7c1f39b59b",
+  "file_sha1": "c5ec947a740be00259e3fa97393ff1d07f0f0cbf",
+  "voice": "ar-SA-ZariyahNeural"
+ },
+ "letters/nun": {
+  "hash": "81eda9afaa4a4f1884a89212ec71fb113012718c",
+  "file_sha1": "c200feae45d7cb4498fb4c634d4c04a43450d720",
+  "voice": "ar-SA-ZariyahNeural"
+ },
+ "letters/qaf": {
+  "hash": "3338c25aa4a291d6c4c2d454b3a0ef80db2a0522",
+  "file_sha1": "5e0974e3f9b5e7770f56692b8a0704f01ffc94e0",
+  "voice": "ar-SA-ZariyahNeural"
+ },
+ "letters/ra": {
+  "hash": "9d428f17118aa270b7e81b763c06c5b0060c55ee",
+  "file_sha1": "7bdcd986f2b194a104516b964eba10da045b5583",
+  "voice": "ar-SA-ZariyahNeural"
+ },
+ "letters/sad": {
+  "hash": "1561b842370968a62caad33e9175c9579234e5a1",
+  "file_sha1": "a829935961d0c966540539b10f9e7305a81fc148",
+  "voice": "ar-SA-ZariyahNeural"
+ },
+ "letters/shin": {
+  "hash": "4607ab28b17b06ca80e09f94f5129356053a0f18",
+  "file_sha1": "49506294cf0f664ce53d3bb456387f97667f94bc",
+  "voice": "ar-SA-ZariyahNeural"
+ },
+ "letters/sin": {
+  "hash": "613413c5bb290e6390a062d7ad776cc733ae7503",
+  "file_sha1": "090363ba0139bcd35e4afc76fc738914f1dd6c05",
+  "voice": "ar-SA-ZariyahNeural"
+ },
+ "letters/ta": {
+  "hash": "18acd915eede0b934e28a1f917b908559f88a9d9",
+  "file_sha1": "39b8cfd9b3d0a6c4686cbdb1f7b51fef6fb781cb",
+  "voice": "ar-SA-ZariyahNeural"
+ },
+ "letters/taa": {
+  "hash": "49b82a1e424e747e98a0ecc9be4ab3a0060a549c",
+  "file_sha1": "2a2f00c1360b332f6678df911426f1d475394d0d",
+  "voice": "ar-SA-ZariyahNeural"
+ },
+ "letters/tha": {
+  "hash": "6fbe0782ccffc551046bd0d99f116ab4d1c1958f",
+  "file_sha1": "33b535dfbeaea483b9b0743a9a14cd678bb37f5b",
+  "voice": "ar-SA-ZariyahNeural"
+ },
+ "letters/waw": {
+  "hash": "e1ac62df3608d582060246fa734a8c06f5f56dd7",
+  "file_sha1": "71da48868f57c9df516ddad363f049e3ce3ae9ca",
+  "voice": "ar-SA-ZariyahNeural"
+ },
+ "letters/ya": {
+  "hash": "ee99d9f0e725f8d97e9a569e6f66eb2c2fc35f4d",
+  "file_sha1": "331d845143f502fdb8058b7b505a5b1dd83f4552",
+  "voice": "ar-SA-ZariyahNeural"
+ },
+ "letters/zaa": {
+  "hash": "cdff965484068ed94fd4340165f596b1a268eaa7",
+  "file_sha1": "3177c4eaf024435148595a9ce3009a46bd7aeeb2",
+  "voice": "ar-SA-ZariyahNeural"
+ },
+ "letters/zay": {
+  "hash": "2dbdb49af3fbf071650d676eca3225baf21d08e8",
+  "file_sha1": "3edabf2071b352b4d47277ba7d1bd8daa76ffbff",
+  "voice": "ar-SA-ZariyahNeural"
+ },
+ "phrases/adab-salam": {
+  "hash": "85ce540923f8bb3da815b46f22a090caef8c938f",
+  "file_sha1": "e87651411c4913f3238e50a6cafd87e1a563967d",
+  "voice": "ar-SA-ZariyahNeural"
+ },
+ "phrases/adab-thanks": {
+  "hash": "0823195e18fe76c24349bb3960ac71a3e29500c8",
+  "file_sha1": "205efd924e4f25f55b69d3922e592732517290d9",
+  "voice": "ar-SA-ZariyahNeural"
+ },
+ "phrases/salah-02": {
+  "hash": "d58d9a6585450d0c489fc43f07acf62d1c5c59bf",
+  "file_sha1": "d63e2b372923d71273eb94af0a111a50c0c7905c",
+  "voice": "ar-SA-ZariyahNeural"
+ },
+ "phrases/salah-03": {
+  "hash": "b66215041b44dcd7ea9e69fe074cf5df712acb66",
+  "file_sha1": "820aa4d2436b6c1912dec08f25c2bc1b653646f3",
+  "voice": "ar-SA-ZariyahNeural"
+ },
+ "phrases/salah-04": {
+  "hash": "cef06b2d23a3263cc22626dcd66800b2ba4a5622",
+  "file_sha1": "74aa7c7724ef45ce02370e17ffa22b06017672c0",
+  "voice": "ar-SA-ZariyahNeural"
+ },
+ "phrases/salah-05": {
+  "hash": "3cb2662562d41e1e7b59f2ce5eda873ca2937bd2",
+  "file_sha1": "3cb1fdd619d719f582fe8eb99abe04af577521e3",
+  "voice": "ar-SA-ZariyahNeural"
+ },
+ "phrases/salah-06": {
+  "hash": "c555c0f2f05f24b4b0f8c1575d490a0cf1a271cd",
+  "file_sha1": "7406c8d158d7a9d19098e39bd5e8069b41d1e4a8",
+  "voice": "ar-SA-ZariyahNeural"
+ },
+ "phrases/salah-07": {
+  "hash": "f3a15473e7b01dfe5544f9387e8b5837ee63e70c",
+  "file_sha1": "47dce6cec0bb2a5dff6eee2fc038889651965c95",
+  "voice": "ar-SA-ZariyahNeural"
+ },
+ "phrases/salah-09": {
+  "hash": "882b157199d6d45fe8f3c4a04f9e168649566d33",
+  "file_sha1": "53ce95df8b2bc21b0e4d5024a8e93a7dc6c312eb",
+  "voice": "ar-SA-ZariyahNeural"
+ },
+ "phrases/salah-10": {
+  "hash": "b89821ad4f16646519e078a85bfad09d359813a6",
+  "file_sha1": "358f8b608b85360f06988a32923714e41c837190",
+  "voice": "ar-SA-ZariyahNeural"
+ },
+ "phrases/wudu-01": {
+  "hash": "fca83cee195ffee0a88b5b2e92282e6860a56438",
+  "file_sha1": "b300c34cfb635c5e8954c594441f1e4b7fef8e4f",
+  "voice": "ar-SA-ZariyahNeural"
+ },
+ "phrases/wudu-10": {
+  "hash": "a86b33db06ead6db0f6111dd0314dd1e3db5b999",
+  "file_sha1": "4a98c49834ce6d963154c0005764fb3efc332470",
+  "voice": "ar-SA-ZariyahNeural"
+ },
+ "stories/amin/en/01": {
+  "hash": "b764481cde396b27a0aa21311057216b7ea98420",
+  "file_sha1": "82da2e796d91604cc7a1dedf8eca4d4191248eb7",
+  "voice": "en-IN-NeerjaNeural"
+ },
+ "stories/amin/en/02": {
+  "hash": "139e95c19c44af1952e9cc8f21ab7d803fa4325a",
+  "file_sha1": "152d8dd69d5ea5d1d647b9787a26c7ab746fe335",
+  "voice": "en-IN-NeerjaNeural"
+ },
+ "stories/amin/en/03": {
+  "hash": "8f03eef916199acd80e140e4238ca124a9aa8e0b",
+  "file_sha1": "019715f00f6601695e4c0743a5b4e455d830b804",
+  "voice": "en-IN-NeerjaNeural"
+ },
+ "stories/amin/en/04": {
+  "hash": "3e976fb38fb7d3b3de9297f29b549efea8ee6b60",
+  "file_sha1": "1ffab35d32bc7f5e86467eadaa81c251110b6b66",
+  "voice": "en-IN-NeerjaNeural"
+ },
+ "stories/amin/en/05": {
+  "hash": "23632a14faf28a8c80ba43fc78f5993233ecdafe",
+  "file_sha1": "34f13e5ef44508de4a6d640dc0f9299850d90f6e",
+  "voice": "en-IN-NeerjaNeural"
+ },
+ "stories/amin/en/moral": {
+  "hash": "0c897ab22bfbb55f983f2f1c7a7388430cd677f0",
+  "file_sha1": "5fc8fde9cf7bde16a383778c8378bbfcd745ceae",
+  "voice": "en-IN-NeerjaNeural"
+ },
+ "stories/amin/hi/01": {
+  "hash": "c3426d0283a0bc589842337edb555779bfb5e1bc",
+  "file_sha1": "a4b2a7a4571deafe612775e5d871f3e7fd1b6307",
+  "voice": "hi-IN-SwaraNeural"
+ },
+ "stories/amin/hi/02": {
+  "hash": "2fe8b687fc998775a0ded25f9ff9e07ea58508ab",
+  "file_sha1": "4a50a9181aa8ca9fdd5a929bd5ecb1d02b4ffe1c",
+  "voice": "hi-IN-SwaraNeural"
+ },
+ "stories/amin/hi/03": {
+  "hash": "06e1d3e0fe512e3edcdadb96c710f291153fa750",
+  "file_sha1": "88f1b52343a51d2ee4e1ce0a14a788183aa42413",
+  "voice": "hi-IN-SwaraNeural"
+ },
+ "stories/amin/hi/04": {
+  "hash": "f63bc0c34032e807d0e67d3785ea12095b8fca5f",
+  "file_sha1": "bd72a7a1fef167cadb08187f235a165aecd304d8",
+  "voice": "hi-IN-SwaraNeural"
+ },
+ "stories/amin/hi/05": {
+  "hash": "f5e537393b4b0d8e76f084166aa16bd747493654",
+  "file_sha1": "9a321ea825c73bd7750efb675a1136a4d54bd829",
+  "voice": "hi-IN-SwaraNeural"
+ },
+ "stories/amin/hi/moral": {
+  "hash": "60b22dfa41de29b0276b3e8b2c78839c64e02916",
+  "file_sha1": "219633118f35841a4801184ee562b40b83c0593c",
+  "voice": "hi-IN-SwaraNeural"
+ },
+ "stories/amin/ur/01": {
+  "hash": "6b190f70374d38e92f29261df59066610d3032d7",
+  "file_sha1": "b3c9340ba1f9a1fd7257d74fcb91dbb77fe19fb1",
+  "voice": "ur-PK-UzmaNeural"
+ },
+ "stories/amin/ur/02": {
+  "hash": "cbbd7e01c99b2137ce6b5388a52099bf7bc5c7f1",
+  "file_sha1": "af364b24109db8a9fd28898de4a492fe94ec54dc",
+  "voice": "ur-PK-UzmaNeural"
+ },
+ "stories/amin/ur/03": {
+  "hash": "726b6d3123e24fff0e6fae88c2fd7ea738ad9384",
+  "file_sha1": "3efb36896cefb39037f7a477a9601b5358c16778",
+  "voice": "ur-PK-UzmaNeural"
+ },
+ "stories/amin/ur/04": {
+  "hash": "feb6b7b644c27edb12c9c15813491a6e4fb334bd",
+  "file_sha1": "ad8c93e670d7457f24535c9726b7e3ab1088367d",
+  "voice": "ur-PK-UzmaNeural"
+ },
+ "stories/amin/ur/05": {
+  "hash": "4dc9d2e1e38a5ce739159b26aac7bb680c0c7f7e",
+  "file_sha1": "0c39160da8f5f8bfd2835b3483d8dc702404eca4",
+  "voice": "ur-PK-UzmaNeural"
+ },
+ "stories/amin/ur/moral": {
+  "hash": "6fb98de8d3c43c3c0b4e043aa7f921fdf27c0136",
+  "file_sha1": "bd8ea56ffb8eb41e71a298926cedc5fee8fa1e8b",
+  "voice": "ur-PK-UzmaNeural"
+ },
+ "stories/camel/en/01": {
+  "hash": "2bed9039cc41f4adce385e83ad07412aef76acbb",
+  "file_sha1": "9b84020316bba1f0a6a3508130527687998c33e3",
+  "voice": "en-IN-NeerjaNeural"
+ },
+ "stories/camel/en/02": {
+  "hash": "e1a529c44478dcb41edc15d1fbca61db3912c13f",
+  "file_sha1": "5026fbeb0c2982b15138b80e6e8cd491a4ae8f7e",
+  "voice": "en-IN-NeerjaNeural"
+ },
+ "stories/camel/en/03": {
+  "hash": "a5282ecaee2544aa768445c839b0ea124dacb434",
+  "file_sha1": "db12cf873f42cfc63581facd9dafc6cb5c5fda08",
+  "voice": "en-IN-NeerjaNeural"
+ },
+ "stories/camel/en/04": {
+  "hash": "269d0d65453b7deb9d1e850b6da7ca6438928519",
+  "file_sha1": "355a66e9f3d1edfee581ec83304dad1268877ad3",
+  "voice": "en-IN-NeerjaNeural"
+ },
+ "stories/camel/en/05": {
+  "hash": "9594c45126211707f398b260766a964a16a65c5a",
+  "file_sha1": "eab5b9ddf82c73b60140e0ef199617004477bf28",
+  "voice": "en-IN-NeerjaNeural"
+ },
+ "stories/camel/en/moral": {
+  "hash": "4098b4c2693230d2b24639d3b1b92aba92389c1f",
+  "file_sha1": "a1780e6b0f85ec79abb485ff6d9a11855c7ed613",
+  "voice": "en-IN-NeerjaNeural"
+ },
+ "stories/camel/hi/01": {
+  "hash": "39e3911b5942b5faba2b6fc5356f0936539a34fc",
+  "file_sha1": "67cb165a1902effe90cb7200b51d2171a0d46f61",
+  "voice": "hi-IN-SwaraNeural"
+ },
+ "stories/camel/hi/02": {
+  "hash": "cb49c0f36504501cc83f97c9d23bbecd4d9ce9af",
+  "file_sha1": "450b54467f8a854c2abd69c6b064e0cb3a4d300d",
+  "voice": "hi-IN-SwaraNeural"
+ },
+ "stories/camel/hi/03": {
+  "hash": "909e1da88985ac6d28d8f90b69a2872ff126d76a",
+  "file_sha1": "5da98583af19812c66bd99529e57ef190f9da6e4",
+  "voice": "hi-IN-SwaraNeural"
+ },
+ "stories/camel/hi/04": {
+  "hash": "19af2aee6b8c91ff5a107ea50fde9151d58d12d3",
+  "file_sha1": "f68bb67d8bd2f3ba762ed2f397e4abc609a41a5f",
+  "voice": "hi-IN-SwaraNeural"
+ },
+ "stories/camel/hi/05": {
+  "hash": "ca80dc0146453d15d8a1747df16c335b31414c4f",
+  "file_sha1": "0cc91e5a8478fe0f27d8c5647545548196d52baa",
+  "voice": "hi-IN-SwaraNeural"
+ },
+ "stories/camel/hi/moral": {
+  "hash": "8db28120e5fa5dd7ae4044027152e2f9e4f768e3",
+  "file_sha1": "cbbbbb64d317ae6568160b560abf1cf8e9abe15c",
+  "voice": "hi-IN-SwaraNeural"
+ },
+ "stories/camel/ur/01": {
+  "hash": "93aed95d8e256faf757a57d3654f1ddfb4502929",
+  "file_sha1": "f740a23b0a416c07e4e68dc4dfc4e44605bb6be2",
+  "voice": "ur-PK-UzmaNeural"
+ },
+ "stories/camel/ur/02": {
+  "hash": "f555bd4a1d5d3130941ff43ea49753bf329b820c",
+  "file_sha1": "314b18509b760af03228e967d0603a23b8be7e25",
+  "voice": "ur-PK-UzmaNeural"
+ },
+ "stories/camel/ur/03": {
+  "hash": "b85d17afd1bdf03c3ca0c3a7288544cb6b8d6346",
+  "file_sha1": "c8e7696f1fa77f9c404778aa1b752eac5dbd5d74",
+  "voice": "ur-PK-UzmaNeural"
+ },
+ "stories/camel/ur/04": {
+  "hash": "d2e37bb2d327fd146d0ff5f75b1ff24f10d15699",
+  "file_sha1": "7c458fe6c80fa327019131c9c204c2f57ca9e11b",
+  "voice": "ur-PK-UzmaNeural"
+ },
+ "stories/camel/ur/05": {
+  "hash": "76b483977c7970cb9f7d806422c0c05bdfac6e05",
+  "file_sha1": "2ab9848d062d1efe866c091090674e73b1147548",
+  "voice": "ur-PK-UzmaNeural"
+ },
+ "stories/camel/ur/moral": {
+  "hash": "627d5ed44c0951900d05d704cf08513da5b48969",
+  "file_sha1": "9c4e3716f768f48842b58a798bb0a8e8a415b0c0",
+  "voice": "ur-PK-UzmaNeural"
+ },
+ "stories/ibrahim/en/01": {
+  "hash": "882b25cfab05909a77a36ee4fb479a3bb3d634be",
+  "file_sha1": "1ddbfa7ebee370a1ba7f527b58496cd79865d3c2",
+  "voice": "en-IN-NeerjaNeural"
+ },
+ "stories/ibrahim/en/02": {
+  "hash": "14db61cf3d7c0bf85aa4f440b92fecf9a206059e",
+  "file_sha1": "f67980b524061cd2ebcdc24261809ee829c30230",
+  "voice": "en-IN-NeerjaNeural"
+ },
+ "stories/ibrahim/en/03": {
+  "hash": "3ce6310127075f1c138f925cc2d3f04dba40e375",
+  "file_sha1": "9bd588fbe167dda72331855c5c5729871e2ce98a",
+  "voice": "en-IN-NeerjaNeural"
+ },
+ "stories/ibrahim/en/04": {
+  "hash": "a6412576112f0cdea1ab8418bd3bf5a758198e57",
+  "file_sha1": "ac91fa2983cc9446e1834e8330f63ee20546e611",
+  "voice": "en-IN-NeerjaNeural"
+ },
+ "stories/ibrahim/en/05": {
+  "hash": "69fa947adf37206bcbcd1e6eb172d1cb4916bfe6",
+  "file_sha1": "142158d8296ebb2c17818dfda0f701acd1282d4c",
+  "voice": "en-IN-NeerjaNeural"
+ },
+ "stories/ibrahim/en/moral": {
+  "hash": "8873a4e8bfd4150090b9a463ee0f25f604f24f8c",
+  "file_sha1": "33f927f98759266997f08869032b71355cd78c84",
+  "voice": "en-IN-NeerjaNeural"
+ },
+ "stories/ibrahim/hi/01": {
+  "hash": "8743a6b56a3e3da80af78006218259c5156f07df",
+  "file_sha1": "be8a0d1b08963ded4dbbc06ccf2b9df4d237c093",
+  "voice": "hi-IN-SwaraNeural"
+ },
+ "stories/ibrahim/hi/02": {
+  "hash": "0cd7bae6d6868508adad08bf405e02d91f9ac9ee",
+  "file_sha1": "5b0df697cfc1009f381f65b94bbc974bcefb1e65",
+  "voice": "hi-IN-SwaraNeural"
+ },
+ "stories/ibrahim/hi/03": {
+  "hash": "ef4d3875df1d40dbdb2d156c701771897a27fd20",
+  "file_sha1": "5bacee92aa545fdd2f51e6d9b6372163412e7d24",
+  "voice": "hi-IN-SwaraNeural"
+ },
+ "stories/ibrahim/hi/04": {
+  "hash": "28d579ce35fe4a925c8e7091f2aa735277421cf5",
+  "file_sha1": "0bee9323aae408ad831eaa163b647f3516aa9529",
+  "voice": "hi-IN-SwaraNeural"
+ },
+ "stories/ibrahim/hi/05": {
+  "hash": "c3c234a2be1acb91e0e9467af158b4a761e88d5f",
+  "file_sha1": "204df6a249a1423d72cc2582ab6cc07b32208fd3",
+  "voice": "hi-IN-SwaraNeural"
+ },
+ "stories/ibrahim/hi/moral": {
+  "hash": "5eadcff1b9099f0d92cedf09f6a6c618e532ea01",
+  "file_sha1": "9142eeffa42aa08eefc2e3b652fda3b99a146f43",
+  "voice": "hi-IN-SwaraNeural"
+ },
+ "stories/ibrahim/ur/01": {
+  "hash": "837f299a4022ddc8d9a86d812141553542a9a6a4",
+  "file_sha1": "d39bac4635dcfe87baaa110f685e1a6e61aefeb7",
+  "voice": "ur-PK-UzmaNeural"
+ },
+ "stories/ibrahim/ur/02": {
+  "hash": "14d9054d9044756d6c98680d318ac07fed6284f8",
+  "file_sha1": "ff6eee9104643992754a4863678b71c50f44ea03",
+  "voice": "ur-PK-UzmaNeural"
+ },
+ "stories/ibrahim/ur/03": {
+  "hash": "c140ba8b692a72020cb02ca8f354dd06699474b9",
+  "file_sha1": "e57d6bb8edb5b23ccca6003799b832ac0ea90a7f",
+  "voice": "ur-PK-UzmaNeural"
+ },
+ "stories/ibrahim/ur/04": {
+  "hash": "60d0f5d788c6bf25a61fc7d825c422bcf68f5c1a",
+  "file_sha1": "a1bc74720517dd8913acb2060edf3e007dda9eb7",
+  "voice": "ur-PK-UzmaNeural"
+ },
+ "stories/ibrahim/ur/05": {
+  "hash": "0a1a8ca847c0ec70276cd4d642032649c62f13d5",
+  "file_sha1": "245fc0d2a5e00a1b48f06e26dfc7ad2b01ced900",
+  "voice": "ur-PK-UzmaNeural"
+ },
+ "stories/ibrahim/ur/moral": {
+  "hash": "5ab5350ee59be2cfcc08c72d1ce79affc961e02e",
+  "file_sha1": "988d53dbcb3f717f64c350aabe91958bacfda8c8",
+  "voice": "ur-PK-UzmaNeural"
+ },
+ "stories/masud/en/01": {
+  "hash": "99cea72505d424cd062567d03da9380652b16e13",
+  "file_sha1": "cd61739991bb21a3101db032a5acae6941c790fc",
+  "voice": "en-IN-NeerjaNeural"
+ },
+ "stories/masud/en/02": {
+  "hash": "599592ab59e96868656c00d6febb96599d464070",
+  "file_sha1": "b84b43ea16e1bc9cecf364d8e8d789c6ce55e23e",
+  "voice": "en-IN-NeerjaNeural"
+ },
+ "stories/masud/en/03": {
+  "hash": "1ed8c85c9e7ee706061cec378a07a909fed5d1ee",
+  "file_sha1": "f9bf11eb38fd57514a07abc56596bae8f55a186f",
+  "voice": "en-IN-NeerjaNeural"
+ },
+ "stories/masud/en/04": {
+  "hash": "165eeaeea144ccfc00abe02a6299facee6aa5264",
+  "file_sha1": "aada8f132bd4e68a264a392fbf714cb0e614396f",
+  "voice": "en-IN-NeerjaNeural"
+ },
+ "stories/masud/en/05": {
+  "hash": "9a45541653829918148d526cf9876f8ec11a5907",
+  "file_sha1": "b127991faf8c30c3eb2b1de76b8c7f219b83361e",
+  "voice": "en-IN-NeerjaNeural"
+ },
+ "stories/masud/en/moral": {
+  "hash": "91014081eb269e018115ddfa5387e13cc1588123",
+  "file_sha1": "d3064b9eb2b52f1b164991ff78b4451e6c3c19e0",
+  "voice": "en-IN-NeerjaNeural"
+ },
+ "stories/masud/hi/01": {
+  "hash": "2bec9b92f0e19060714d8f4920c5924bdfa0e7ae",
+  "file_sha1": "2ac6b462f6706ab87e7985970505b36649683798",
+  "voice": "hi-IN-SwaraNeural"
+ },
+ "stories/masud/hi/02": {
+  "hash": "10dfa56bc320374e3bb521aeb2e14b037625decd",
+  "file_sha1": "185755e33e6e86e372162021ad8b06798b34caee",
+  "voice": "hi-IN-SwaraNeural"
+ },
+ "stories/masud/hi/03": {
+  "hash": "ded19f117c62716aba9285159d228fef8849d3aa",
+  "file_sha1": "831ac563ca155e5026616928c75a2f1ee6c2775e",
+  "voice": "hi-IN-SwaraNeural"
+ },
+ "stories/masud/hi/04": {
+  "hash": "ed6111cec1151d35308855aa4cc0064876dac9e4",
+  "file_sha1": "da1560e9ba08b83485937a7fbe7207a9e589cc58",
+  "voice": "hi-IN-SwaraNeural"
+ },
+ "stories/masud/hi/05": {
+  "hash": "379a835179d2a23b0f841f6c754f3def030e4e00",
+  "file_sha1": "ba3c5b928de2056b051cc78d0ae4f8512f001923",
+  "voice": "hi-IN-SwaraNeural"
+ },
+ "stories/masud/hi/moral": {
+  "hash": "1bc83d472364eeba4b9a05f0dbb15bac9b0a01b3",
+  "file_sha1": "82a27959ebd32779eecf852f7cefde9a7ffe95d8",
+  "voice": "hi-IN-SwaraNeural"
+ },
+ "stories/masud/ur/01": {
+  "hash": "fb2e18d7b1035c9d4beecc6ade0b0da6adc928c6",
+  "file_sha1": "5b8e6bb569ffda3bb188a55d5a82b6d77b6decf7",
+  "voice": "ur-PK-UzmaNeural"
+ },
+ "stories/masud/ur/02": {
+  "hash": "e0a1ab967ffb14a76ae48e928b9616a6592c6f9d",
+  "file_sha1": "07f95a6a88faa8609186410890d6d86d7adef12c",
+  "voice": "ur-PK-UzmaNeural"
+ },
+ "stories/masud/ur/03": {
+  "hash": "1b0c257ff9a582c0f13c8a3a4440c05540c5511f",
+  "file_sha1": "d118b3f3f95604244fa2c57c3bfeebb6462c2d47",
+  "voice": "ur-PK-UzmaNeural"
+ },
+ "stories/masud/ur/04": {
+  "hash": "60f5e5b2137292282010a0e431f4e9a14eca935a",
+  "file_sha1": "48025a95aa599ccf51a5da01e0a99ae7e89a9046",
+  "voice": "ur-PK-UzmaNeural"
+ },
+ "stories/masud/ur/05": {
+  "hash": "d8534e233d6579eda22a98d429e888ca1ba9feb2",
+  "file_sha1": "43872ca1c8a1c13c54e5f29b23076c17b110f2cf",
+  "voice": "ur-PK-UzmaNeural"
+ },
+ "stories/masud/ur/moral": {
+  "hash": "4b060fb325075508a7149f6c40fd95971c9bfa8e",
+  "file_sha1": "0e6bbbac11c0d8aa94440d591c329392a8d0b180",
+  "voice": "ur-PK-UzmaNeural"
+ },
+ "stories/nuh/en/01": {
+  "hash": "e78bf2aa995f4d14c7db9f4578bf05a0d4c348a0",
+  "file_sha1": "102acdafef3446dd5a4a2bd4a342b6dbc82c1d5a",
+  "voice": "en-IN-NeerjaNeural"
+ },
+ "stories/nuh/en/02": {
+  "hash": "630632cae02ab6a7bcf6d14fbc51fa4aeb06c863",
+  "file_sha1": "6959fdf78be93214c0aa6eb6e578e7305534a9fa",
+  "voice": "en-IN-NeerjaNeural"
+ },
+ "stories/nuh/en/03": {
+  "hash": "342bb47c65ea2c4c31f4512d99b0765767bc94c4",
+  "file_sha1": "f2bc0f3c363c2f7251620c4c1c3c760d97b0cfcd",
+  "voice": "en-IN-NeerjaNeural"
+ },
+ "stories/nuh/en/04": {
+  "hash": "1287f5edaaf7af32197765834483681b7bc8e241",
+  "file_sha1": "b3ba0453a2491b28adb163104477242d6ea78f8d",
+  "voice": "en-IN-NeerjaNeural"
+ },
+ "stories/nuh/en/05": {
+  "hash": "1253e48fcb82763946dbb2f30c0f0a00e10204aa",
+  "file_sha1": "8330c90286edc26ccc1b42403cea4a4dd2c8c499",
+  "voice": "en-IN-NeerjaNeural"
+ },
+ "stories/nuh/en/moral": {
+  "hash": "bfe4f76abfdb5ff34396af9f9b9bc9867c8630a6",
+  "file_sha1": "4cef3dc317e293c21aec45aee7cf74851c1d2dce",
+  "voice": "en-IN-NeerjaNeural"
+ },
+ "stories/nuh/hi/01": {
+  "hash": "d2b6cdfe91a0a3224944530c560cfdd7f0cdde4c",
+  "file_sha1": "733169b22df39880930f7dc6fce0f60ab0309413",
+  "voice": "hi-IN-SwaraNeural"
+ },
+ "stories/nuh/hi/02": {
+  "hash": "cec0c9dbd42e87552b07d021775e5e4fb27d6c18",
+  "file_sha1": "27b33f068805c8db163eea9ec5b4a8da9c4e57c3",
+  "voice": "hi-IN-SwaraNeural"
+ },
+ "stories/nuh/hi/03": {
+  "hash": "d111f07386328d66b0524dd3fc6ed8a6b3c89765",
+  "file_sha1": "4f60da65410868a817da30fe5a648622ffe337da",
+  "voice": "hi-IN-SwaraNeural"
+ },
+ "stories/nuh/hi/04": {
+  "hash": "de7b3378baadc4da5902119ec44fa4f4c4edbeb7",
+  "file_sha1": "b2a94e1dd1faa44beb52a3a9702d4268e02651b7",
+  "voice": "hi-IN-SwaraNeural"
+ },
+ "stories/nuh/hi/05": {
+  "hash": "c4834e50918c73038254b94c148348efb3f1ad08",
+  "file_sha1": "61d871bd2af0d7a98e29a775ba9a44510f2936ba",
+  "voice": "hi-IN-SwaraNeural"
+ },
+ "stories/nuh/hi/moral": {
+  "hash": "590d2e3047383fbeed8f4f71b1c6ff9a9d13dad5",
+  "file_sha1": "45c8dd04f88af72fd02032727db3aba4976e298d",
+  "voice": "hi-IN-SwaraNeural"
+ },
+ "stories/nuh/ur/01": {
+  "hash": "444c86cb276b36a95a32c5466390c6dfc8ed5582",
+  "file_sha1": "ac040f6f1544285b58f7d187b78180fd710d0418",
+  "voice": "ur-PK-UzmaNeural"
+ },
+ "stories/nuh/ur/02": {
+  "hash": "8f0940f1026ea76c13f4d47a6ff6fb1a73a34d8a",
+  "file_sha1": "e55ec79d8e7b290e620b25edf1fcd350c82d7a2c",
+  "voice": "ur-PK-UzmaNeural"
+ },
+ "stories/nuh/ur/03": {
+  "hash": "ac67f510ed1c65b0ed5625d18564c13bbf5adaf3",
+  "file_sha1": "3a342821679ae8c122292b6c71715ed25bb9dab3",
+  "voice": "ur-PK-UzmaNeural"
+ },
+ "stories/nuh/ur/04": {
+  "hash": "2439ddede5870bc2ee880f4c94bc654587743f7c",
+  "file_sha1": "72e49f2e1e5c5eced3b40d694028b8134b48b1a8",
+  "voice": "ur-PK-UzmaNeural"
+ },
+ "stories/nuh/ur/05": {
+  "hash": "4bcefa81c6af57c533cfcfc10b4eb9a70418e9b3",
+  "file_sha1": "6f29d86f661125cd862fae975b660e65d8e6b78d",
+  "voice": "ur-PK-UzmaNeural"
+ },
+ "stories/nuh/ur/moral": {
+  "hash": "7706a6ea9c979bf82295a504708ce7e4cd040811",
+  "file_sha1": "340e0cdd743e951e0819e49fd4d4d97fd0f2ae42",
+  "voice": "ur-PK-UzmaNeural"
+ },
+ "stories/sunnah-sleep/en/01": {
+  "hash": "eb722a576faba96b5e12e65527bd1ebed97cc8c0",
+  "file_sha1": "c363c9154fa4bc33ce3445933edaacec23b91483",
+  "voice": "en-IN-NeerjaNeural"
+ },
+ "stories/sunnah-sleep/en/02": {
+  "hash": "8f8f7f154589d05a8ff5ddd087b1e924057fa02e",
+  "file_sha1": "9eec6baffe857594aca2dd54d9c7ffb6f669aa04",
+  "voice": "en-IN-NeerjaNeural"
+ },
+ "stories/sunnah-sleep/en/03": {
+  "hash": "62e96ef58689ce6dd48e012634e0182c2f03f819",
+  "file_sha1": "8e6bce617790560cddd73da020ae3d2bccf69a43",
+  "voice": "en-IN-NeerjaNeural"
+ },
+ "stories/sunnah-sleep/en/04": {
+  "hash": "b82a3a59cfae0f39cf419a3adf4bfa0ce0acfc3c",
+  "file_sha1": "40e9596be7c6cd804d4090db887edd1cd1e2c8b7",
+  "voice": "en-IN-NeerjaNeural"
+ },
+ "stories/sunnah-sleep/en/05": {
+  "hash": "3ca7ab5dd73e54b3ee0a5af9d0c3ed074b5439fb",
+  "file_sha1": "d3ca689bb4026383c5e1e2b976b507932a14bb39",
+  "voice": "en-IN-NeerjaNeural"
+ },
+ "stories/sunnah-sleep/en/moral": {
+  "hash": "27fda687221e6064313943959eb9e33a6775224a",
+  "file_sha1": "495827b9e9cd08f95f95ffdf71346e8ec8842e95",
+  "voice": "en-IN-NeerjaNeural"
+ },
+ "stories/sunnah-sleep/hi/01": {
+  "hash": "298f36fc913b2a796715daca9957fd57c886a393",
+  "file_sha1": "0e8191023c5bca6a3fbc54087bd40b7c9c597a27",
+  "voice": "hi-IN-SwaraNeural"
+ },
+ "stories/sunnah-sleep/hi/02": {
+  "hash": "8ab547776c7cd12c294334d0e8334e0a4006ea7c",
+  "file_sha1": "ce9e4795a83a9422174d7b163864fdc40849d4e6",
+  "voice": "hi-IN-SwaraNeural"
+ },
+ "stories/sunnah-sleep/hi/03": {
+  "hash": "492724bc843cfc93d5e94a538b31f33dba7b6e7a",
+  "file_sha1": "8124415a5b01a064e09c616e137da3b1d0ba9fec",
+  "voice": "hi-IN-SwaraNeural"
+ },
+ "stories/sunnah-sleep/hi/04": {
+  "hash": "c38b2077f0595a25b08bca873697908c16d2ebfc",
+  "file_sha1": "f01eb99c0bcc69306f88c43c694123af75389622",
+  "voice": "hi-IN-SwaraNeural"
+ },
+ "stories/sunnah-sleep/hi/05": {
+  "hash": "26dc6807017acf83e7b779bd014b856f60200584",
+  "file_sha1": "6cfee91a77acf692149bc0a2b0b577e98965909f",
+  "voice": "hi-IN-SwaraNeural"
+ },
+ "stories/sunnah-sleep/hi/moral": {
+  "hash": "0f25f7777b1755d9ee3e123815a4478a630c6286",
+  "file_sha1": "5770bab81d5c9b8cc08793160bfe16441144ed04",
+  "voice": "hi-IN-SwaraNeural"
+ },
+ "stories/sunnah-sleep/ur/01": {
+  "hash": "24a9cb07df934cee49bdf561f6a7c10b0594733b",
+  "file_sha1": "4256f6aa4b5fd14e7d671562584f0d363fe5f698",
+  "voice": "ur-PK-UzmaNeural"
+ },
+ "stories/sunnah-sleep/ur/02": {
+  "hash": "155502b412ba615c8a88db83465ff45f8587d612",
+  "file_sha1": "7ef80f27ca8de72c3fcb63e49bcd749ff2760b94",
+  "voice": "ur-PK-UzmaNeural"
+ },
+ "stories/sunnah-sleep/ur/03": {
+  "hash": "7163213191ef8763e592300daa8b03e870f82645",
+  "file_sha1": "0a4bfc6ab2afa420a508bdf9baa7ed8c299edefb",
+  "voice": "ur-PK-UzmaNeural"
+ },
+ "stories/sunnah-sleep/ur/04": {
+  "hash": "d99fe0bda7bfb88ce8d72dafc7661f8dd02bd70c",
+  "file_sha1": "c9997e787566d1a9a62751b962477b60e7cf94e2",
+  "voice": "ur-PK-UzmaNeural"
+ },
+ "stories/sunnah-sleep/ur/05": {
+  "hash": "a89ff2a277c230e3ae9fda0553fe9891a51d1ffe",
+  "file_sha1": "2c4f1542759f762659087af8a8f01dfcc67633c2",
+  "voice": "ur-PK-UzmaNeural"
+ },
+ "stories/sunnah-sleep/ur/moral": {
+  "hash": "0aa437c291b14f9814598d0ad4a2b9991e0b1be7",
+  "file_sha1": "74a243f22463778545bdb505d3adb718e32e6d6f",
+  "voice": "ur-PK-UzmaNeural"
+ },
+ "stories/yunus/en/01": {
+  "hash": "3493a82a53fa3179ab075ec576807a1b42c465ad",
+  "file_sha1": "992e07ed8c149b458ea60f65eef501d622fb458f",
+  "voice": "en-IN-NeerjaNeural"
+ },
+ "stories/yunus/en/02": {
+  "hash": "94b8121dc6e96eff77979183116bfd5505049e1f",
+  "file_sha1": "883887bd01ad3cb121b3d7f1fe67924c627f98d6",
+  "voice": "en-IN-NeerjaNeural"
+ },
+ "stories/yunus/en/03": {
+  "hash": "60157973b853574633759310b6ce4a7a264e1175",
+  "file_sha1": "d8f48aa339830293837b496d473a4025e191c28d",
+  "voice": "en-IN-NeerjaNeural"
+ },
+ "stories/yunus/en/04": {
+  "hash": "ac5bd38481a8d856eac52ecdcbe4037854758489",
+  "file_sha1": "f93046dd2d81aa71c872fa7cdf531c52fda6d808",
+  "voice": "en-IN-NeerjaNeural"
+ },
+ "stories/yunus/en/05": {
+  "hash": "0410581ee88cff2fecdb2c687f0cc5da9eaf098f",
+  "file_sha1": "0c5a9034d78f49bfee631332fee273282de6417c",
+  "voice": "en-IN-NeerjaNeural"
+ },
+ "stories/yunus/en/06": {
+  "hash": "38481e22dd1868573b27f98e03d5528ddeb6b506",
+  "file_sha1": "ccc4fa536c3c83e733843d96c42cea511639ce1d",
+  "voice": "en-IN-NeerjaNeural"
+ },
+ "stories/yunus/en/moral": {
+  "hash": "93851ec7c067c97e14a30d7bd2bf5211097c9db9",
+  "file_sha1": "b7f5d1d530eaad2bff3dbf07fb000474f5e655c9",
+  "voice": "en-IN-NeerjaNeural"
+ },
+ "stories/yunus/hi/01": {
+  "hash": "c5b35b9c2d108eef1edef4f218521e6700f79040",
+  "file_sha1": "65451536085b2b6d6f0844d84f3eaa3644f5949d",
+  "voice": "hi-IN-SwaraNeural"
+ },
+ "stories/yunus/hi/02": {
+  "hash": "6412370b67f7fb6866b8c524c9e1b2703f7149ce",
+  "file_sha1": "ee16c1040e7f3f58572d6aba20e98d9459fdd082",
+  "voice": "hi-IN-SwaraNeural"
+ },
+ "stories/yunus/hi/03": {
+  "hash": "df1f3687c61e75e1400630e1522ee5aa024e81ef",
+  "file_sha1": "f6dc82bbd395eaab33f182e0c1d26c9630af0099",
+  "voice": "hi-IN-SwaraNeural"
+ },
+ "stories/yunus/hi/04": {
+  "hash": "da7341b28ea8981961da106247414854e400c46f",
+  "file_sha1": "91e44e86dccc37e02bde68021389557f33f6404f",
+  "voice": "hi-IN-SwaraNeural"
+ },
+ "stories/yunus/hi/05": {
+  "hash": "5baf2a4389aaf625892006f991a366252b30fa11",
+  "file_sha1": "59edcaea1517765624b623f51b9c14a1063748dd",
+  "voice": "hi-IN-SwaraNeural"
+ },
+ "stories/yunus/hi/06": {
+  "hash": "b307983a46ca8fe89f3c2929ef317fe8cc4c9363",
+  "file_sha1": "2ba3947dd2794e28363912f6f4eff02f8d45e75d",
+  "voice": "hi-IN-SwaraNeural"
+ },
+ "stories/yunus/hi/moral": {
+  "hash": "0277bcde1ce8c26396b31049dddd6655c88bbd22",
+  "file_sha1": "93d8a434110e1ed1b1cb566084bad325f2ca2c12",
+  "voice": "hi-IN-SwaraNeural"
+ },
+ "stories/yunus/ur/01": {
+  "hash": "a1f5a120d2f6ae43a8771b5eba355b622e2a3d2e",
+  "file_sha1": "da1e7f0dc7140e947e72fb17baf970a6bbcf8cf0",
+  "voice": "ur-PK-UzmaNeural"
+ },
+ "stories/yunus/ur/02": {
+  "hash": "528d3ad217280cbe42c24c4f3fb988c9d2b600a9",
+  "file_sha1": "f5a8567f8a4f9eafd90fbab4af75020932949f55",
+  "voice": "ur-PK-UzmaNeural"
+ },
+ "stories/yunus/ur/03": {
+  "hash": "bec9b033f6414eb3b0650bf108e6dd3a84c2e24c",
+  "file_sha1": "7111377cefb16e26c7320d1fbc6792c8afbc4dd6",
+  "voice": "ur-PK-UzmaNeural"
+ },
+ "stories/yunus/ur/04": {
+  "hash": "5f383f75f1425af916e67d415a4ad95c7fc14b49",
+  "file_sha1": "963d4893ec6ff61aa24df4dd5fa2ad1e43b25a83",
+  "voice": "ur-PK-UzmaNeural"
+ },
+ "stories/yunus/ur/05": {
+  "hash": "492a9bde5fb7e61bb2f0fbc8273a9bc1ab7bfbfc",
+  "file_sha1": "a57765831b132e9ca7cba232243266ed87688f47",
+  "voice": "ur-PK-UzmaNeural"
+ },
+ "stories/yunus/ur/06": {
+  "hash": "7ba13f39751e9c1e4ee7d06d50e331c9a2d101d4",
+  "file_sha1": "70e7598c768c5d4e790b390adb13f0fde87db1d0",
+  "voice": "ur-PK-UzmaNeural"
+ },
+ "stories/yunus/ur/moral": {
+  "hash": "db1eaf9df42d589ac104b0857d6b25c1b6f9b091",
+  "file_sha1": "4ce46507237e195cdb6289eed3663634f88522f2",
+  "voice": "ur-PK-UzmaNeural"
+ },
+ "surahs/asr/01": {
+  "hash": "33cace827be28d846726fcacf308265a2a209465",
+  "file_sha1": "1e6938724a51cc71b9cdd1360a2fb90104a7a4d3",
+  "voice": "ar-SA-ZariyahNeural"
+ },
+ "surahs/asr/02": {
+  "hash": "f574390c150cc24c979aa5813e0f851f5bc7393c",
+  "file_sha1": "d578e83a96ddcc3ef9a98813d4e64ca08646f53d",
+  "voice": "ar-SA-ZariyahNeural"
+ },
+ "surahs/asr/03": {
+  "hash": "c96c75da6e890ad0286454d6698815286ca1856c",
+  "file_sha1": "82a88c18270f089850b6e1a328d6b72b52a4f044",
+  "voice": "ar-SA-ZariyahNeural"
+ },
+ "surahs/falaq/01": {
+  "hash": "a3fbefd1ae6c327e951e4dde9be82d8016a9fdd4",
+  "file_sha1": "e689685be301faa8f9b39fe7fa1517a3092f59cb",
+  "voice": "ar-SA-ZariyahNeural"
+ },
+ "surahs/falaq/02": {
+  "hash": "2fc28ebebf97e4359b9202292a485d2d24cf0a97",
+  "file_sha1": "03ff868c1908202db00d22cd6b5f3b78286cd1ff",
+  "voice": "ar-SA-ZariyahNeural"
+ },
+ "surahs/falaq/03": {
+  "hash": "b82c241b2008588310e6f709600f6f23bbb53072",
+  "file_sha1": "f35d1230e7d373eba25decb3f7cbabbbbf4445dd",
+  "voice": "ar-SA-ZariyahNeural"
+ },
+ "surahs/falaq/04": {
+  "hash": "eeac3a8e01242c29e0722ef7aabd9d45cd1b1b58",
+  "file_sha1": "1873f9aff1f4552173858213b7a512d427a38c9d",
+  "voice": "ar-SA-ZariyahNeural"
+ },
+ "surahs/falaq/05": {
+  "hash": "e6ace0d8bd7c74e85f2871df4535888894816fd8",
+  "file_sha1": "35fbd1c0ffd22a0f6c508acbd6ce03a36969d84d",
+  "voice": "ar-SA-ZariyahNeural"
+ },
+ "surahs/fatiha/01": {
+  "hash": "a392cfd6bf755408de0f2c0f1a4269da12e8bc19",
+  "file_sha1": "9d447c28dd86dca80f17943b27926ce5a776760b",
+  "voice": "ar-SA-ZariyahNeural"
+ },
+ "surahs/fatiha/02": {
+  "hash": "3b5b8c2c14fb89ce035ff936dea37eff8ad70105",
+  "file_sha1": "760c96c42b88c5633facc71eb079059a15e7ec59",
+  "voice": "ar-SA-ZariyahNeural"
+ },
+ "surahs/fatiha/03": {
+  "hash": "8a5af181b7999ce69c4c560beae48a4acc96d19e",
+  "file_sha1": "c6975d5e09d019c22993a652b79a51ad7ff6d213",
+  "voice": "ar-SA-ZariyahNeural"
+ },
+ "surahs/fatiha/04": {
+  "hash": "f08b24f7059a3da8b765f8968ebc6eacc4a158fc",
+  "file_sha1": "ff20d9d7f920ab3d9ccb5a8facc302423e5a399e",
+  "voice": "ar-SA-ZariyahNeural"
+ },
+ "surahs/fatiha/05": {
+  "hash": "fa1c6e1afd40b6b8732e02899e1a72b0bbbd7909",
+  "file_sha1": "8f4404d011864064378837e2db6c29e4407471a4",
+  "voice": "ar-SA-ZariyahNeural"
+ },
+ "surahs/fatiha/06": {
+  "hash": "ecf93fbc97629024624223dde267f9bc8dbdc393",
+  "file_sha1": "fbd90b58c241f48e5f62ab635eecfa309a0bcb21",
+  "voice": "ar-SA-ZariyahNeural"
+ },
+ "surahs/fatiha/07": {
+  "hash": "496d6bdfc6c36119360c5807a072a609fc6826dd",
+  "file_sha1": "7c537c990e2ff8faf60e5f2ade7ebf0a77baf8ea",
+  "voice": "ar-SA-ZariyahNeural"
+ },
+ "surahs/ikhlas/01": {
+  "hash": "f60af5ca4363a6bf88808b816dab64455c7a26db",
+  "file_sha1": "394d4f97eb39bca73bd24354fe87a310cff1c242",
+  "voice": "ar-SA-ZariyahNeural"
+ },
+ "surahs/ikhlas/02": {
+  "hash": "4d9663d658209a292781f86cd7389fe6371acd5a",
+  "file_sha1": "9f11a1e5e44178c39570e4708a0b207fa0e02038",
+  "voice": "ar-SA-ZariyahNeural"
+ },
+ "surahs/ikhlas/03": {
+  "hash": "6d93e7c07b6fe427cf6a9344093ead59fb59582a",
+  "file_sha1": "aef963a8aaf293f1f363845cddffcadd11e89363",
+  "voice": "ar-SA-ZariyahNeural"
+ },
+ "surahs/ikhlas/04": {
+  "hash": "8ff9fdbba9d01c68c19908e5679ca587358c8c94",
+  "file_sha1": "02b10890b5a9fc53d78992b1483d414ab4c6cafd",
+  "voice": "ar-SA-ZariyahNeural"
+ },
+ "surahs/kafirun/01": {
+  "hash": "1ac36ae319999a1fb94f0c4cc32bf60725d0af71",
+  "file_sha1": "52189b2d9e14b71b55cf5c732396b6194f9c195f",
+  "voice": "ar-SA-ZariyahNeural"
+ },
+ "surahs/kafirun/02": {
+  "hash": "c192c9e10707400ba3887baf850928a067d81e65",
+  "file_sha1": "f857428ee512469901b48922b26c948171ff4d4c",
+  "voice": "ar-SA-ZariyahNeural"
+ },
+ "surahs/kafirun/03": {
+  "hash": "bd8597103b896d285c7500cc247e561783d10a2d",
+  "file_sha1": "570efae7d7fd08d016594b5fc7f8c1d274df7761",
+  "voice": "ar-SA-ZariyahNeural"
+ },
+ "surahs/kafirun/04": {
+  "hash": "74ea1da0ba7f10589bedabe0a0f150efbe202b0a",
+  "file_sha1": "78a1a9eded1cade8758d475353e62a4c74dd5322",
+  "voice": "ar-SA-ZariyahNeural"
+ },
+ "surahs/kafirun/05": {
+  "hash": "bd8597103b896d285c7500cc247e561783d10a2d",
+  "file_sha1": "eb1122adeb5b921d7f64833e6b910cb8cfae63eb",
+  "voice": "ar-SA-ZariyahNeural"
+ },
+ "surahs/kafirun/06": {
+  "hash": "aa5171899547e6f83e614274531d51355a28891f",
+  "file_sha1": "7bf032d3a65679b4977ab68193c0eea5260a23f2",
+  "voice": "ar-SA-ZariyahNeural"
+ },
+ "surahs/kawthar/01": {
+  "hash": "a779a46de183bf659e6ca0ac1e7cd576bb6faa3a",
+  "file_sha1": "b9811b0505f6749257bcf47a358f0ffbdd8be723",
+  "voice": "ar-SA-ZariyahNeural"
+ },
+ "surahs/kawthar/02": {
+  "hash": "35eaeb9fe72096cb2ae6168122d4b7054304dd3a",
+  "file_sha1": "440c1550812a116f5bd1078617a46686a732dfb7",
+  "voice": "ar-SA-ZariyahNeural"
+ },
+ "surahs/kawthar/03": {
+  "hash": "9c5ec15989b4253e1aa80953921695e9db88742e",
+  "file_sha1": "efd47d1c966655ed24833be6a7079814c6622e81",
+  "voice": "ar-SA-ZariyahNeural"
+ },
+ "surahs/kursi/01": {
+  "hash": "132b2b737af1ded1fdeb080d64eba09efdda8ddd",
+  "file_sha1": "bd28ce601bd02641008d346eac994d78ce65ab9e",
+  "voice": "ar-SA-ZariyahNeural"
+ },
+ "surahs/kursi/02": {
+  "hash": "96fdb7935ba95887d23c2e6f902a9244f5d59967",
+  "file_sha1": "e20f16157af19693cdc835c912f933108f679694",
+  "voice": "ar-SA-ZariyahNeural"
+ },
+ "surahs/kursi/03": {
+  "hash": "63b5355eed75f6174ca79026e63e7625d775935f",
+  "file_sha1": "6a07746082bf7f971a4960f63177138c36fb3f14",
+  "voice": "ar-SA-ZariyahNeural"
+ },
+ "surahs/kursi/04": {
+  "hash": "ffadfebd3d5bcb3e8dcbb318358dab30ed10613c",
+  "file_sha1": "261c5e647a19fa26f2f34f2c2351d45ed9978d56",
+  "voice": "ar-SA-ZariyahNeural"
+ },
+ "surahs/kursi/05": {
+  "hash": "d7bfb6c124a72d850bc2822e388ac14ea7b28089",
+  "file_sha1": "059476ea30cfca738fcf8586a3015aa6c90b3204",
+  "voice": "ar-SA-ZariyahNeural"
+ },
+ "surahs/kursi/06": {
+  "hash": "4a7f03f7a737dd7955d568f81ea8ad95b315d49b",
+  "file_sha1": "a662f24c2d3d37fcc305af50842784e15d5902f1",
+  "voice": "ar-SA-ZariyahNeural"
+ },
+ "surahs/kursi/07": {
+  "hash": "022128c747dd56ea07451b9a3aa4cc23832bb5a8",
+  "file_sha1": "abe06626128531f4f68a4d0ad9c5aafa6cc0fd95",
+  "voice": "ar-SA-ZariyahNeural"
+ },
+ "surahs/kursi/08": {
+  "hash": "b1d73268dd3019e8f896a1a88809003c64ea0bcd",
+  "file_sha1": "9d9c2dab99c43ddb73090c4ddeb5ac68a900de29",
+  "voice": "ar-SA-ZariyahNeural"
+ },
+ "surahs/kursi/09": {
+  "hash": "e90b12d8b73f0e7c1144c05c4f901a96272db54f",
+  "file_sha1": "f7e5d58d71642bb0420a951f96054a65f3d2eda8",
+  "voice": "ar-SA-ZariyahNeural"
+ },
+ "surahs/nas/01": {
+  "hash": "b048af2f92964746307b683487ddc5015bf9a1be",
+  "file_sha1": "e80368cf20988175887bee0a6a83e5f43f7bc3a0",
+  "voice": "ar-SA-ZariyahNeural"
+ },
+ "surahs/nas/02": {
+  "hash": "4f24d9e746729184747807afe047f86ca7eb42b2",
+  "file_sha1": "a6968b7c1167ed224e8946a9001c3b8c3253767c",
+  "voice": "ar-SA-ZariyahNeural"
+ },
+ "surahs/nas/03": {
+  "hash": "c26b69fa1561ad188cf8850ad1b3c859750aaae9",
+  "file_sha1": "56bc4837da22938e5e920ef926f35a7d895b48a4",
+  "voice": "ar-SA-ZariyahNeural"
+ },
+ "surahs/nas/04": {
+  "hash": "9bb1d29e9865bfbff3fbfbb3610ec0753c503f87",
+  "file_sha1": "6064562600d7d62315d0cd84dcb30332d5e9e66f",
+  "voice": "ar-SA-ZariyahNeural"
+ },
+ "surahs/nas/05": {
+  "hash": "16bc05918f6aedbac29394f417abab29399906c9",
+  "file_sha1": "f77015572cbb81b3259e04fda36eb9b25ad34a4a",
+  "voice": "ar-SA-ZariyahNeural"
+ },
+ "surahs/nas/06": {
+  "hash": "ff53b9b95e5ac874bd7b46cbd8c8cf6f1c02a73b",
+  "file_sha1": "913fbbcbe31bbf91e87378aee40175b0d37dd7f6",
+  "voice": "ar-SA-ZariyahNeural"
+ },
+ "surahs/nasr/01": {
+  "hash": "9d0eff55e9f20c12f5ba7ffd0d5cdab30090326b",
+  "file_sha1": "19525c72869cefae82ee776be415c695d33a76f8",
+  "voice": "ar-SA-ZariyahNeural"
+ },
+ "surahs/nasr/02": {
+  "hash": "ab1850c0d168e84f3eba2865c5bf9252af3450dd",
+  "file_sha1": "befca1bd658fa4ec313380795a67cd92c03d3fe7",
+  "voice": "ar-SA-ZariyahNeural"
+ },
+ "surahs/nasr/03": {
+  "hash": "e77d4efba19b12eb18f271efef52471b597bad97",
+  "file_sha1": "fd5635b596f7578ebecc2ea0d69de09c7a3f8774",
+  "voice": "ar-SA-ZariyahNeural"
+ }
+}

@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { audioKey, buildAudioIndex, pad2, resolveAudio } from '../src/lib/audioPaths';
+import { audioKey, audioLangFolders, buildAudioIndex, guidePhraseId, pad2, resolveAudio } from '../src/lib/audioPaths';
 import { pickBestVoice, scoreVoice, splitForSpeech } from '../src/lib/voicePick';
 import { LETTERS } from '../src/content/letters';
 import { DUAS } from '../src/content/duas';
@@ -10,10 +10,26 @@ describe('audio file naming', () => {
     expect(audioKey.dua('sleeping')).toBe('duas/sleeping');
     expect(audioKey.ayah('fatiha', 1)).toBe('surahs/fatiha/01');
     expect(audioKey.surah('kursi')).toBe('surahs/kursi');
-    expect(audioKey.storyPage('nuh', 'en', 3)).toBe('stories/nuh/en/03');
-    expect(audioKey.storyMoral('nuh', 'ur')).toBe('stories/nuh/ur/moral');
+    expect(audioKey.letterExample('alif')).toBe('letters/examples/alif');
+    expect(audioKey.storyPage('nuh', 'en', 3)).toEqual(['stories/nuh/en/03']);
+    expect(audioKey.storyMoral('nuh', 'ur')).toEqual(['stories/nuh/ur/moral']);
     expect(audioKey.buddy('shabash', 'hi')).toEqual(['buddy/hi/shabash', 'buddy/shabash']);
+    expect(audioKey.duaMeaning('sleeping', 'en')).toEqual(['duas/meaning/en/sleeping']);
+    expect(audioKey.phrase('salah-02')).toBe('phrases/salah-02');
     expect(pad2(12)).toBe('12');
+  });
+
+  it('Hinglish falls back to the Hindi recordings', () => {
+    expect(audioLangFolders('hing')).toEqual(['hing', 'hi']);
+    expect(audioKey.storyPage('nuh', 'hing', 1)).toEqual(['stories/nuh/hing/01', 'stories/nuh/hi/01']);
+    const idx = buildAudioIndex(['stories/nuh/hi/01.mp3', 'buddy/hi/salam.mp3']);
+    expect(resolveAudio(idx, audioKey.storyPage('nuh', 'hing', 1))).toBe('stories/nuh/hi/01.mp3');
+    expect(resolveAudio(idx, audioKey.buddy('salam', 'hing'))).toBe('buddy/hi/salam.mp3');
+  });
+
+  it('guide phrase ids are zero-padded step numbers', () => {
+    expect(guidePhraseId('salah', 1)).toBe('salah-02');
+    expect(guidePhraseId('wudu', 9)).toBe('wudu-10');
   });
 
   it('indexes files by key, prefers mp3 and ignores non-audio files', () => {

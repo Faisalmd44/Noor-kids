@@ -4,10 +4,19 @@ import type { Dua } from '../content/duas';
 import type { Surah } from '../content/surahs';
 import type { StringKey } from '../i18n/strings';
 import { speechLang, type Lang } from '../i18n/types';
-import { audioKey, type BuddyClip } from './audioPaths';
+import { BUDDY_CLIPS, audioKey, type BuddyClip } from './audioPaths';
+
+export { guidePhraseId } from './audioPaths';
 import { AR, audio, type Clip } from './audioService';
 
 export const letterClip = (l: Letter): Clip => ({ key: audioKey.letter(l.id), text: l.nameAr, lang: AR });
+
+export const letterExampleClip = (l: Letter): Clip => ({ key: audioKey.letterExample(l.id), text: l.example.ar, lang: AR });
+
+export const duaMeaningClip = (d: Dua, lang: Lang, text: string): Clip => ({ key: audioKey.duaMeaning(d.audio, lang), text, lang: speechLang[lang] });
+
+/** Arabic phrase in the guides / manners cards. */
+export const phraseClip = (id: string, ar: string): Clip => ({ key: audioKey.phrase(id), text: ar, lang: AR });
 
 export const duaClip = (d: Dua): Clip => ({ key: audioKey.dua(d.audio), text: d.ar, lang: AR });
 
@@ -35,15 +44,9 @@ export const storyClip = (storyId: string, lang: Lang, page: number | 'moral', t
 /** UI-language text with no recording. */
 export const speechClip = (text: string, lang: Lang): Clip => ({ text, lang: speechLang[lang] });
 
-const BUDDY_FOR: Partial<Record<StringKey, BuddyClip>> = {
-  buddyGreet: 'salam',
-  helloName: 'salam',
-  buddyCheer1: 'shabash',
-  buddyCheer2: 'subhanallah',
-  buddyCheer3: 'alhamdulillah',
-  buddyTry: 'try-again',
-  whatToday: 'lets-learn',
-};
+const BUDDY_FOR = Object.fromEntries(Object.entries(BUDDY_CLIPS).map(([file, key]) => [key, file])) as Partial<Record<StringKey, BuddyClip>>;
+/** The personalised greeting ("Assalamu Alaikum, Aisha!") uses the plain greeting recording. */
+BUDDY_FOR.helloName = 'salam';
 
 /** Noor's phrases: recorded file if present (language folder first), otherwise the spoken text. */
 export const buddyClip = (key: StringKey, lang: Lang, text: string): Clip => {

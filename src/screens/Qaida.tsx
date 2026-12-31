@@ -3,8 +3,8 @@ import { useStore } from '../state/store';
 import { useNav } from '../state/nav';
 import { LETTERS, type Letter } from '../content/letters';
 import { recordLetterHeard } from '../lib/progress';
-import { AR, SLOW, audio } from '../lib/audioService';
-import { letterClip } from '../lib/clips';
+import { SLOW, audio } from '../lib/audioService';
+import { letterClip, letterExampleClip } from '../lib/clips';
 import { sfx } from '../lib/sfx';
 import { AudioButton, Button, RoundButton, Screen, Segmented, useStopOnLeave } from '../components/ui';
 import { Glyph } from '../components/art/Glyph';
@@ -100,7 +100,7 @@ export function Qaida() {
                   size={48}
                   label={selected.example.tr}
                   className="!bg-mint"
-                  onPlay={() => void audio.play({ text: selected.example.ar, lang: AR }, { id: `example-${selected.id}`, speed: slow ? SLOW : 1 })}
+                  onPlay={() => void audio.play(letterExampleClip(selected), { id: `example-${selected.id}`, speed: slow ? SLOW : 1 })}
                 />
                 <Button variant="primary" className="min-h-12 flex-1 px-4 text-base" onClick={() => nav.push({ name: 'trace', id: selected.id })}>
                   <Glyph name="pencil" size={20} /> {tr('traceIt')}

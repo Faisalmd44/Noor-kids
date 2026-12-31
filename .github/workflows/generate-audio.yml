@@ -1,0 +1,54 @@
+name: Generate neural audio
+
+# Generates the MP3 clips in public/audio/ with edge-tts and commits them to the branch,
+# so the repository (and every APK built from it) contains the audio.
+on:
+  workflow_dispatch:
+    inputs:
+      force:
+        description: Regenerate all generated clips (human recordings are never overwritten)
+        type: boolean
+        default: false
+  push:
+    paths:
+      - 'src/content/**'
+      - 'src/i18n/strings.ts'
+      - 'src/lib/audioPaths.ts'
+      - 'scripts/audio-jobs.mjs'
+      - 'scripts/generate_audio.py'
+      - '.github/workflows/generate-audio.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: generate-audio-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Install edge-tts
+        run: pip install edge-tts==7.4.3
+      - name: Generate audio
+        run: python scripts/generate_audio.py ${{ inputs.force && '--force' || '' }}
+      - name: Refresh README and verify every clip exists
+        run: |
+          node scripts/audio-jobs.mjs
+          node scripts/audio-jobs.mjs --check --strict
+      - name: Commit audio
+        run: |
+          git config user.name "noor-kids-audio[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/audio
+          if git diff --cached --quiet; then echo "Audio already up to date."; exit 0; fi
+          git commit -m "chore(audio): generate neural audio clips"
+          git push origin "HEAD:${GITHUB_REF_NAME}"

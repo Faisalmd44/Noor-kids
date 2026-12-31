@@ -25,6 +25,15 @@ jobs:
           node-version: 24
       - name: Install dependencies
         run: npm install --no-audit --no-fund
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      # Committed clips are reused; only missing or changed ones are generated, so the APK always ships audio.
+      - name: Generate any missing neural audio
+        run: |
+          pip install edge-tts==7.4.3
+          python scripts/generate_audio.py --allow-failures
+          node scripts/audio-jobs.mjs --check
       - name: Unit tests
         run: npm test
       - name: Typecheck and build

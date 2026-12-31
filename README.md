@@ -64,22 +64,33 @@ Signing secrets: `ANDROID_KEYSTORE_BASE64` (base64 of the `.jks`), `ANDROID_KEYS
 
 ## Audio
 
-Noor Kids plays **bundled recordings** from `public/audio/` (`letters/`, `duas/`, `surahs/`,
-`stories/`, `buddy/`) with play, pause, replay and a 0.8x slow mode. `public/audio/README.md` lists
-every file name the app looks for.
+All spoken content ships as **neural-voice MP3s** in `public/audio/` (309 clips: Noor's greetings,
+letters and example words, duas and their meanings, every surah ayah, story narration in English,
+Hindi and Urdu, and Wudu/Salah phrases). They are generated with free Microsoft Edge neural voices
+through [`edge-tts`](https://github.com/rany2/edge-tts):
+
+| Content | Voice |
+| --- | --- |
+| Arabic (Arabic script with tashkeel, never Roman text) | `ar-SA-ZariyahNeural` |
+| English | `en-IN-NeerjaNeural` |
+| Hindi, Hinglish | `hi-IN-SwaraNeural` |
+| Urdu | `ur-PK-UzmaNeural` |
 
 ```bash
-npm run audio:check   # which recordings exist, which are missing
-npm run audio:list    # regenerate public/audio/README.md after content changes
+pip install edge-tts==7.4.3
+npm run audio:generate   # generate missing/changed clips, refresh public/audio/README.md
+npm run audio:check      # what exists / what is missing
 ```
 
-A build-time manifest (`virtual:audio-manifest`) tells the app which files exist, so it never
-probes for missing files. When a recording is missing, the text is spoken by the most natural
-voice on the device (natural/neural/female voices ranked first, slightly softer pitch, slower rate):
-the Android system TTS engine in the app, Web Speech in browsers.
+The **Generate neural audio** workflow does this on GitHub whenever content changes (or on demand)
+and commits the files. The APK workflow also generates any missing clips before building, so every
+APK contains the audio. Human recordings can replace any file with the same name; the generator
+never overwrites files it did not create (tracked in `public/audio/.generated.json`).
 
-Code: `src/lib/audioService.ts` (player), `src/lib/clips.ts` (content → clip), `src/lib/audioPaths.ts`
-(file naming), `src/lib/voice.ts` (fallback voice).
+Playback (`src/lib/audioService.ts`) uses the bundled file first (served by Capacitor from
+`./audio/…` inside the APK) and only falls back to the device voice, tagged `ar-SA`, `hi-IN`,
+`ur-PK` or `en-US`/`en-IN`, for text that has no clip (step instructions, quiz questions, meanings
+of ayahs).
 
 ## Project layout
 
