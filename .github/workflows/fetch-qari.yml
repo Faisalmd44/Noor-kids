@@ -4,8 +4,6 @@ name: Fetch Qari recitation
 # Downloads real recitations from EveryAyah into public/audio/surahs/ and commits them.
 # They are marked "qari", so the TTS generators never overwrite them.
 on:
-  push:
-    branches: [feat/qari-recitation]  # TEMP: first run before this workflow exists on main
   workflow_dispatch:
     inputs:
       reciter:
