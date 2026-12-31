@@ -1,13 +1,14 @@
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useRef } from 'react';
 import { useStore } from '../state/store';
 import { useNav, useBackHandler } from '../state/nav';
 import { useBedtime } from '../state/bedtime';
 import { STORIES } from '../content/stories';
 import { AYAT_UL_KURSI } from '../content/surahs';
 import { duaById } from '../content/duas';
-import { AR, speaker } from '../lib/speech';
+import { audio } from '../lib/audioService';
+import { duaClip, surahClips } from '../lib/clips';
 import { sfx } from '../lib/sfx';
-import { Button, Screen, Segmented, useSpeaking, useStopOnLeave } from '../components/ui';
+import { AudioControls, Screen, Segmented, useStopOnLeave } from '../components/ui';
 import { Mascot } from '../components/art/Mascot';
 import { Icon } from '../components/art/Icon';
 import { Glyph } from '../components/art/Glyph';
@@ -19,8 +20,6 @@ export function Bedtime() {
   const { tr, l, settings, updateSettings } = useStore();
   const nav = useNav();
   const bedtime = useBedtime();
-  const speaking = useSpeaking();
-  const [playlist, setPlaylist] = useState(false);
   const started = useRef(false);
   const sleepDua = duaById('sleep')!;
   useStopOnLeave();
@@ -32,15 +31,13 @@ export function Bedtime() {
     if (bedtime.endAt === null && settings.bedtimeTimerMin > 0) bedtime.start(settings.bedtimeTimerMin);
   }, [bedtime, settings.bedtimeTimerMin]);
 
-  const night = async () => {
-    setPlaylist(true);
-    const items = [
-      ...AYAT_UL_KURSI.ayahs.map((a, i) => ({ text: a.ar, opts: { lang: AR, rate: 0.55, clipId: `kursi-${i + 1}` } })),
-      ...Array.from({ length: 3 }, () => ({ text: sleepDua.ar, opts: { lang: AR, rate: 0.55, clipId: 'dua-sleep' } })),
-    ];
-    await speaker.sayAll(items, undefined, 1100);
-    setPlaylist(false);
-  };
+  /** Ayat-ul-Kursi, then Sone ki Dua three times, slowly. Recordings are used when present. */
+  const night = () =>
+    void audio.play([...surahClips(AYAT_UL_KURSI).clips, ...Array.from({ length: 3 }, () => duaClip(sleepDua))], {
+      id: 'bedtime-playlist',
+      speed: 0.9,
+      gapMs: 1100,
+    });
 
   return (
     <Screen title={tr('bedtimeTitle')} theme="night">
@@ -67,18 +64,12 @@ export function Bedtime() {
         />
       </div>
 
-      <Button
-        variant="gold"
-        className="mt-4 w-full"
-        onClick={() => {
-          if (playlist && speaking) {
-            speaker.stop();
-            setPlaylist(false);
-          } else void night();
-        }}
-      >
-        <Glyph name={playlist && speaking ? 'stop' : 'play'} size={22} /> {AYAT_UL_KURSI.name} + {l(sleepDua.title)}
-      </Button>
+      <div className="mt-4 rounded-[28px] glass-dark p-4">
+        <p className="mb-3 font-extrabold text-[#ffe9a8]">
+          {AYAT_UL_KURSI.name} + {l(sleepDua.title)}
+        </p>
+        <AudioControls id="bedtime-playlist" onPlay={night} dark />
+      </div>
 
       <div className="mt-4 grid grid-cols-2 gap-3">
         <button

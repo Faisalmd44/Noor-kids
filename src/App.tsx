@@ -6,7 +6,7 @@ import { BedtimeProvider, useBedtime } from './state/bedtime';
 import type { Route } from './state/routes';
 import { isOverLimit } from './lib/screenTime';
 import { dayKey } from './lib/dates';
-import { speaker } from './lib/speech';
+import { audio } from './lib/audioService';
 import { CelebrationOverlay } from './components/Celebration';
 import { BreakOverlay } from './components/BreakOverlay';
 import { Home } from './screens/Home';
@@ -83,7 +83,7 @@ function VoiceNotice() {
   const [show, setShow] = useState(false);
   useEffect(() => {
     let shown = false;
-    return speaker.onUnavailable(() => {
+    return audio.onUnavailable(() => {
       if (shown) return;
       shown = true;
       setShow(true);

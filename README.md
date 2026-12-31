@@ -64,11 +64,22 @@ Signing secrets: `ANDROID_KEYSTORE_BASE64` (base64 of the `.jks`), `ANDROID_KEYS
 
 ## Audio
 
-Speech uses the device text-to-speech engine (native Android TTS through
-`@capacitor-community/text-to-speech`, Web Speech in browsers). Arabic needs an Arabic voice
-(installed by default with Google Speech Services on most phones); Urdu and Hindi need those
-voices installed. For recitation by a qualified Qari, drop recordings into `public/audio/` and
-register them in `src/content/audioClips.ts` (see `public/audio/README.md`).
+Noor Kids plays **bundled recordings** from `public/audio/` (`letters/`, `duas/`, `surahs/`,
+`stories/`, `buddy/`) with play, pause, replay and a 0.8x slow mode. `public/audio/README.md` lists
+every file name the app looks for.
+
+```bash
+npm run audio:check   # which recordings exist, which are missing
+npm run audio:list    # regenerate public/audio/README.md after content changes
+```
+
+A build-time manifest (`virtual:audio-manifest`) tells the app which files exist, so it never
+probes for missing files. When a recording is missing, the text is spoken by the most natural
+voice on the device (natural/neural/female voices ranked first, slightly softer pitch, slower rate):
+the Android system TTS engine in the app, Web Speech in browsers.
+
+Code: `src/lib/audioService.ts` (player), `src/lib/clips.ts` (content → clip), `src/lib/audioPaths.ts`
+(file naming), `src/lib/voice.ts` (fallback voice).
 
 ## Project layout
 

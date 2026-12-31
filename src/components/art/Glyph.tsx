@@ -34,6 +34,7 @@ const GLYPHS = {
     </>
   ),
   repeat: <path d="M17 3l3 3-3 3M20 6H8a4 4 0 0 0-4 4v1M7 21l-3-3 3-3M4 18h12a4 4 0 0 0 4-4v-1" {...p} />,
+  replay: <path d="M4 12a8 8 0 1 0 2.4-5.7M4 4v4.5h4.5" {...p} />,
   check: <path d="M5 12.5l4.5 4.5L19 7.5" {...p} strokeWidth={3.2} />,
   close: <path d="M6 6l12 12M18 6L6 18" {...p} strokeWidth={3} />,
   lock: (

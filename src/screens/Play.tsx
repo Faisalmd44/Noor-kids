@@ -7,8 +7,9 @@ import { DUAS } from '../content/duas';
 import { TRIVIA } from '../content/trivia';
 import { recordMatchWin, recordQuiz } from '../lib/progress';
 import { buildOptions, pickQuestions, scoreQuiz, shuffle } from '../lib/quiz';
-import { AR, speaker } from '../lib/speech';
-import { speechLang, type Lang, type T4 } from '../i18n/types';
+import { audio } from '../lib/audioService';
+import { letterClip, speechClip } from '../lib/clips';
+import type { Lang, T4 } from '../i18n/types';
 import { sfx } from '../lib/sfx';
 import { AudioButton, Button, Screen, StarRow, Tile, useStopOnLeave } from '../components/ui';
 import { Icon, type IconName } from '../components/art/Icon';
@@ -95,7 +96,7 @@ export function MatchGame() {
     if (busy.current || open.includes(c.key) || matched.includes(c.pair)) return;
     sfx.flip();
     const letter = LETTERS.find((l) => l.id === c.pair)!;
-    void speaker.say(letter.nameAr, { lang: AR, rate: 0.85, clipId: `letter-${letter.id}` });
+    void audio.play(letterClip(letter), { id: 'match' });
     const next = [...open, c.key];
     setOpen(next);
     if (next.length === 2) {
@@ -195,7 +196,7 @@ function buildQuiz(kind: QuizKind, age: 'little' | 'young', l: (t: T4) => string
       .map((letter) => ({
         id: letter.id,
         prompt: tr('findLetter', { name: letter.name }),
-        speak: () => void speaker.say(letter.nameAr, { lang: AR, rate: 0.8, clipId: `letter-${letter.id}` }),
+        speak: () => void audio.play(letterClip(letter), { id: 'quiz' }),
         answerId: letter.id,
         options: buildOptions(letter, LETTERS, n).map((o) => ({ id: o.id, label: o.glyph, arabic: true })),
       }));
@@ -207,7 +208,7 @@ function buildQuiz(kind: QuizKind, age: 'little' | 'young', l: (t: T4) => string
       .map((d) => ({
         id: d.id,
         prompt: tr('whichDua', { when: l(d.when) }),
-        speak: () => void speaker.say(tr('whichDua', { when: l(d.when) }), { lang: speechLang[lang] }),
+        speak: () => void audio.play(speechClip(tr('whichDua', { when: l(d.when) }), lang), { id: 'quiz' }),
         answerId: d.id,
         options: buildOptions(d, pool, 3).map((o) => ({ id: o.id, label: little ? l(o.title) : o.tr, icon: o.icon })),
       }));
@@ -217,7 +218,7 @@ function buildQuiz(kind: QuizKind, age: 'little' | 'young', l: (t: T4) => string
     return {
       id: q.id,
       prompt,
-      speak: () => void speaker.say(prompt, { lang: speechLang[lang] }),
+      speak: () => void audio.play(speechClip(prompt, lang), { id: 'quiz' }),
       answerId: '0',
       options: shuffle(q.options.map((o, i) => ({ id: String(i), label: l(o) }))),
     };
@@ -305,7 +306,7 @@ export function Quiz({ kind }: { kind: QuizKind }) {
       <div key={q.id} className="mt-3 flex items-center gap-3 rounded-[30px] bg-white p-4 shadow-[0_6px_0_rgba(43,58,103,0.08)] animate-slide-up">
         <Mascot mood="think" size={76} />
         <p className="flex-1 text-xl font-extrabold leading-snug">{q.prompt}</p>
-        <AudioButton size={52} label={tr('play')} onPlay={q.speak} />
+        <AudioButton id="quiz" size={52} label={tr('play')} onPlay={q.speak} />
       </div>
       <div className={`mt-4 grid gap-3 ${q.options.length === 4 || q.options[0]?.arabic ? 'grid-cols-2' : 'grid-cols-1'}`}>
         {q.options.map((o) => {

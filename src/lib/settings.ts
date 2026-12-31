@@ -11,7 +11,7 @@ export interface Settings {
   buddyOn: boolean;
   /** Short chimes on taps and rewards. */
   soundFx: boolean;
-  /** Speech rate multiplier, 0.5 – 1.2. */
+  /** Fallback-voice speed multiplier, 0.5 – 1.2 (recordings keep their natural pace). */
   speechRate: number;
   /** Daily screen-time limit in minutes; 0 = no limit. */
   screenLimitMin: number;
@@ -31,7 +31,7 @@ export const DEFAULT_SETTINGS: Settings = {
   voiceOn: true,
   buddyOn: true,
   soundFx: true,
-  speechRate: 0.9,
+  speechRate: 1,
   screenLimitMin: 0,
   parentPin: null,
   hijriOffset: 0,

@@ -1,20 +1,26 @@
 import { useEffect, useState, type ButtonHTMLAttributes, type CSSProperties, type ReactNode } from 'react';
 import { useNav, useBackHandler } from '../state/nav';
 import { useStore } from '../state/store';
-import { speaker } from '../lib/speech';
+import { audio, type AudioState } from '../lib/audioService';
 import { sfx } from '../lib/sfx';
 import { Glyph, type GlyphName } from './art/Glyph';
 import { Icon, type IconName } from './art/Icon';
 
-export function useSpeaking(): boolean {
-  const [on, setOn] = useState(false);
-  useEffect(() => speaker.onChange(setOn), []);
-  return on;
+export function useAudio(): AudioState {
+  const [st, setSt] = useState(audio.getState());
+  useEffect(() => audio.subscribe(setSt), []);
+  return st;
+}
+
+/** Status of the audio owned by one control. */
+export function useAudioFor(id: string): 'idle' | 'playing' | 'paused' {
+  const st = useAudio();
+  return st.id === id ? st.status : 'idle';
 }
 
 /** Stops audio when a screen unmounts. */
 export function useStopOnLeave() {
-  useEffect(() => () => speaker.stop(), []);
+  useEffect(() => () => audio.stop(), []);
 }
 
 export function StarChip({ dark = false }: { dark?: boolean }) {
@@ -184,45 +190,100 @@ export function Button({
   );
 }
 
+/** Round play / pause button. Tap to play, tap again to pause, again to resume. */
 export function AudioButton({
+  id,
   onPlay,
   label,
   size = 64,
   className = '',
   dark = false,
 }: {
+  id: string;
   onPlay: () => void;
   label: string;
   size?: number;
   className?: string;
   dark?: boolean;
 }) {
-  const speaking = useSpeaking();
-  const [mine, setMine] = useState(false);
-  useEffect(() => {
-    if (!speaking) setMine(false);
-  }, [speaking]);
-  const active = speaking && mine;
+  const status = useAudioFor(id);
   return (
     <button
       type="button"
       aria-label={label}
-      onClick={() => {
-        if (active) {
-          speaker.stop();
-          return;
-        }
-        setMine(true);
-        onPlay();
-      }}
+      aria-pressed={status === 'playing'}
+      onClick={() => audio.toggle(id, onPlay)}
       style={{ width: size, height: size }}
       className={`relative grid shrink-0 place-items-center rounded-full tactile ${
         dark ? 'bg-[#ffcf4d]/90 text-[#0f2240]' : 'bg-gold text-ink'
       } ${className}`}
     >
-      {active && <span className="absolute inset-0 animate-ping rounded-full bg-gold/50" />}
-      <Glyph name={active ? 'stop' : 'speaker'} size={Math.round(size * 0.46)} className="relative" />
+      {status === 'playing' && <span className="absolute inset-0 animate-ping rounded-full bg-gold/50" />}
+      <Glyph name={status === 'playing' ? 'pause' : status === 'paused' ? 'play' : 'speaker'} size={Math.round(size * 0.46)} className="relative" />
     </button>
+  );
+}
+
+/**
+ * Full player bar: Play/Pause, Replay and (optionally) the 0.8x Slow switch.
+ * `onPlay` must start playback with the given owner `id`.
+ */
+export function AudioControls({
+  id,
+  onPlay,
+  slow,
+  onSlowChange,
+  dark = false,
+  playLabel,
+  children,
+}: {
+  id: string;
+  onPlay: () => void;
+  slow?: boolean;
+  onSlowChange?: (v: boolean) => void;
+  dark?: boolean;
+  playLabel?: string;
+  children?: ReactNode;
+}) {
+  const { tr } = useStore();
+  const status = useAudioFor(id);
+  const chip = (on: boolean) =>
+    `flex min-h-12 items-center gap-1.5 rounded-full px-4 font-bold transition ${
+      on ? (dark ? 'bg-[#ffcf4d] text-[#0f2240]' : 'bg-teal text-white') : dark ? 'bg-white/10 text-[#e9e6ff]' : 'bg-white text-ink shadow-[0_3px_0_rgba(43,58,103,0.12)]'
+    }`;
+  return (
+    <div className="flex flex-wrap items-center gap-2">
+      <Button variant={dark ? 'gold' : 'primary'} className="min-h-12 px-5" onClick={() => audio.toggle(id, onPlay)} aria-pressed={status === 'playing'}>
+        <Glyph name={status === 'playing' ? 'pause' : 'play'} size={22} />
+        {status === 'playing' ? tr('pause') : status === 'paused' ? tr('resume') : (playLabel ?? tr('play'))}
+      </Button>
+      <button
+        type="button"
+        aria-label={tr('replay')}
+        onClick={() => {
+          sfx.tap();
+          audio.stop();
+          onPlay();
+        }}
+        className={chip(false)}
+      >
+        <Glyph name="replay" size={20} /> {tr('replay')}
+      </button>
+      {onSlowChange && (
+        <button
+          type="button"
+          aria-pressed={!!slow}
+          onClick={() => {
+            sfx.tap();
+            onSlowChange(!slow);
+          }}
+          className={chip(!!slow)}
+        >
+          <Glyph name="turtle" size={20} /> {tr('slow')} 0.8×
+        </button>
+      )}
+      {children}
+    </div>
   );
 }
 

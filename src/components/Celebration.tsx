@@ -13,10 +13,11 @@ const CHEERS: StringKey[] = ['buddyCheer1', 'buddyCheer2', 'buddyCheer3'];
 
 /** Full-screen reward moment: confetti, Noor cheering, stars, new badges and stickers. */
 export function CelebrationOverlay() {
-  const { celebration, dismissCelebration, tr, l, settings, speakText } = useStore();
+  const { celebration, dismissCelebration, tr, l, settings, sayBuddy } = useStore();
   const open = !!celebration;
   const sticky = !!celebration && (celebration.badges.length > 0 || !!celebration.sticker);
-  const cheer = useMemo(() => (celebration ? tr(CHEERS[celebration.id % CHEERS.length]) : ''), [celebration, tr]);
+  const cheerKey = celebration ? CHEERS[celebration.id % CHEERS.length] : CHEERS[0];
+  const cheer = useMemo(() => (celebration ? tr(cheerKey) : ''), [celebration, cheerKey, tr]);
   const raw = celebration?.message;
   const message = raw ? (typeof raw === 'string' ? raw : l(raw)) : cheer;
 
@@ -29,7 +30,7 @@ export function CelebrationOverlay() {
     if (!celebration) return;
     if (sticky) sfx.fanfare();
     else sfx.success();
-    if (settings.buddyOn) void speakText(cheer);
+    if (settings.buddyOn) void sayBuddy(cheerKey);
     if (sticky) return;
     const id = window.setTimeout(dismissCelebration, 2600);
     return () => window.clearTimeout(id);

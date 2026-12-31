@@ -3,10 +3,11 @@ import { useStore } from '../state/store';
 import { useNav } from '../state/nav';
 import { STORIES, storyById, type Story } from '../content/stories';
 import { recordCompletion } from '../lib/progress';
-import { speaker } from '../lib/speech';
-import { isRtl, speechLang } from '../i18n/types';
+import { audio } from '../lib/audioService';
+import { storyClip } from '../lib/clips';
+import { isRtl } from '../i18n/types';
 import { sfx } from '../lib/sfx';
-import { Button, RoundButton, Screen, useSpeaking, useStopOnLeave } from '../components/ui';
+import { Button, RoundButton, Screen, useAudioFor, useStopOnLeave } from '../components/ui';
 import { Scene } from '../components/art/Scene';
 import { Glyph } from '../components/art/Glyph';
 import { Mascot } from '../components/art/Mascot';
@@ -59,7 +60,7 @@ export function StoryReader({ id, bedtime = false }: { id: string; bedtime?: boo
   const [page, setPage] = useState(0);
   const [handsFree, setHandsFree] = useState(bedtime || settings.age === 'little');
   const [drag, setDrag] = useState(0);
-  const speaking = useSpeaking();
+  const status = useAudioFor('story');
   const start = useRef<{ x: number; y: number; horizontal: boolean | null } | null>(null);
   const completed = useRef(false);
   const autoToken = useRef(0);
@@ -75,7 +76,7 @@ export function StoryReader({ id, bedtime = false }: { id: string; bedtime?: boo
     if (next === page) return;
     sfx.flip();
     autoToken.current++;
-    speaker.stop();
+    audio.stop();
     setPage(next);
   };
 
@@ -89,7 +90,9 @@ export function StoryReader({ id, bedtime = false }: { id: string; bedtime?: boo
 
   const readPage = async (auto: boolean) => {
     const my = ++autoToken.current;
-    const ok = await speaker.say(isMoral ? `${tr('lesson')}. ${text}` : text, { lang: speechLang[lang], rate: night ? 0.85 : 0.95 });
+    // stories/<id>/<lang>/<NN>.mp3 or moral.mp3, else the narrator voice.
+    const clip = storyClip(story.id, lang, isMoral ? 'moral' : page, isMoral ? `${tr('lesson')}. ${text}` : text);
+    const ok = await audio.play(clip, { id: 'story', speed: night ? 0.92 : 1 });
     if (!ok || !auto || my !== autoToken.current) return;
     if (page < total - 1) {
       await new Promise((r) => setTimeout(r, night ? 1800 : 1100));
@@ -188,14 +191,11 @@ export function StoryReader({ id, bedtime = false }: { id: string; bedtime?: boo
         <Button
           className="px-3 text-base"
           variant={night ? 'night' : 'primary'}
-          onClick={() => {
-            if (speaking) {
-              autoToken.current++;
-              speaker.stop();
-            } else void readPage(false);
-          }}
+          aria-pressed={status === 'playing'}
+          onClick={() => audio.toggle('story', () => void readPage(handsFree))}
         >
-          <Glyph name={speaking ? 'stop' : 'speaker'} size={22} /> {speaking ? tr('stop') : tr('readToMe')}
+          <Glyph name={status === 'playing' ? 'pause' : status === 'paused' ? 'play' : 'speaker'} size={22} />{' '}
+          {status === 'playing' ? tr('pause') : status === 'paused' ? tr('resume') : tr('readToMe')}
         </Button>
         <Button
           className="px-3 text-base"
@@ -203,7 +203,7 @@ export function StoryReader({ id, bedtime = false }: { id: string; bedtime?: boo
           aria-pressed={handsFree}
           onClick={() => {
             autoToken.current++;
-            speaker.stop();
+            audio.stop();
             setHandsFree(!handsFree);
           }}
         >

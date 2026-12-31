@@ -115,9 +115,9 @@ export function Parents() {
             value={settings.speechRate}
             onChange={(v) => updateSettings({ speechRate: v })}
             options={[
-              { value: 0.7, label: '🐢' },
-              { value: 0.9, label: '🙂' },
-              { value: 1.1, label: '🐇' },
+              { value: 0.8, label: '🐢' },
+              { value: 1, label: '🙂' },
+              { value: 1.15, label: '🐇' },
             ]}
           />
           <Button variant="soft" className="mt-3 min-h-12" onClick={() => void speakText(tr('buddyGreet'))}>

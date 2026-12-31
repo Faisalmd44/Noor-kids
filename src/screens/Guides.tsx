@@ -3,8 +3,8 @@ import { useStore } from '../state/store';
 import { useNav } from '../state/nav';
 import { GUIDES } from '../content/guides';
 import { recordCompletion } from '../lib/progress';
-import { AR, speaker } from '../lib/speech';
-import { speechLang } from '../i18n/types';
+import { AR, audio } from '../lib/audioService';
+import { speechClip } from '../lib/clips';
 import { sfx } from '../lib/sfx';
 import { ArabicText, AudioButton, Button, RoundButton, Screen, useStopOnLeave } from '../components/ui';
 import { Pose } from '../components/art/Pose';
@@ -62,7 +62,7 @@ export function GuideDetail({ id }: { id: 'wudu' | 'salah' }) {
 
   // Audio cue for every step.
   useEffect(() => {
-    const t = window.setTimeout(() => void speaker.say(`${l(step.title)}. ${l(step.text)}`, { lang: speechLang[lang] }), 300);
+    const t = window.setTimeout(() => void audio.play(speechClip(`${l(step.title)}. ${l(step.text)}`, lang), { id: 'guide-step' }), 300);
     return () => window.clearTimeout(t);
   }, [i, lang, l, step]);
 
@@ -96,13 +96,13 @@ export function GuideDetail({ id }: { id: 'wudu' | 'salah' }) {
               <h2 className="text-2xl font-extrabold leading-tight">{l(step.title)}</h2>
               <p className="mt-1 text-lg font-semibold leading-relaxed text-ink-soft">{l(step.text)}</p>
             </div>
-            <AudioButton size={56} label={tr('play')} onPlay={() => void speaker.say(`${l(step.title)}. ${l(step.text)}`, { lang: speechLang[lang] })} />
+            <AudioButton id="guide-step" size={56} label={tr('play')} onPlay={() => void audio.play(speechClip(`${l(step.title)}. ${l(step.text)}`, lang), { id: 'guide-step' })} />
           </div>
           {step.say && (
             <div className="mt-4 rounded-[24px] bg-cream p-4">
               <div className="flex items-center justify-between gap-2">
                 <p className="text-sm font-extrabold uppercase tracking-wide text-teal">{tr('sayThis')}</p>
-                <AudioButton size={46} label={tr('sayThis')} className="!bg-mint" onPlay={() => void speaker.say(step.say!.ar, { lang: AR, rate: 0.75 })} />
+                <AudioButton id="guide-say" size={46} label={tr('sayThis')} className="!bg-mint" onPlay={() => void audio.play({ text: step.say!.ar, lang: AR }, { id: 'guide-say' })} />
               </div>
               <ArabicText size={step.say.ar.length > 80 ? 'text-2xl' : 'text-3xl'} className="mt-1">
                 {step.say.ar}

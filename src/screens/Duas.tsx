@@ -1,12 +1,12 @@
-import { useRef, useState } from 'react';
+import { useState } from 'react';
 import { useStore } from '../state/store';
 import { useNav } from '../state/nav';
 import { DUAS, duaById } from '../content/duas';
 import { recordCompletion } from '../lib/progress';
-import { AR, speaker } from '../lib/speech';
-import { speechLang } from '../i18n/types';
+import { SLOW, audio } from '../lib/audioService';
+import { duaClip, speechClip } from '../lib/clips';
 import { sfx } from '../lib/sfx';
-import { ArabicText, AudioButton, Button, Card, Screen, useSpeaking, useStopOnLeave } from '../components/ui';
+import { ArabicText, AudioButton, AudioControls, Button, Card, Screen, useStopOnLeave } from '../components/ui';
 import { Icon } from '../components/art/Icon';
 import { Glyph } from '../components/art/Glyph';
 
@@ -47,20 +47,13 @@ export function DuaDetail({ id, bedtime = false }: { id: string; bedtime?: boole
   const dua = duaById(id) ?? DUAS[0];
   const [slow, setSlow] = useState(bedtime || settings.age === 'little');
   const [repeat, setRepeat] = useState(bedtime ? 3 : 1);
-  const speaking = useSpeaking();
-  const run = useRef(0);
   const done = progress.dua.includes(dua.id);
+  const playId = `dua-${dua.id}`;
   useStopOnLeave();
 
-  const recite = async () => {
-    const my = ++run.current;
-    const items = Array.from({ length: repeat }, () => ({
-      text: dua.ar,
-      opts: { lang: AR, rate: slow ? 0.55 : 0.8, clipId: `dua-${dua.id}` },
-    }));
-    await speaker.sayAll(items, undefined, 900);
-    return my;
-  };
+  /** Plays duas/<name>.mp3 (or the voice fallback) `repeat` times. */
+  const recite = () =>
+    void audio.play(Array.from({ length: repeat }, () => duaClip(dua)), { id: playId, speed: slow ? SLOW : 1, gapMs: 900 });
 
   const night = bedtime;
   return (
@@ -81,21 +74,11 @@ export function DuaDetail({ id, bedtime = false }: { id: string; bedtime?: boole
           {dua.tr}
         </p>
         <div className="mt-4 flex flex-wrap items-center justify-center gap-3">
-          <Button variant={night ? 'gold' : 'primary'} onClick={() => (speaking ? speaker.stop() : void recite())}>
-            <Glyph name={speaking ? 'stop' : 'play'} size={22} /> {speaking ? tr('stop') : tr('play')}
-          </Button>
-          <button
-            type="button"
-            aria-pressed={slow}
-            onClick={() => setSlow(!slow)}
-            className={`flex min-h-14 items-center gap-1.5 rounded-full px-4 font-bold ${slow ? 'bg-teal text-white' : night ? 'bg-white/10' : 'bg-cream'}`}
-          >
-            <Glyph name="turtle" size={20} /> {tr('slow')}
-          </button>
+          <AudioControls id={playId} onPlay={recite} slow={slow} onSlowChange={setSlow} dark={night} />
           <button
             type="button"
             onClick={() => setRepeat((r) => (r >= 3 ? 1 : r + 1))}
-            className={`flex min-h-14 items-center gap-1.5 rounded-full px-4 font-bold ${repeat > 1 ? 'bg-teal text-white' : night ? 'bg-white/10' : 'bg-cream'}`}
+            className={`flex min-h-12 items-center gap-1.5 rounded-full px-4 font-bold ${repeat > 1 ? 'bg-teal text-white' : night ? 'bg-white/10' : 'bg-cream'}`}
           >
             <Glyph name="repeat" size={20} /> ×{repeat}
           </button>
@@ -108,7 +91,7 @@ export function DuaDetail({ id, bedtime = false }: { id: string; bedtime?: boole
             <p className={`text-sm font-extrabold uppercase tracking-wide ${night ? 'text-[#c7d2ff]' : 'text-teal'}`}>{tr('meaning')}</p>
             <p className="mt-1 text-xl font-semibold leading-relaxed">{l(dua.meaning)}</p>
           </div>
-          <AudioButton dark={night} size={52} label={tr('meaning')} onPlay={() => void speaker.say(l(dua.meaning), { lang: speechLang[lang] })} />
+          <AudioButton id={`${playId}-meaning`} dark={night} size={52} label={tr('meaning')} onPlay={() => void audio.play(speechClip(l(dua.meaning), lang), { id: `${playId}-meaning` })} />
         </div>
         <p className={`mt-3 text-sm font-semibold ${night ? 'text-white/50' : 'text-ink-soft'}`} dir="ltr">
           {dua.source}

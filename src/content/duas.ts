@@ -4,6 +4,8 @@ import type { IconName } from '../components/art/Icon';
 
 export interface Dua {
   id: string;
+  /** Recording file name in public/audio/duas/ (without .mp3). */
+  audio: string;
   icon: IconName;
   color: string;
   title: T4;
@@ -19,6 +21,7 @@ export interface Dua {
 export const DUAS: readonly Dua[] = [
   {
     id: 'wake',
+    audio: 'waking-up',
     icon: 'sun',
     color: '#ffe08a',
     title: { en: 'Waking Up', hing: 'Neend se Uthne ki Dua', hi: 'नींद से उठने की दुआ', ur: 'نیند سے جاگنے کی دعا' },
@@ -36,6 +39,7 @@ export const DUAS: readonly Dua[] = [
   },
   {
     id: 'sleep',
+    audio: 'sleeping',
     icon: 'moon',
     color: '#c7d2ff',
     title: { en: 'Before Sleeping', hing: 'Sone ki Dua', hi: 'सोने की दुआ', ur: 'سونے کی دعا' },
@@ -53,6 +57,7 @@ export const DUAS: readonly Dua[] = [
   },
   {
     id: 'eat-before',
+    audio: 'before-eating',
     icon: 'plate',
     color: '#ffd3b5',
     title: { en: 'Before Eating', hing: 'Khane se Pehle', hi: 'खाने से पहले', ur: 'کھانے سے پہلے' },
@@ -70,6 +75,7 @@ export const DUAS: readonly Dua[] = [
   },
   {
     id: 'eat-after',
+    audio: 'after-eating',
     icon: 'plateDone',
     color: '#c9f2d9',
     title: { en: 'After Eating', hing: 'Khane ke Baad', hi: 'खाने के बाद', ur: 'کھانے کے بعد' },
@@ -87,6 +93,7 @@ export const DUAS: readonly Dua[] = [
   },
   {
     id: 'toilet-in',
+    audio: 'entering-washroom',
     icon: 'doorIn',
     color: '#bfe8ff',
     title: { en: 'Entering the Washroom', hing: 'Bathroom Jaane ki Dua', hi: 'बाथरूम जाने की दुआ', ur: 'بیت الخلا جانے کی دعا' },
@@ -104,6 +111,7 @@ export const DUAS: readonly Dua[] = [
   },
   {
     id: 'toilet-out',
+    audio: 'leaving-washroom',
     icon: 'doorOut',
     color: '#d7f0ff',
     title: { en: 'Leaving the Washroom', hing: 'Bathroom se Nikalne ki Dua', hi: 'बाथरूम से निकलने की दुआ', ur: 'بیت الخلا سے نکلنے کی دعا' },
@@ -121,6 +129,7 @@ export const DUAS: readonly Dua[] = [
   },
   {
     id: 'travel',
+    audio: 'travelling',
     icon: 'car',
     color: '#ffe2c2',
     title: { en: 'Travelling', hing: 'Safar ki Dua', hi: 'सफ़र की दुआ', ur: 'سفر کی دعا' },
@@ -138,6 +147,7 @@ export const DUAS: readonly Dua[] = [
   },
   {
     id: 'home-out',
+    audio: 'leaving-home',
     icon: 'houseOut',
     color: '#ffd1dc',
     title: { en: 'Leaving Home', hing: 'Ghar se Nikalne ki Dua', hi: 'घर से निकलने की दुआ', ur: 'گھر سے نکلنے کی دعا' },
@@ -155,6 +165,7 @@ export const DUAS: readonly Dua[] = [
   },
   {
     id: 'masjid',
+    audio: 'entering-masjid',
     icon: 'mosque',
     color: '#c9f2d9',
     title: { en: 'Entering the Masjid', hing: 'Masjid mein Jaane ki Dua', hi: 'मस्जिद में जाने की दुआ', ur: 'مسجد میں داخل ہونے کی دعا' },
@@ -172,6 +183,7 @@ export const DUAS: readonly Dua[] = [
   },
   {
     id: 'knowledge',
+    audio: 'more-knowledge',
     icon: 'book',
     color: '#dcd3ff',
     title: { en: 'For More Knowledge', hing: 'Ilm ki Dua', hi: 'इल्म की दुआ', ur: 'علم کی دعا' },
@@ -189,6 +201,7 @@ export const DUAS: readonly Dua[] = [
   },
   {
     id: 'parents',
+    audio: 'for-parents',
     icon: 'heart',
     color: '#ffc9d9',
     title: { en: 'For Parents', hing: 'Walidain ke liye Dua', hi: 'वालिदैन के लिए दुआ', ur: 'والدین کے لیے دعا' },
@@ -206,6 +219,7 @@ export const DUAS: readonly Dua[] = [
   },
   {
     id: 'sneeze',
+    audio: 'after-sneezing',
     icon: 'sparkle',
     color: '#fff1a8',
     title: { en: 'After Sneezing', hing: 'Chheenk ke Baad', hi: 'छींक के बाद', ur: 'چھینک کے بعد' },
