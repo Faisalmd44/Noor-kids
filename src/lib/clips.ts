@@ -23,13 +23,13 @@ export const duaClip = (d: Dua): Clip => ({ key: audioKey.dua(d.audio), text: d.
 export const ayahClip = (s: Surah, i: number): Clip => ({ key: audioKey.ayah(s.id, i + 1), text: s.ayahs[i].ar, lang: AR });
 
 /**
- * Clips for "Play all". Per-ayah recordings give ayah highlighting; when they are not all present
- * but a whole-surah recording is, that single file is used instead.
+ * Clips for "Play all". A whole-surah file (`surahs/<id>.mp3`) is only ever a real recitation
+ * (Qari download or a hand-placed recording), so it wins over generated per-ayah clips.
+ * Ayat-ul-Kursi uses this: EveryAyah has it as one ayah, while the app shows it as 9 phrases.
  */
 export function surahClips(s: Surah): { clips: Clip[]; perAyah: boolean } {
   const perAyah = s.ayahs.map((_, i) => ayahClip(s, i));
-  const allAyahFiles = perAyah.every((c) => audio.has(c.key));
-  if (!allAyahFiles && audio.has(audioKey.surah(s.id))) {
+  if (audio.has(audioKey.surah(s.id))) {
     return { clips: [{ key: audioKey.surah(s.id), text: s.ayahs.map((a) => a.ar).join(' '), lang: AR }], perAyah: false };
   }
   return { clips: perAyah, perAyah: true };

@@ -1,0 +1,50 @@
+name: Fetch Qari recitation
+
+# Manual: Actions → "Fetch Qari recitation" → Run workflow.
+# Downloads real recitations from EveryAyah into public/audio/surahs/ and commits them.
+# They are marked "qari", so the TTS generators never overwrite them.
+on:
+  workflow_dispatch:
+    inputs:
+      reciter:
+        description: Reciter
+        type: choice
+        options: [husary-muallim, husary, alafasy, minshawy-teacher]
+        default: husary-muallim
+      force:
+        description: Re-download even if already fetched for this reciter
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: generate-audio-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Download recitations
+        run: python scripts/fetch_qari.py --reciter "${{ inputs.reciter }}" ${{ inputs.force && '--force' || '' }}
+      - name: Refresh README and check every clip exists
+        run: |
+          node scripts/audio-jobs.mjs
+          node scripts/audio-jobs.mjs --check
+      - name: Commit recitations
+        run: |
+          git config user.name "noor-kids-audio[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/audio
+          if git diff --cached --quiet; then echo "Recitations already up to date."; exit 0; fi
+          git commit -m "chore(audio): fetch Qari recitation (${{ inputs.reciter }})"
+          git push origin "HEAD:${GITHUB_REF_NAME}"
